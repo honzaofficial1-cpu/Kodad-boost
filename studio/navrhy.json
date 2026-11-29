@@ -1,52 +1,179 @@
 {
- "week": "2026-11-23",
- "created": "2026-11-22",
+ "week": "2026-11-30",
+ "created": "2026-11-29",
  "by": "Claude",
  "ideas": [
   {
-   "id": "2026-11-23-1",
-   "title": "Black Friday: koupit, nebo nechat?",
+   "id": "2026-11-30-1",
+   "title": "Anděl, nebo čert? Gym edice",
    "category": "KAM",
    "format": "RYCHLOVKY ⚡",
-   "why": "Black Friday je v pátek 27. 11. Navazuje na tvoje „Za co bych dal prachy“, které jsi bral.",
-   "how": "Mluvíš od první vteřiny. Hlas řekne položku, ty verdikt + 1 věta. Verdikt velkým textem. Natočíš v jednom záběru. Vydej 25.–26. 11.",
+   "why": "Mikuláš je v sobotu 5. 12. Red flag/green flag jsi bral – tohle je mikulášská verze. Vydej 4.–5. 12.",
+   "how": "Mluvíš od první vteřiny. Hlas řekne situaci, ty ANDĚL 😇 / ČERT 😈 a jednu větu. Klidně s rohama z papíru 😄",
    "hook": {
-    "say": "Hlas: Spalovač tuků ve slevě? → Nechat. Za plnou cenu ani ve slevě.",
-    "see": "Já do kamery – mluvím od první vteřiny",
-    "txt": "BLACK FRIDAY: KOUPIT, NEBO NECHAT?"
+    "say": "Hlas: Nechá pot na lavičce? → Čert. A pořádnej.",
+    "see": "Já do kamery v gymu – mluvím od první vteřiny",
+    "txt": "ANDĚL, NEBO ČERT? 😇😈"
    },
    "body": [
     {
-     "say": "Hlas: Kreatin ve slevě? → Koupit. Nezkazí se a bereš ho každej den.",
+     "say": "Hlas: Vrací činky na místo? → Anděl.",
      "see": ""
     },
     {
-     "say": "Hlas: Protein, co ti chutná? → Koupit. Ve slevě klidně do zásoby.",
+     "say": "Hlas: Zabírá tři stroje najednou? → Čert.",
      "see": ""
     },
     {
-     "say": "Hlas: Značkový oblečení do gymu? → Nechat. Cvičí se ti stejně v obyčejným.",
+     "say": "Hlas: Zeptá se, jestli se můžete prostřídat? → Anděl.",
      "see": ""
     },
     {
-     "say": "Hlas: Trhačky? → Koupit, jestli je nemáš. Za pár stovek, posunou ti záda.",
+     "say": "Hlas: Dá ti jistit, když tě vidí bojovat? → Anděl. Takovej kámoš je zlato.",
      "see": ""
     },
     {
-     "say": "Hlas: Fitness hodinky? → Jen když podle nich fakt něco změníš.",
+     "say": "Hlas: Dvacet minut se natáčí u zrcadla? → … no… další.",
      "see": ""
     },
     {
-     "say": "Hlas: Jednoručky domů? → Koupit, jestli doma fakt cvičíš. Jinak budou držet dveře.",
+     "say": "Hlas: Přijde i v prosinci, když je venku tma? → Anděl. Tohle je ta největší vlastnost.",
      "see": ""
     }
    ],
-   "end": "Nejlepší investice do formy je stejně zadarmo: spánek a pravidelnost.",
-   "cta": "Co sis koupil ty? 👇",
-   "caption": "Black Friday: koupit, nebo nechat? 💸 #blackfriday #gym #suplementy #rychlovky",
+   "end": "Buď anděl. Aspoň v gymu.",
+   "cta": "Označ kámoše, co je čert 😈",
+   "caption": "Anděl, nebo čert v gymu? 😇😈 Označ kámoše #mikulas #gym #fitness #gymhumor",
    "shots": [
     {
-     "text": "Já do kamery – všechny odpovědi",
+     "text": "Já do kamery v gymu – všechny odpovědi",
+     "type": "me",
+     "place": "Gym"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-2",
+   "title": "Tier list: jak těžký je zvětšit sval",
+   "category": "KAM",
+   "format": "TIER LIST 📊",
+   "why": "Máš to v nápadech. Lidi se budou hádat v komentářích (lýtka!) – to přesně potřebuješ na dosah.",
+   "how": "Tabule S–F + SATAN, tady „S = jde to samo“, „SATAN = nejtěžší“. Mluvíš od první vteřiny, ke každému svalu 2 s ukázky.",
+   "hook": {
+    "say": "Lýtka? SATAN tier. Rostou jen těm, co je zdědili.",
+    "see": "Já před tabulí, lýtka letí do SATAN",
+    "txt": "TIER LIST: JAK TĚŽKÝ JE ZVĚTŠIT SVAL"
+   },
+   "body": [
+    {
+     "say": "Hlas: Záda. → S tier. Těžký váhy, velký sval, rostou skoro samy.",
+     "see": "Záda do S"
+    },
+    {
+     "say": "Hlas: Stehna. → A tier. Rostou, ale musíš si sáhnout na dno.",
+     "see": "Stehna do A"
+    },
+    {
+     "say": "Hlas: Hrudník. → B tier. Kdo dělá jen bench, ten se diví.",
+     "see": "Hrudník do B"
+    },
+    {
+     "say": "Hlas: Boční ramena. → C tier. Malej sval, chce hodně sérií.",
+     "see": "Ramena do C"
+    },
+    {
+     "say": "Hlas: Předloktí. → D tier. Pomalý… ale trhačky dolů a roste to.",
+     "see": "Předloktí do D"
+    }
+   ],
+   "end": "Těžký neznamená nemožný. Znamená víc trpělivosti.",
+   "cta": "Kterej sval ti roste nejhůř? 👇",
+   "caption": "Jak těžký je zvětšit který sval? 💪 Lýtka = SATAN #tierlist #svaly #gym #fitness",
+   "shots": [
+    {
+     "text": "Já před tier tabulí – všechny odpovědi",
+     "type": "me",
+     "place": "Doma"
+    },
+    {
+     "text": "Ukázky svalů / cviků – 2 s každý",
+     "type": "broll",
+     "place": "Gym"
+    }
+   ],
+   "for": "mwmcw91f92uhx"
+  },
+  {
+   "id": "2026-11-30-3",
+   "title": "Všichni řeší peptidy. Já beru kreatin.",
+   "category": "KAM",
+   "format": "HEAD TALK 🗣️",
+   "why": "Máš to v nápadech (Peptidy) – je to teď velký téma. Sedí na „ví, co říká“: klidně, bez strašení, ale s fakty.",
+   "how": "Head talk do kamery, mluvíš od první vteřiny. Klidný tón, žádné rady k dávkování. 40 s.",
+   "hook": {
+    "say": "Všichni teď řeší peptidy. Já beru kreatin. A řeknu ti proč.",
+    "see": "Já do kamery, v ruce dóza kreatinu",
+    "txt": "PEPTIDY VS. KREATIN"
+   },
+   "body": [
+    {
+     "say": "Kreatin je prozkoumanej desítky let. Víš, co bereš, a víš, co čekat.",
+     "see": ""
+    },
+    {
+     "say": "Většina peptidů, co se prodávají přes internet „na výzkum“, schválená pro lidi není. Nevíš, co v tý lahvičce je ani kolik.",
+     "see": ""
+    },
+    {
+     "say": "Než budu řešit zkratky, chci mít v pořádku základ: trénink, jídlo, spánek. Ten u většiny lidí ještě není.",
+     "see": ""
+    }
+   ],
+   "end": "Nejdřív základ. Zkratky počkají.",
+   "cta": "Co si o tom myslíš ty? 👇",
+   "caption": "Peptidy vs. kreatin – proč zatím zůstávám u základu #kreatin #peptidy #fitness #gym",
+   "shots": [
+    {
+     "text": "Já do kamery – celý text",
+     "type": "me",
+     "place": "Doma"
+    }
+   ],
+   "src": "Kreider a kol. 2017, JISSN – stanovisko ISSN ke kreatinu (bezpečnost a účinnost); FDA 2023 – řada peptidů (např. BPC-157) zařazena mezi látky s bezpečnostními obavami pro výrobu léčiv v lékárnách – ověř si aktuální stav",
+   "for": "mwt30k8sz5sj0"
+  },
+  {
+   "id": "2026-11-30-4",
+   "title": "12 tréninků do Vánoc – jdeš do toho se mnou?",
+   "category": "KAM",
+   "format": "HEAD TALK 🗣️",
+   "why": "Začátek minisérie na celý prosinec (3 tréninky týdně). Série dávají lidem důvod tě sledovat a vracet se – přesně to, co k 10k potřebuješ.",
+   "how": "Head talk, mluvíš od první vteřiny. Pak každý týden krátké „update“ video (3/12, 6/12…).",
+   "hook": {
+    "say": "Do Vánoc zbývá 12 tréninků. A já je dám všechny.",
+    "see": "Já do kamery v gymu",
+    "txt": "12 TRÉNINKŮ DO VÁNOC 🎄"
+   },
+   "body": [
+    {
+     "say": "Tři tréninky týdně, čtyři týdny. Žádný extrémy, jen pravidelnost.",
+     "see": ""
+    },
+    {
+     "say": "Každej týden ti ukážu, kde jsem. Kdo jde se mnou, napiš „jdu“.",
+     "see": ""
+    },
+    {
+     "say": "A na Vánoce si dáme cukroví s čistým svědomím.",
+     "see": ""
+    }
+   ],
+   "end": "O 1 % lepší. Dvanáctkrát.",
+   "cta": "Napiš „jdu“ 👇",
+   "caption": "12 tréninků do Vánoc 🎄 Kdo jde se mnou? #vyzva #gym #motivace #fitness",
+   "shots": [
+    {
+     "text": "Já do kamery v gymu",
      "type": "me",
      "place": "Gym"
     }
@@ -1011,75 +1138,56 @@
  ],
  "daily": [
   {
-   "date": "2026-11-23",
-   "title": "Pondělí 18:00: čekám na lavičku",
-   "how": "Plnej gym, ty u lavičky s ručníkem přes rameno, koukáš na hodinky. Text: „Pondělí. Celá republika dneska dělá prsa.“ Pak střih: dřepy v prázdným rohu. Text: „Já dneska nohy.“",
+   "date": "2026-11-30",
+   "title": "Listopad v gymu za 15 sekund",
+   "how": "Sestřih krátkých záběrů z listopadu (1 s každý). Text: „Listopad: hotovo. Prosinec: jdeme.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-11-24",
-   "title": "Kolik váží moje taška do gymu",
-   "how": "Postavíš tašku na váhu, pak vytahuješ věci jednu po druhé (šejkr, trhačky, opasek, sluchátka…) a váha klesá. Text u každé věci. Na konci: „Kolik váží ta tvoje? 👇“",
+   "date": "2026-12-01",
+   "title": "Prosinec: plán na 4 týdny",
+   "how": "Kalendář na zdi / telefon, zakroužkuješ tréninky. Text: „12 tréninků do Vánoc. Odškrtávám.“",
    "format": "EZ s textem",
    "place": "Doma"
   },
   {
-   "date": "2026-11-25",
-   "title": "Středa: půlka týdne, nula výmluv",
-   "how": "Rychlé střihy: tma ráno, bunda, dveře gymu, první série. Text: „Středa. Nikdo se nedívá. Stejně jdu.“",
+   "date": "2026-12-02",
+   "title": "Venku −2 °C, v gymu 30 °C",
+   "how": "Záběr venku na mráz (pára z pusy), střih na zpocenou sérii. Text: „Zima? Kde?“",
+   "format": "EZ s textem",
+   "place": "Venku"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Moje rozcvička za 30 sekund",
+   "how": "4 cviky po 5 s (ramena, kyčle, lehká série). Text u každého. Ukázky cviků teď letí.",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-11-26",
-   "title": "Black Friday: tohle si nekupuj",
-   "how": "Ukazuješ na telefonu 3 „zázračné“ produkty (spalovač, detox čaj, pás na břicho) a pokaždé zavrtíš hlavou. Text u každého, na konci: „Ušetřený prachy dej na kreatin.“",
-   "format": "EZ s textem",
-   "place": "Doma"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Black Friday: moje jediná investice",
-   "how": "Detail na tvůj zápisník tréninků / kalendář s odškrtnutými tréninky. Text: „Black Friday. Všichni nakupujou. Já investuju do tohohle – a je to zadarmo.“",
-   "format": "EZ s textem",
-   "place": "Doma"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Sobota: trénink, kterej mi nikdo nevezme",
-   "how": "Prázdnej gym ráno, 3 záběry: šatna, první série, ručník přes rameno na konci. Text: „Víkend. Ostatní spí. Já mám náskok.“",
+   "date": "2026-12-04",
+   "title": "Pátek: odměna, nebo trénink?",
+   "how": "Text na obrazovce: „Pátek večer. Odměna?“ → střih: ty v gymu. „Tohle je odměna.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-11-29",
-   "title": "1. advent: první svíčka, první trénink z 12",
-   "how": "Zapálíš první adventní svíčku, střih na gym. Text: „4 týdny do Vánoc. 12 tréninků. Jdeš se mnou? 🕯️“",
+   "date": "2026-12-05",
+   "title": "Mikuláš v gymu: anděl, nebo čert?",
+   "how": "Dva záběry: vracíš činky (😇), necháš je ležet (😈) a zavrtíš hlavou. Text: „Který jsi ty?“",
+   "format": "EZ s textem",
+   "place": "Gym"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2. advent: 3 z 12 ✓",
+   "how": "Zápisník, odškrtáváš 3 tréninky. Text: „3 z 12. Kdo jde se mnou?“",
    "format": "EZ s textem",
    "place": "Doma"
   }
  ],
  "events": [
-  {
-   "date": "2026-11-27",
-   "title": "Black Friday",
-   "prep": "vydat 24.–26. 11.",
-   "why": "Lidi teď řeší, co koupit. Navazuje na tvoje „Za co bych dal prachy“ a „Koupil bych znova?“.",
-   "ideas": [
-    "Black Friday: co bych koupil a na co neletím",
-    "Kreatin a protein ve slevě – jak nenaletět"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "1. advent",
-   "prep": "vydat 28.–29. 11.",
-   "why": "Začíná odpočet do Vánoc – „12 tréninků do Vánoc“ sedí na tvoje o 1 % lepší.",
-   "ideas": [
-    "12 tréninků do Vánoc – jdeš do toho se mnou?"
-   ]
-  },
   {
    "date": "2026-12-05",
    "title": "Mikuláš",
