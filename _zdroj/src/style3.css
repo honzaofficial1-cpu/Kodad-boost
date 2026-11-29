@@ -790,3 +790,31 @@ html.food nav.tabs{background:#FFFFFF!important}
 .rcb{padding:0 0 14px}.rcb .rr{padding:9px 0}.rcb .rr > b,.rcb .rn p{font-size:15px}
 .rnote{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--mut)}.rli{margin:6px 0 0;font-size:15px}.rtx{margin:0;font-size:15px;line-height:1.55}
 .rnext{margin-top:20px;padding-top:4px}.rnx{margin:2px 0;font-size:17px;font-weight:700}
+/* v2.45: objem, grafy, Dnešek */
+details.vsec{margin:0 16px 12px;border:1px solid var(--line);border-radius:14px;padding:0 12px}
+details.vsec > summary{display:flex;align-items:center;gap:8px;padding:11px 0;list-style:none;cursor:pointer;font-size:14px;color:var(--mut)}
+details.vsec > summary::-webkit-details-marker{display:none}details.vsec > summary b{margin-left:auto;color:var(--fg);font-size:15px}details.vsec > summary b small{color:var(--mut);font-weight:500}
+details.vsec > summary svg.i{width:16px;height:16px;color:var(--mut)}details.vsec[open] > summary svg.i{transform:rotate(180deg)}
+.vbars{display:grid;gap:7px;padding:4px 0 12px}
+.vb{display:grid;grid-template-columns:118px 1fr 52px;align-items:center;gap:8px;font-size:13px}
+.vbn{color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vbt{display:flex;height:10px;border-radius:3px;background:rgba(255,255,255,.04);overflow:hidden}
+.vbt i{display:block;height:100%}.vbt i.d{background:var(--hot)}.vbt i.n{background:repeating-linear-gradient(135deg,rgba(255,106,43,.45) 0 3px,rgba(255,106,43,.12) 3px 6px)}
+.vbv{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.vbv small{color:var(--mut);font-weight:500}
+.vleg{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 8px;font-size:12px;color:var(--mut)}
+.vleg i{display:inline-block;width:12px;height:8px;border-radius:2px;margin-left:6px}.vleg i:first-child{margin-left:0}.vleg i.d{background:var(--hot)}.vleg i.n{background:repeating-linear-gradient(135deg,rgba(255,106,43,.6) 0 2px,rgba(255,106,43,.15) 2px 4px)}
+.vmul{margin:2px 0 10px;padding-top:8px;border-top:1px solid var(--line)}.vmul p{margin:0 0 5px;font-size:12px;line-height:1.4;color:var(--mut)}
+.vnote{margin:0 0 12px;font-size:12px;color:var(--mut)}
+.vov{margin:0 0 22px;padding:16px;border:1px solid var(--line);border-radius:20px}
+.vk{margin:0;font-size:12px;color:var(--mut);font-weight:600}.vbig{margin:2px 0 0;font-size:30px;font-weight:700;font-variant-numeric:tabular-nums}.vbig small{font-size:14px;font-weight:500;color:var(--mut)}
+.vsub{margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
+.vseg{margin:14px 0 12px}
+.vcmp{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.vpct{text-align:right}.vpct b{display:block;font-size:26px;color:var(--hot)}.vpct span{font-size:12px;color:var(--mut)}
+.vbar1{height:8px;margin:10px 0 6px;border-radius:4px;background:rgba(255,255,255,.06);overflow:hidden}.vbar1 i{display:block;height:100%;background:var(--hot)}
+.vperf{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}.vps{display:block;width:100%;margin-top:8px}.vt{font-size:10px;fill:var(--mut)}
+.restx{display:block;width:100%;margin:10px 0 0;padding:11px;border:1px dashed var(--line);border-radius:14px;background:none;color:var(--mut);font-size:14px}.restx.on{color:var(--hot);border-color:var(--hot)}
+.dnes{margin:14px 0 6px;border:1px solid var(--line);border-radius:20px;padding:6px 16px 8px}
+.dnh{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0 6px}.dnh b{font-size:18px}.dnh small{color:var(--mut);font-size:13px}
+.dnr{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--fg);text-align:left;font-size:15px}
+.dnr b{font-weight:600;font-variant-numeric:tabular-nums}.dnr small{grid-column:1/-1;color:var(--mut);font-size:12px;margin-top:1px}
+.dsc{display:flex;flex-wrap:wrap;gap:6px}.dsc button{flex:1;min-width:30px;min-height:42px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--fg);font-weight:600}.dsc button.on{background:var(--hot);border-color:var(--hot);color:#fff}
