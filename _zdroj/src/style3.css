@@ -871,3 +871,8 @@ html.food nav.tabs{grid-template-columns:repeat(4,1fr)!important}
 .tst button.sk{width:30px;font-size:18px;margin-left:auto}
 html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 .mcr .mcp{min-width:62px;line-height:1.15}.mcr .mcp small{display:block;margin-top:2px;line-height:1}
+/* v2.50: dávka suplementu */
+.fsi .sqa{padding:6px 8px;margin:-6px -4px -6px 0;border-radius:8px;text-decoration:underline dotted;text-underline-offset:3px}
+.fsi .sqa.own{color:var(--hot);font-weight:700}
+.sastp{display:grid;grid-template-columns:52px 1fr auto 52px;gap:8px;align-items:center}.sastp input{text-align:center;font-size:20px;font-weight:700}.sastp .btn{font-size:22px;padding:0;height:48px}
+.fsi.on .sqa{text-decoration:underline dotted}
