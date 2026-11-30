@@ -142,7 +142,7 @@ vHome = function () {
 // ---------- 6) karta Dnešek ----------
 const DG = () => ({ step: S.settings.stepGoal || 10000, fluid: S.settings.fluidGoal || 3 });
 function dnesHTML() {
-  const k = today(); const d = S.days[k] || {}; const G = DG();
+  const k = today(); const d = BD().days[k] || {}; const G = DG();
   const sleepH = d.sleep ?? d.sleepH; const e = (typeof FX === 'function' ? FX().eaten[k] : null) || {}; const ok = Object.values(e).filter(v => v === 'ok').length, jn = Object.values(e).filter(v => v === 'jinak').length;
   const thai = S.activities.filter(a => a.type === 'thai' && (a.date || dkey(new Date(a.ts))) === k);
   const regen = S.activities.filter(a => ['sauna', 'cold', 'yoga', 'stretch'].includes(a.type) && (a.date || dkey(new Date(a.ts))) === k);
@@ -162,7 +162,7 @@ function dnesHTML() {
 const scale = (id, n, from, cur) => `<div class="dsc" data-f="${id}">${[...Array(n)].map((_, i) => { const v = from + i; return `<button class="${cur === v ? 'on' : ''}" data-a="dn-sc" data-f="${id}" data-v="${v}">${v}</button>`; }).join('')}</div>`;
 let dnK = null;
 A['dn-ed'] = b => {
-  const k = today(); const d = S.days[k] = S.days[k] || {}; const G = DG(); const v = b.dataset.v; dnK = v; let body = '';
+  const k = today(); const d = BD().days[k] = BD().days[k] || {}; const G = DG(); const v = b.dataset.v; dnK = v; let body = '';
   if (v === 'sleep') body = `<h2>Spánek</h2><div class="form"><label class="f">Délka (h)<input id="dn-a" inputmode="decimal" value="${kg(d.sleep ?? d.sleepH)}" placeholder="8,5"></label></div><p class="lbl" style="margin:14px 2px 6px">Kvalita</p>${scale('sleepQ', 5, 1, d.sleepQ)}<p class="mut" style="font-size:13px;margin-top:10px">Orientační cíl 8–9 hodin.</p>`;
   if (v === 'steps') body = `<h2>Kroky</h2><div class="form"><label class="f">Dnes<input id="dn-a" inputmode="numeric" value="${d.steps ?? ''}" placeholder="10000"></label><label class="f">Můj cíl<input id="dn-b" inputmode="numeric" value="${G.step}"></label></div><p class="mut" style="font-size:13px;margin-top:10px">Orientačně 8–12 tisíc denně.</p>`;
   if (v === 'fluid') body = `<h2>Tekutiny</h2><button class="btn block ${d.fluidOk ? 'white' : ''}" data-a="dn-fl" style="margin-top:12px">${d.fluidOk ? `Vypito ${kg(G.fluid)} l ✓` : `Vypito ${kg(G.fluid)} l`}</button>
@@ -178,11 +178,11 @@ A['dn-ed'] = b => {
   sheet(`${body}<div class="actions"><button class="btn" data-a="close">Zavřít</button><button class="btn white" data-a="dn-save">Uložit</button></div>`);
 };
 A['dn-sc'] = b => { $$(`.dsc[data-f="${b.dataset.f}"] button`).forEach(x => x.classList.toggle('on', x === b)); };
-A['dn-fl'] = b => { const d = S.days[today()] = S.days[today()] || {}; d.fluidOk = !d.fluidOk; save(true); closeSheet(); render(); };
+A['dn-fl'] = b => { const d = BD().days[today()] = BD().days[today()] || {}; d.fluidOk = !d.fluidOk; save(true); closeSheet(); render(); };
 A['dn-fg'] = b => { S.settings.fluidGoal = +b.dataset.v; save(true); A['dn-ed']({ dataset: { v: 'fluid' } }); };
 A['dn-rm'] = b => { $$('[data-a="dn-rm"]').forEach(x => x.classList.toggle('on', x === b)); };
 A['dn-save'] = () => {
-  const k = today(); const d = S.days[k] = S.days[k] || {}; const a = $('#dn-a')?.value, bb = $('#dn-b')?.value; const sc = f => { const x = $(`.dsc[data-f="${f}"] button.on`); return x ? +x.dataset.v : undefined; };
+  const k = today(); const d = BD().days[k] = BD().days[k] || {}; const a = $('#dn-a')?.value, bb = $('#dn-b')?.value; const sc = f => { const x = $(`.dsc[data-f="${f}"] button.on`); return x ? +x.dataset.v : undefined; };
   if (dnK === 'sleep') { if (num(a) != null) d.sleep = num(a); const q = sc('sleepQ'); if (q) d.sleepQ = q; }
   if (dnK === 'steps') { if (num(a) != null) d.steps = num(a); if (num(bb)) S.settings.stepGoal = num(bb); }
   if (dnK === 'fluid') { if (num(bb)) S.settings.fluidGoal = num(bb); }

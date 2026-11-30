@@ -2,8 +2,8 @@
  "meta": {
   "format": "nabiraci-system",
   "schema": 2,
-  "nazev": "Nabírací systém v3.2 (2denní bloky, cyklus 2 týdny, verze 2 700 / 3 000 / 3 400)",
-  "verze": "3.2",
+  "nazev": "Nabírací systém v3.3 (2denní bloky, cyklus 2 týdny, verze 2 700 / 3 000 / 3 400)",
+  "verze": "3.3",
   "datum": "2026-11-27",
   "vychozi_krok": -7,
   "aktualni_krok": -7,
@@ -41,10 +41,11 @@
   ],
   "zmeny_3_0": "Cyklus 2 týdny (T1, T2) místo A/B/C, jídla ve 2denních blocích. Vypadly S-Čt (tuňáková pomazánka) a S-Ne C; P4 jen záměna. P-V1 a P2 celý kelímek jogurtu (140 g), H5 bílý jogurt 75 g, H4 řecký jogurt 80 g. Ferment: kefír 100 ml v Po a Út T1. Nové pořadí ubírání kroků (krok −7 = olej k obědu −11 g místo přílohy). Nákupy N1 neděle / N2 úterý / N3 čtvrtek. Rýže max. 24 h v lednici. Maso u receptů jako doporučený kus s náhradou (kuřecí prsa/stehna, hovězí zadní/kližka, krůtí/kuřecí prsa); výpočty a nákup s doporučeným kusem.",
   "zmeny_3_1": "Mikroživiny u každé suroviny + cile_mikrozivin + suplementy_obsah + kontrola_tydne. Náhrady (nahrady s pomerem) a \"proc\" u surovin. Role v receptu: skupina \"dochuceni\" + pole \"nutne\". Trvanlivost receptů (lednice_dni, mrazak_dni). Tekutiny jednotka ml. Maso: obecný název, doporučený kus, vareny_faktor a vareny_g. Volná zelenina zastropena (150/200 g). Pravidlo tréninkové svačiny, stropy porcí, páté jídlo (P5-A až P5-E), cestovní varianty, mrazení masa. Nové suroviny: brambory, krupice, jáhly, kakaové boby.",
-  "zmeny_3_2": "Role surovin podle uživatele: nutne = celý základ receptu (hlavní suroviny + ovoce + povinná zelenina, včetně kakaa, sójové omáčky a rýžového octa tam, kde dělají chuť jídla); dochucení = volitelné (citron, limetka, česnek, zázvor, jarní cibulka, sezam, nori, parmazán, hořčice, rybí omáčka, cukr, sezamový olej) + koření. Nový seznam vhodné a méně vhodné zeleniny (zobrazeni_zeleniny.vhodna, mene_vhodna)."
+  "zmeny_3_2": "Role surovin podle uživatele: nutne = celý základ receptu (hlavní suroviny + ovoce + povinná zelenina, včetně kakaa, sójové omáčky a rýžového octa tam, kde dělají chuť jídla); dochucení = volitelné (citron, limetka, česnek, zázvor, jarní cibulka, sezam, nori, parmazán, hořčice, rybí omáčka, cukr, sezamový olej) + koření. Nový seznam vhodné a méně vhodné zeleniny (zobrazeni_zeleniny.vhodna, mene_vhodna).",
+  "zmeny_3_3": "Blok doporuceni (⭐ D1–D7: rotace ořechů, koření, sezónní ovoce, 3 barvy zeleniny, makrela místo lososa, sleď místo sardinek, kysané zelí). Nové suroviny makrela a sled (USDA) + náhrady u lososa a sardinek. Pole ferment u každého dne (zdroje fermentu) + volitelný ferment kysané zelí."
  },
  "plan_nabirani": {
-  "verze": "3.2 (27. 11. 2026)",
+  "verze": "3.3 (30. 11. 2026)",
   "shrnuti": "Metoda z PDF: zjistit udržovací příjem, k němu +200–300 kcal a pak upravovat po 100–200 kcal podle dvoutýdenního hodnocení. Jídla zůstávají stejná, mění se jen přílohy a tuky po krocích (~100 kcal). O změně rozhoduje celkový obraz: tempo hmotnosti (hlavní číslo), fotky, pas a výkon. Pas sám nikdy nerozhoduje. Vaří se do zásoby 2× týdně: v neděli a ve středu várka 4 porcí (večeře + 3 obědy); ostatní večeře čerstvě na 1 porci.",
   "faze": [
    {
@@ -262,7 +263,12 @@
    "nahrada": {
     "kysane_zeli_g": 75
    },
-   "poznamka": "Místo kefíru lze dát 75 g nepasterovaného kysaného zelí."
+   "poznamka": "Místo kefíru lze dát 75 g nepasterovaného kysaného zelí.",
+   "volitelne": {
+    "surovina": "kysane_zeli",
+    "g": 75,
+    "doporuceni": "D7"
+   }
   },
   "presnost": "Hodnoty surovin mají kategorii zdroje (1 etiketa, 2 databáze konkrétního výrobku, 3 obecný odhad). Energie je odhad; přesnost je pracovní předpoklad zhruba ±5–10 % (nejde o změřenou chybu). Skutečný příjem doladí kalibrace podle váhy.",
   "texty": {
@@ -1978,6 +1984,10 @@
    "proc": "EPA a DHA (omega-3), vitamin D, bílkovina",
    "nahrady": [
     {
+     "surovina": "makrela",
+     "pomer": 1.1
+    },
+    {
      "surovina": "sardinky",
      "pomer": 0.79
     },
@@ -2873,6 +2883,14 @@
    "proc": "EPA a DHA, vitamin D, B12 a vápník z kostí",
    "nahrady": [
     {
+     "surovina": "sled",
+     "pomer": 1.44
+    },
+    {
+     "surovina": "makrela",
+     "pomer": 1.39
+    },
+    {
      "surovina": "losos",
      "pomer": 1.27
     }
@@ -3599,6 +3617,90 @@
    "baleni": "250 g",
    "zdroj_kategorie": 3,
    "proc": "hořčík, polyfenoly a chuť bez cukru"
+  },
+  "makrela": {
+   "nazev": "Makrela atlantská (syrový filet)",
+   "na_100g": {
+    "kcal": 205,
+    "bilkoviny_g": 18.6,
+    "sacharidy_g": 0,
+    "tuky_g": 13.9,
+    "vlaknina_g": 0,
+    "nasycene_g": 3.3,
+    "vit_a_ug": 50,
+    "vit_c_mg": 0,
+    "vit_d_ug": 16.1,
+    "vit_e_mg": 1.5,
+    "vit_k_ug": 0,
+    "b12_ug": 8.7,
+    "folat_ug": 1,
+    "vapnik_mg": 12,
+    "horcik_mg": 76,
+    "zelezo_mg": 1.6,
+    "zinek_mg": 0.6,
+    "draslik_mg": 314,
+    "selen_ug": 44,
+    "jod_ug": 40,
+    "sodik_mg": 90,
+    "epa_dha_g": 2.3
+   },
+   "poznamka": "USDA SR 15046; ne makrela královská (víc rtuti); uzená makrela má hodně soli",
+   "kategorie_nakupu": "Maso a ryby",
+   "baleni": "podle váhy / mražené filety",
+   "zdroj_kategorie": 3,
+   "obecny_nazev": "Tučná ryba",
+   "doporuceny_kus": "filet makrely atlantské, čerstvý nebo mražený",
+   "vareny_faktor": 0.8,
+   "vareny_text": "100 g syrového ≈ 80 g hotového",
+   "proc": "nejvíc vitaminu D a EPA+DHA ze všech ryb v plánu, levnější než losos",
+   "nahrady": [
+    {
+     "surovina": "losos",
+     "pomer": 0.91
+    }
+   ]
+  },
+  "sled": {
+   "nazev": "Sleď (syrový filet)",
+   "na_100g": {
+    "kcal": 158,
+    "bilkoviny_g": 18.0,
+    "sacharidy_g": 0,
+    "tuky_g": 9.0,
+    "vlaknina_g": 0,
+    "nasycene_g": 2.0,
+    "vit_a_ug": 28,
+    "vit_c_mg": 0,
+    "vit_d_ug": 4.2,
+    "vit_e_mg": 1.1,
+    "vit_k_ug": 0,
+    "b12_ug": 13.7,
+    "folat_ug": 10,
+    "vapnik_mg": 57,
+    "horcik_mg": 32,
+    "zelezo_mg": 1.1,
+    "zinek_mg": 1.0,
+    "draslik_mg": 327,
+    "selen_ug": 36,
+    "jod_ug": 30,
+    "sodik_mg": 90,
+    "epa_dha_g": 1.6
+   },
+   "poznamka": "USDA SR 15039; marinovaný sleď má cukr a sůl – raději čerstvý, mražený nebo ve vlastní šťávě",
+   "kategorie_nakupu": "Maso a ryby",
+   "baleni": "podle váhy",
+   "zdroj_kategorie": 3,
+   "obecny_nazev": "Tučná ryba",
+   "doporuceny_kus": "filet, čerstvý, mražený nebo ve vlastní šťávě",
+   "vareny_faktor": 0.8,
+   "vareny_text": "100 g syrového ≈ 80 g hotového",
+   "proc": "EPA+DHA a hodně B12; jiný druh ryby pro pestrost",
+   "nahrady": [
+    {
+     "surovina": "sardinky",
+     "pomer": 0.69
+    }
+   ]
   }
  },
  "recepty": [
@@ -6765,7 +6867,16 @@
       "tuky_g": 112.3,
       "vlaknina_g": 43.4,
       "nasycene_g": 35.3
-     }
+     },
+     "ferment": [
+      {
+       "slot": "obed",
+       "recept": null,
+       "surovina": "kefir",
+       "nazev": "kefír (úprava dne)",
+       "g": 100
+      }
+     ]
     },
     {
      "den": "Út",
@@ -6808,7 +6919,16 @@
       "tuky_g": 112.5,
       "vlaknina_g": 45.2,
       "nasycene_g": 35.2
-     }
+     },
+     "ferment": [
+      {
+       "slot": "obed",
+       "recept": null,
+       "surovina": "kefir",
+       "nazev": "kefír (úprava dne)",
+       "g": 100
+      }
+     ]
     },
     {
      "den": "St",
@@ -6845,7 +6965,23 @@
       "tuky_g": 114.8,
       "vlaknina_g": 61.0,
       "nasycene_g": 28.6
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-V2",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      },
+      {
+       "slot": "obed",
+       "recept": "H5",
+       "surovina": "jogurt_bily_3",
+       "nazev": "bílý jogurt",
+       "g": 75
+      }
+     ]
     },
     {
      "den": "Čt",
@@ -6882,7 +7018,30 @@
       "tuky_g": 106.7,
       "vlaknina_g": 51.7,
       "nasycene_g": 32.1
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "kefir",
+       "nazev": "kefír",
+       "g": 300
+      },
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      },
+      {
+       "slot": "obed",
+       "recept": "H5",
+       "surovina": "jogurt_bily_3",
+       "nazev": "bílý jogurt",
+       "g": 75
+      }
+     ]
     },
     {
      "den": "Pá",
@@ -6918,7 +7077,16 @@
       "tuky_g": 85.4,
       "vlaknina_g": 38.5,
       "nasycene_g": 22.1
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-V1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "So",
@@ -6954,7 +7122,23 @@
       "tuky_g": 79.8,
       "vlaknina_g": 36.4,
       "nasycene_g": 25.0
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "kefir",
+       "nazev": "kefír",
+       "g": 300
+      },
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "Ne",
@@ -6988,7 +7172,30 @@
       "tuky_g": 83.6,
       "vlaknina_g": 56.9,
       "nasycene_g": 21.4
-     }
+     },
+     "ferment": [
+      {
+       "slot": "snidane",
+       "recept": "S-Ne A",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      },
+      {
+       "slot": "svacina",
+       "recept": "P2",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      },
+      {
+       "slot": "vecere",
+       "recept": "H1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 40
+      }
+     ]
     }
    ],
    "vareni": [
@@ -20193,7 +20400,23 @@
       "tuky_g": 97.2,
       "vlaknina_g": 50.0,
       "nasycene_g": 30.2
-     }
+     },
+     "ferment": [
+      {
+       "slot": "obed",
+       "recept": "H1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 40
+      },
+      {
+       "slot": "vecere",
+       "recept": "H4",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 80
+      }
+     ]
     },
     {
      "den": "Út",
@@ -20230,7 +20453,23 @@
       "tuky_g": 97.4,
       "vlaknina_g": 51.8,
       "nasycene_g": 30.1
-     }
+     },
+     "ferment": [
+      {
+       "slot": "obed",
+       "recept": "H1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 40
+      },
+      {
+       "slot": "vecere",
+       "recept": "H4",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 80
+      }
+     ]
     },
     {
      "den": "St",
@@ -20267,7 +20506,16 @@
       "tuky_g": 106.7,
       "vlaknina_g": 57.6,
       "nasycene_g": 23.0
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-V2",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "Čt",
@@ -20304,7 +20552,23 @@
       "tuky_g": 98.5,
       "vlaknina_g": 48.3,
       "nasycene_g": 26.4
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "kefir",
+       "nazev": "kefír",
+       "g": 300
+      },
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "Pá",
@@ -20341,7 +20605,16 @@
       "tuky_g": 88.3,
       "vlaknina_g": 46.2,
       "nasycene_g": 20.2
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-V1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "So",
@@ -20378,7 +20651,23 @@
       "tuky_g": 82.7,
       "vlaknina_g": 44.1,
       "nasycene_g": 23.1
-     }
+     },
+     "ferment": [
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "kefir",
+       "nazev": "kefír",
+       "g": 300
+      },
+      {
+       "slot": "svacina",
+       "recept": "P-T1",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     },
     {
      "den": "Ne",
@@ -20412,7 +20701,23 @@
       "tuky_g": 98.1,
       "vlaknina_g": 48.3,
       "nasycene_g": 29.9
-     }
+     },
+     "ferment": [
+      {
+       "slot": "snidane",
+       "recept": "S-Ne A",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      },
+      {
+       "slot": "svacina",
+       "recept": "P2",
+       "surovina": "recky_jogurt_0",
+       "nazev": "řecký jogurt",
+       "g": 140
+      }
+     ]
     }
    ],
    "vareni": [
@@ -35843,6 +36148,139 @@
    "surovina": "losos",
    "baleni": "podle velikosti",
    "rozdel": "porce po 150 g; zamrazit syrové, rozmrazit přes noc v lednici"
+  }
+ ],
+ "doporuceni": [
+  {
+   "id": "D1",
+   "nazev": "Střídej ořechy a semínka",
+   "typ": "obmena",
+   "plati_pro": {
+    "suroviny": [
+     "vlasske"
+    ]
+   },
+   "co": "Místo vlašských ořechů občas mandle, dýňová nebo slunečnicová semínka, lískové ořechy – stejná gramáž.",
+   "proc": "Každý ořech dodá něco jiného: vlašské omega-3 (ALA), mandle vitamin E, dýňová semínka hořčík, zinek a železo.",
+   "benefity": [
+    "víc druhů živin bez změny kalorií",
+    "pestřejší mikrobiom",
+    "vitamin E a hořčík navíc"
+   ],
+   "jak": "Na týden si kup 2 druhy a střídej je ob den."
+  },
+  {
+   "id": "D2",
+   "nazev": "Každý týden jiné koření",
+   "typ": "obmena",
+   "plati_pro": {
+    "vse": true
+   },
+   "co": "Kurkuma s pepřem, skořice, oregano, tymián, kmín, uzená paprika, zázvor, česnek – do jídel, kde to chuťově sedí.",
+   "proc": "Koření je koncentrovaný zdroj polyfenolů a pestrost zvyšuje i bez další práce. Kalorie nemá.",
+   "benefity": [
+    "antioxidanty a polyfenoly",
+    "lepší chuť bez soli a tuku",
+    "víc různých potravin za týden"
+   ],
+   "jak": "Vyber 2–3 koření na týden a dej je do snídaní a várek."
+  },
+  {
+   "id": "D3",
+   "nazev": "Sezónní ovoce",
+   "typ": "obmena",
+   "plati_pro": {
+    "skupina": "ovoce"
+   },
+   "co": "Ovoce s ⇄ střídej podle sezóny: v zimě citrusy, jablka, hrušky, kiwi; v létě bobuloviny, meruňky, broskve.",
+   "proc": "Sezónní ovoce je čerstvější, levnější a má víc vitaminu C a polyfenolů.",
+   "benefity": [
+    "víc vitaminu C",
+    "různé polyfenoly",
+    "nižší cena"
+   ],
+   "jak": "Gramáž podle tabulky náhrad ovoce (stejné sacharidy)."
+  },
+  {
+   "id": "D4",
+   "nazev": "Zelenina ve 3 barvách denně",
+   "typ": "obmena",
+   "plati_pro": {
+    "skupina": "zelenina_volna"
+   },
+   "co": "Volnou zeleninu skládej z různých barev: červená (paprika, rajče, řepa), zelená (okurka, brokolice, salát, špenát), oranžová (mrkev), fialová (červené zelí, červená cibule).",
+   "proc": "Každá barva = jiná skupina rostlinných látek (karotenoidy, lykopen, antokyany, sulforafan).",
+   "benefity": [
+    "širší spektrum vitaminů a fytonutrientů",
+    "lepší trávení a mikrobiom"
+   ],
+   "jak": "Stejné množství jako dosud, jen rozmanitější."
+  },
+  {
+   "id": "D5",
+   "nazev": "Makrela místo lososa",
+   "typ": "obmena",
+   "plati_pro": {
+    "suroviny": [
+     "losos"
+    ],
+    "recepty": [
+     "H-N4",
+     "H9"
+    ]
+   },
+   "co": "Občas místo lososa makrela atlantská: 150 g lososa ≈ 165 g makrely.",
+   "proc": "Makrela má ~16 µg vitaminu D na 100 g (víc než losos) a hodně EPA+DHA. Atlantská makrela má málo rtuti.",
+   "benefity": [
+    "víc vitaminu D a omega-3",
+    "levnější",
+    "jiná ryba pro pestrost"
+   ],
+   "jak": "Čerstvý nebo mražený filet, péct 8–10 min. Neber makrelu královskou ani uzenou (sůl)."
+  },
+  {
+   "id": "D6",
+   "nazev": "Sleď místo sardinek",
+   "typ": "obmena",
+   "plati_pro": {
+    "suroviny": [
+     "sardinky"
+    ],
+    "recepty": [
+     "S4",
+     "P-V1",
+     "H14"
+    ]
+   },
+   "co": "Občas místo sardinek sleď: 85 g sardinek ≈ 120 g sledě.",
+   "proc": "Další tučná ryba s EPA+DHA a velkým množstvím B12, pestrost ryb.",
+   "benefity": [
+    "omega-3 a B12",
+    "pestrost"
+   ],
+   "jak": "Čerstvý, mražený nebo ve vlastní šťávě; marinovaný má cukr a sůl."
+  },
+  {
+   "id": "D7",
+   "nazev": "Kysané zelí jako ferment navíc",
+   "typ": "doplnek",
+   "plati_pro": {
+    "recepty": [
+     "H3",
+     "H1",
+     "H-N2",
+     "H2",
+     "H6"
+    ]
+   },
+   "co": "Lžíce až 75 g nepasterovaného kysaného zelí k obědu nebo večeři.",
+   "proc": "Druhý typ fermentu vedle mléčného (jiné bakterie), vitamin C a vláknina. Ferment máš i bez něj každý den.",
+   "benefity": [
+    "rozmanitější mikrobiom",
+    "vitamin C",
+    "chuť ke svíčkové a chilli"
+   ],
+   "jak": "Jen nepasterované (z chladicího boxu). Je slané – nedávej k němu sůl navíc."
   }
  ]
 }
