@@ -13,8 +13,9 @@ function plOverview() {
   el.innerHTML = `<div class="pov-in"><header><b>Tréninkové plány</b><small>${fday(today())} · série × opakování · F = do selhání</small></header>${blocks}<footer>Klepni kamkoli pro zavření</footer></div>`;
   document.body.appendChild(el);
   // zmenšit, aby se vše vešlo na displej
-  const inn = el.firstChild; let fs = 13; inn.style.fontSize = fs + 'px';
-  while (inn.scrollHeight > el.clientHeight - 8 && fs > 8.5) { fs -= .5; inn.style.fontSize = fs + 'px'; }
+  const fit = () => { const inn = el.firstChild; const cs = getComputedStyle(el); const avail = el.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    let fs = 13; inn.style.fontSize = fs + 'px'; while (inn.offsetHeight > avail && fs > 7) { fs -= .25; inn.style.fontSize = fs + 'px'; } };
+  fit(); requestAnimationFrame(fit); setTimeout(fit, 120);
 }
 A['pl-ov'] = () => plOverview();
 A['pov-x'] = () => $('#pov')?.remove();
