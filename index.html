@@ -1519,11 +1519,18 @@ details.tipd{margin:10px 0 4px;padding:10px 14px;border-radius:16px;background:v
 .mcr.ok .mcp small{color:#1E8E50}.mcr.warn .mcp small{color:#B8681C}.mcr.bad .mcp small{color:#C8423B}
 .mcd{margin:2px 0 6px 94px;font-size:12px;line-height:1.45;color:var(--fg)}
 .mcf{margin:10px 0 0;font-size:12px;color:var(--mut)}
+/* v2.47 */
+html.food nav.tabs{grid-template-columns:repeat(4,1fr)!important}
+.xtr .lbl{margin-bottom:4px}
+.xrow{display:flex;align-items:center;gap:12px;width:100%;padding:11px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--fg);text-align:left;font-size:15px}
+.xrow .cbx{flex:none;width:22px;height:22px;border:1.5px solid var(--dim);border-radius:50%;position:relative}.xrow.on .cbx{background:var(--hot);border-color:var(--hot)}
+.xrow.on .cbx::after{content:"";position:absolute;left:6.5px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}.xrow.on span{opacity:.5;text-decoration:line-through}
+.dtips{margin:18px 0 6px}.dtip{padding:12px 14px;margin-top:8px;border-radius:14px;background:var(--card)}.dtip b{display:block;font-size:15px}.dtip p{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:var(--fg)}
 </style>
 </head>
 <body>
 <div id="app"></div><div id="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div>
-<script>const APP_VERSION = "2.46.0";
+<script>const APP_VERSION = "2.47.0";
 const MARK = "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 994 296\"><path fill=\"currentColor\" d=\"M612 5L611 4L571 4L570 5L567 5L566 4L561 4L560 5L448 5L447 6L442 6L441 5L439 6L438 5L435 5L434 6L430 6L429 5L426 5L425 6L414 6L413 5L409 5L408 6L385 5L378 11L366 27L355 39L352 44L335 63L323 79L316 86L312 92L282 127L274 138L267 145L263 151L233 186L233 187L219 203L219 204L210 213L210 214L202 222L202 223L192 232L186 236L171 243L169 243L162 246L155 247L154 248L149 248L148 249L140 249L139 250L85 250L84 251L78 251L77 250L37 250L29 258L29 259L24 264L19 271L13 277L13 278L4 288L0 294L1 295L48 295L49 296L51 295L58 295L59 296L94 296L95 295L97 295L98 296L100 296L101 295L154 295L155 294L184 294L185 293L202 293L203 292L232 291L233 290L241 290L242 289L253 289L254 288L263 288L264 287L271 287L272 286L281 286L282 285L288 285L289 284L294 284L295 283L301 283L302 282L313 281L314 280L328 278L332 276L336 276L337 275L352 272L358 269L361 269L362 268L367 267L369 265L379 262L393 255L408 245L433 221L436 216L448 203L456 192L477 168L485 157L492 150L494 146L506 133L506 132L521 115L525 109L544 88L548 82L560 69L563 64L570 57L570 56L578 48L578 47L589 35L594 28L602 20L604 16L611 9ZM994 1L993 0L974 0L973 1L967 1L966 0L964 0L963 1L866 1L865 2L860 2L859 1L842 2L840 1L839 2L804 2L794 7L792 7L786 11L784 11L777 15L775 15L760 23L758 23L749 28L747 28L734 35L732 35L717 43L715 43L706 48L704 48L696 53L694 53L689 56L685 57L683 59L681 59L670 65L668 65L658 70L656 72L647 76L645 78L636 82L634 84L629 86L624 90L619 92L614 96L606 100L586 115L579 119L575 123L559 135L554 140L553 140L537 155L536 155L502 190L502 193L509 191L512 189L529 184L532 182L538 181L549 176L555 175L558 173L566 171L569 169L586 164L589 162L597 160L606 168L606 169L620 185L632 201L655 228L663 239L677 255L680 260L686 266L694 277L704 288L749 288L750 287L755 287L756 288L760 288L761 287L914 287L916 286L916 284L896 264L895 264L827 199L826 199L797 171L796 171L776 151L775 151L766 142L765 142L757 133L749 127L736 113L736 109L742 104L747 103L757 98L762 97L767 94L777 91L782 88L784 88L787 86L789 86L792 84L794 84L797 82L802 81L807 78L809 78L812 76L814 76L817 74L824 72L829 69L831 69L844 63L849 62L854 59L856 59L861 56L863 56L866 54L873 52L878 49L880 49L883 47L885 47L898 41L903 40L910 36L912 36L920 32L925 31L937 25L939 25L942 23L944 23L947 21L949 21L952 19L954 19L957 17L959 17L962 15L969 13L974 10L976 10L979 8L981 8L984 6L993 3Z\"/></svg>";
 // ===== Výchozí knihovna cviků (informace jsou skryté pod „Info o cviku“) =====
 const R = (min, max, fail = true) => ({ min, max, fail });
@@ -8897,6 +8904,82 @@ XV['f-den'] = function () { return _60den2().replace(/<details class="micday">[\
 // Plán: přehled doporučení
 const _60plan = XV['f-plan'];
 XV['f-plan'] = function () { const h = _60plan(); const L = DOP(); if (!L.length) return h; const box = `<details class="micd"><summary>Doporučení ⭐<span class="chev">${ico('chevd')}</span></summary>${L.map(dopHTML).join('')}</details>`; const i = h.lastIndexOf('</div>' + tabs()); return i < 0 ? h : h.slice(0, i) + box + h.slice(i); };
+
+// ===================== v2.47: Dnes bez zbytečností – odškrtávat jen to, co je ten den navíc; tipy podle tvých dat; lišta přes celou šířku =====================
+
+// ---------- sloučit stejné úpravy kroku v jídle (-30 g bulgur, -30 g bulgur → -60 g bulgur) ----------
+function mergeMods(txt) {
+  const parts = txt.split(', '); const out = []; const idx = {};
+  parts.forEach(p => { const m = /^([+-]?\d+) g (.+)$/.exec(p.trim()); if (!m) { out.push(p); return; } const n = m[2]; if (n in idx) { out[idx[n]].g += +m[1]; } else { idx[n] = out.length; out.push({ g: +m[1], n }); } });
+  return out.filter(x => typeof x === 'string' || x.g).map(x => typeof x === 'string' ? x : `${x.g > 0 ? '+' : ''}${x.g} g ${x.n}`).join(', ');
+}
+
+// ---------- „Navíc k dnešku“: jen přidané věci (kefír, ořechy…), každá k odškrtnutí ----------
+const XOK = () => { const f = F(); f.extraOk = f.extraOk || {}; return f.extraOk; };
+function extrasHTML(k) {
+  const c = cyc(k); if (!c || c.before) return ''; const day = planDayF(c.w, c.di, k);
+  const L = (day.upravy || []).filter(u => u.surovina && u.g > 0); if (!L.length) return '';
+  const ok = XOK()[k] || {};
+  return `<div class="fsec xtr"><div class="lbl">Navíc k dnešku</div>${L.map(u => { const id = u.surovina + ':' + u.g; const on = ok[id];
+    const t = (u.text || `${rName(u.surovina)} ${u.g} g`).replace(/^\+\s*/, '');
+    return `<button class="xrow ${on ? 'on' : ''}" data-a="x-ok" data-k="${k}" data-v="${esc(id)}"><i class="cbx"></i><span>${esc(t.charAt(0).toUpperCase() + t.slice(1))}</span></button>`; }).join('')}</div>`;
+}
+A['x-ok'] = b => { const O = XOK(); const k = b.dataset.k; O[k] = O[k] || {}; O[k][b.dataset.v] = !O[k][b.dataset.v]; if (!O[k][b.dataset.v]) delete O[k][b.dataset.v]; save(); const y = $('#app').scrollTop; render(); $('#app').scrollTop = y; };
+
+// ---------- tip dne podle tvých dat (co ti teď chybí, co dnes jíš, regenerace) ----------
+const MIC_FOOD = {
+  vit_d_ug: ['Vitamin D je nízko', 'Odškrtávej D3 a dej si 2× týdně tučnou rybu (losos, makrela, sardinky). V zimě se ze slunce skoro nevytvoří.'],
+  jod_ug: ['Jód je nízko', 'Sol jodizovanou solí, 1–2× týdně ryba nebo mořské plody, mléčné výrobky.'],
+  epa_dha_g: ['Omega-3 (EPA + DHA) je nízko', 'Tučná ryba 2× týdně: losos, makrela, sleď, sardinky.'],
+  selen_ug: ['Selen je nízko', 'Ryby, vejce, 1–2 para ořechy týdně.'], zinek_mg: ['Zinek je nízko', 'Hovězí, dýňová semínka, luštěniny.'],
+  vapnik_mg: ['Vápník je nízko', 'Řecký jogurt, kefír, sýr, sardinky s kostmi.'], horcik_mg: ['Hořčík je nízko', 'Ořechy a semínka, luštěniny, celozrnné přílohy, kakao.'],
+  zelezo_mg: ['Železo je nízko', 'Hovězí, luštěniny se zeleninou s vitaminem C (paprika, citron).'], draslik_mg: ['Draslík je nízko', 'Brambory, banán, luštěniny, zelenina.'],
+  vit_c_mg: ['Vitamin C je nízko', 'Paprika, kiwi, citrusy, brokolice – syrové nebo krátce tepelně upravené.'], folat_ug: ['Folát je nízko', 'Listová zelenina, luštěniny, brokolice.'],
+  vit_e_mg: ['Vitamin E je nízko', 'Mandle, slunečnicová semínka, olivový olej.'], vit_k_ug: ['Vitamin K je nízko', 'Listová zelenina, brokolice, kysané zelí.'], b12_ug: ['B12 je nízko', 'Maso, ryby, vejce, mléčné.'], vit_a_ug: ['Vitamin A je nízko', 'Mrkev, sladké brambory, špenát, vejce.'],
+};
+function tipsFor(k) {
+  const T = []; const t = today(); const C = CIL && CIL();
+  // 1) co ti za 7 dní chybí / přebývá (nejsilnější signál)
+  if (C) { const D = microDays([...Array(7)].map((_, i) => dkey(addDays(pdate(t), i - 6)))); if (D) {
+    MIC_ORDER.filter(x => x !== '|' && C[x]).forEach(x => { const f = D.food[x] || 0, s = D.supp[x] || 0; const [st] = micStat(x, f, s, C[x]); const p = Math.round((f + s) / C[x].doporuceno * 100);
+      if (x === 'sodik_mg' && st !== 'ok') T.push({ pr: st === 'bad' ? 90 : 60, t: 'Soli je víc, než je potřeba', b: `Sodík ${p} % za 7 dní. Nesol navíc, oplachuj luštěniny z konzervy, sójovou omáčku dávej se sníženým obsahem soli.` });
+      else if (x !== 'sodik_mg' && (st === 'bad' || st === 'warn') && /mezera|těsně/.test(micStat(x, f, s, C[x])[1]) && MIC_FOOD[x]) T.push({ pr: st === 'bad' ? 100 - p / 2 : 50, t: MIC_FOOD[x][0], b: `${p} % doporučení za posledních 7 dní. ${MIC_FOOD[x][1]}` });
+      else if (st !== 'ok' && /limit/.test(micStat(x, f, s, C[x])[1])) T.push({ pr: 80, t: `${MIC_NM[x]} je blízko horního limitu`, b: 'Nepřidávej doplňky ani multivitamin s touto látkou.' }); }); } }
+  // 2) regenerace z WHOOPu
+  const w = wDay(k) || wDay(dkey(addDays(pdate(k), -1)));
+  if (w && w.rec != null && w.rec < 33) T.push({ pr: 85, t: 'Nízká regenerace', b: `Recovery ${w.rec} %. Drž plán jídla (hlavně sacharidy kolem tréninku), pij a jdi dnes spát dřív. Trénink klidně o sérii lehčí.` });
+  const sl = avgOf([...Array(7)].map((_, i) => wDay(dkey(addDays(pdate(t), -i)))?.sleepH ?? BD().days[dkey(addDays(pdate(t), -i))]?.sleep));
+  if (sl != null && sl < 7) T.push({ pr: 70, t: 'Spíš málo', b: `Průměr ${nf(sl, 1)} h za 7 dní. Cíl 8–9 h – spánek dělá na nabírání víc než cokoli z talíře.` });
+  // 3) vážení
+  if (k === t && BD().days[t]?.weight == null && new Date().getHours() < 12) T.push({ pr: 65, t: 'Ranní vážení', b: 'Nalačno po záchodě, ještě před pitím. Stačí aspoň 3× týdně, ideálně každý den.' });
+  // 4) doporučení k tomu, co dnes jíš
+  const c = cyc(k); if (c && !c.before) { const day = planDayF(c.w, c.di, k); const R = RX(); SLOTS.forEach(([s]) => { const r = R[day.jidla[s]]; if (!r) return;
+    DOP().filter(d => d.plati_pro && !d.plati_pro.vse && ((d.plati_pro.recepty || []).includes(r.kod) || (d.plati_pro.suroviny || []).some(x => r.suroviny.some(i => i.surovina === x)))).forEach(d => T.push({ pr: 40, t: d.nazev, b: `${d.co} ${d.proc}`, d: d.id + s })); }); }
+  // 5) chuť: jídlo, které ti nechutná, je dnes v plánu
+  const TS = (F().taste || {}); if (c && !c.before) { const day = planDayF(c.w, c.di, k); Object.values(day.jidla).forEach(id => { const L = TS[id]; if (L && L.length >= 2) { const a = L.reduce((x, y) => x + y.v, 0) / L.length; if (a < 3.5) T.push({ pr: 55, t: `${RX()[id]?.nazev || id} ti nechutná`, b: `Průměr ${nf(a, 1)}/5. Zkus koření nebo náhradu suroviny, nebo to vezmi do chatu s Claudem.` }); } }); }
+  // 6) obecné (koření) – jen když nic jiného
+  DOP().filter(d => d.plati_pro && d.plati_pro.vse).forEach(d => T.push({ pr: 10, t: d.nazev, b: `${d.co} ${d.proc}` }));
+  const seen = new Set(); return T.filter(x => !seen.has(x.t) && seen.add(x.t)).sort((a, b) => b.pr - a.pr);
+}
+function tipHTML(k) {
+  const L = tipsFor(k); if (!L.length) return ''; const top = L[0].pr; const pool = L.filter(x => x.pr >= top - 15); const n = Math.floor(toU(k) / 864e5);
+  const a = pool[n % pool.length]; const b = L.find(x => x !== a && x.pr >= 40);
+  const one = x => `<div class="dtip"><b>${esc(x.t)}</b><p>${esc(x.b)}</p></div>`;
+  return `<div class="dtips"><div class="lbl">Na co se dnes zaměřit</div>${one(a)}${b ? one(b) : ''}</div>`;
+}
+
+// ---------- Dnes: nahradit ferment řádek + tip dne, sloučit úpravy ----------
+fermRow = function () { return ''; };
+tipDne = function (k) { return tipHTML(k); };
+const _61den = XV['f-den'];
+XV['f-den'] = function () {
+  let h = _61den(); const k = view.d || today();
+  h = h.replace(/<em class="tag o">([^<]*)<\/em>/g, (m, t) => `<em class="tag o">${esc(mergeMods(t.replace(/&amp;/g, '&')))}</em>`);
+  const x = extrasHTML(k);
+  h = h.replace(/<div class="fsec"><div class="lbl">Navíc k dnešku<\/div><ul class="fup">[\s\S]*?<\/ul><\/div>/, '');
+  if (x) { const i = h.indexOf('<div class="dtips">'); h = i >= 0 ? h.slice(0, i) + x + h.slice(i) : h.replace('<div class="fsec"><div class="lbl fsuph">', x + '<div class="fsec"><div class="lbl fsuph">'); }
+  return h;
+};
 
 render();
 </script>

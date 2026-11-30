@@ -851,3 +851,10 @@ details.tipd{margin:10px 0 4px;padding:10px 14px;border-radius:16px;background:v
 .mcr.ok .mcp small{color:#1E8E50}.mcr.warn .mcp small{color:#B8681C}.mcr.bad .mcp small{color:#C8423B}
 .mcd{margin:2px 0 6px 94px;font-size:12px;line-height:1.45;color:var(--fg)}
 .mcf{margin:10px 0 0;font-size:12px;color:var(--mut)}
+/* v2.47 */
+html.food nav.tabs{grid-template-columns:repeat(4,1fr)!important}
+.xtr .lbl{margin-bottom:4px}
+.xrow{display:flex;align-items:center;gap:12px;width:100%;padding:11px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--fg);text-align:left;font-size:15px}
+.xrow .cbx{flex:none;width:22px;height:22px;border:1.5px solid var(--dim);border-radius:50%;position:relative}.xrow.on .cbx{background:var(--hot);border-color:var(--hot)}
+.xrow.on .cbx::after{content:"";position:absolute;left:6.5px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}.xrow.on span{opacity:.5;text-decoration:line-through}
+.dtips{margin:18px 0 6px}.dtip{padding:12px 14px;margin-top:8px;border-radius:14px;background:var(--card)}.dtip b{display:block;font-size:15px}.dtip p{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:var(--fg)}
