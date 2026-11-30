@@ -1526,11 +1526,16 @@ html.food nav.tabs{grid-template-columns:repeat(4,1fr)!important}
 .xrow .cbx{flex:none;width:22px;height:22px;border:1.5px solid var(--dim);border-radius:50%;position:relative}.xrow.on .cbx{background:var(--hot);border-color:var(--hot)}
 .xrow.on .cbx::after{content:"";position:absolute;left:6.5px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}.xrow.on span{opacity:.5;text-decoration:line-through}
 .dtips{margin:18px 0 6px}.dtip{padding:12px 14px;margin-top:8px;border-radius:14px;background:var(--card)}.dtip b{display:block;font-size:15px}.dtip p{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:var(--fg)}
+/* v2.48: Ráno */
+.rano{display:block;margin:14px 0 0;border:1px solid var(--line);border-radius:20px;padding:6px 16px 14px;background:none;color:var(--fg);text-align:left;width:100%}
+.rano .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rano .two .f{min-width:0}.rano .two input{width:100%;min-width:0}
+.rano.done{display:flex;justify-content:space-between;align-items:center;padding:14px 16px}.rano.done b{display:block;font-size:16px}.rano.done small{display:block;margin-top:2px;color:var(--mut);font-size:13px}.rano.done em{font-style:normal;color:var(--mut);font-size:13px}
+.rnb{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}.rnb .btn{min-width:120px}
 </style>
 </head>
 <body>
 <div id="app"></div><div id="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div>
-<script>const APP_VERSION = "2.47.0";
+<script>const APP_VERSION = "2.48.0";
 const MARK = "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 994 296\"><path fill=\"currentColor\" d=\"M612 5L611 4L571 4L570 5L567 5L566 4L561 4L560 5L448 5L447 6L442 6L441 5L439 6L438 5L435 5L434 6L430 6L429 5L426 5L425 6L414 6L413 5L409 5L408 6L385 5L378 11L366 27L355 39L352 44L335 63L323 79L316 86L312 92L282 127L274 138L267 145L263 151L233 186L233 187L219 203L219 204L210 213L210 214L202 222L202 223L192 232L186 236L171 243L169 243L162 246L155 247L154 248L149 248L148 249L140 249L139 250L85 250L84 251L78 251L77 250L37 250L29 258L29 259L24 264L19 271L13 277L13 278L4 288L0 294L1 295L48 295L49 296L51 295L58 295L59 296L94 296L95 295L97 295L98 296L100 296L101 295L154 295L155 294L184 294L185 293L202 293L203 292L232 291L233 290L241 290L242 289L253 289L254 288L263 288L264 287L271 287L272 286L281 286L282 285L288 285L289 284L294 284L295 283L301 283L302 282L313 281L314 280L328 278L332 276L336 276L337 275L352 272L358 269L361 269L362 268L367 267L369 265L379 262L393 255L408 245L433 221L436 216L448 203L456 192L477 168L485 157L492 150L494 146L506 133L506 132L521 115L525 109L544 88L548 82L560 69L563 64L570 57L570 56L578 48L578 47L589 35L594 28L602 20L604 16L611 9ZM994 1L993 0L974 0L973 1L967 1L966 0L964 0L963 1L866 1L865 2L860 2L859 1L842 2L840 1L839 2L804 2L794 7L792 7L786 11L784 11L777 15L775 15L760 23L758 23L749 28L747 28L734 35L732 35L717 43L715 43L706 48L704 48L696 53L694 53L689 56L685 57L683 59L681 59L670 65L668 65L658 70L656 72L647 76L645 78L636 82L634 84L629 86L624 90L619 92L614 96L606 100L586 115L579 119L575 123L559 135L554 140L553 140L537 155L536 155L502 190L502 193L509 191L512 189L529 184L532 182L538 181L549 176L555 175L558 173L566 171L569 169L586 164L589 162L597 160L606 168L606 169L620 185L632 201L655 228L663 239L677 255L680 260L686 266L694 277L704 288L749 288L750 287L755 287L756 288L760 288L761 287L914 287L916 286L916 284L896 264L895 264L827 199L826 199L797 171L796 171L776 151L775 151L766 142L765 142L757 133L749 127L736 113L736 109L742 104L747 103L757 98L762 97L767 94L777 91L782 88L784 88L787 86L789 86L792 84L794 84L797 82L802 81L807 78L809 78L812 76L814 76L817 74L824 72L829 69L831 69L844 63L849 62L854 59L856 59L861 56L863 56L866 54L873 52L878 49L880 49L883 47L885 47L898 41L903 40L910 36L912 36L920 32L925 31L937 25L939 25L942 23L944 23L947 21L949 21L952 19L954 19L957 17L959 17L962 15L969 13L974 10L976 10L979 8L981 8L984 6L993 3Z\"/></svg>";
 // ===== Výchozí knihovna cviků (informace jsou skryté pod „Info o cviku“) =====
 const R = (min, max, fail = true) => ({ min, max, fail });
@@ -8979,6 +8984,94 @@ XV['f-den'] = function () {
   h = h.replace(/<div class="fsec"><div class="lbl">Navíc k dnešku<\/div><ul class="fup">[\s\S]*?<\/ul><\/div>/, '');
   if (x) { const i = h.indexOf('<div class="dtips">'); h = i >= 0 ? h.slice(0, i) + x + h.slice(i) : h.replace('<div class="fsec"><div class="lbl fsuph">', x + '<div class="fsec"><div class="lbl fsuph">'); }
   return h;
+};
+
+// ===================== v2.48: zapisuje se na úvodu (Ráno + Dnešek), jinde se jen čte =====================
+
+// ---------- Ráno: váha + spánek (+ kvalita), nemoc ----------
+let rnEdit = false;
+function ranoHTML() {
+  const k = today(); const d = BD().days[k] || {}; const w = wDay(k); const sl = d.sleep ?? w?.sleepH; const sick = !!S.days[k]?.sick;
+  if (d.weight != null && !rnEdit) return `<button class="rano done" data-a="rn-ed"><span><b>Ráno</b><small>${kg(d.weight)} kg${sl != null ? ` · spánek ${nf(sl, 1)} h` : ''}${d.sleepQ ? ` · ${d.sleepQ}/5` : ''}${sick ? ' · nemocný' : ''}</small></span><em>upravit</em></button>`;
+  return `<section class="rano"><div class="dnh"><b>Ráno</b><small>nalačno, po záchodě</small></div>
+    <div class="form"><div class="two"><label class="f">Váha (kg)<input id="rn-w" inputmode="decimal" value="${kg(d.weight)}" placeholder="95,2"></label><label class="f">Spánek (h)<input id="rn-s" inputmode="decimal" value="${sl != null ? nf(sl, 1) : ''}" placeholder="8"></label></div></div>
+    <p class="lbl" style="margin:12px 2px 6px">Kvalita spánku</p>${scale('sleepQ', 5, 1, d.sleepQ)}
+    <div class="rnb"><button class="chip ${sick ? 'on' : ''}" data-a="rn-sick">Jsem nemocný</button><button class="btn white" data-a="rn-save">Uložit</button></div></section>`;
+}
+A['rn-ed'] = () => { rnEdit = true; render(); };
+A['rn-sick'] = b => { const k = today(); S.days[k] = S.days[k] || {}; S.days[k].sick = !S.days[k].sick; save(true); b.classList.toggle('on', !!S.days[k].sick); };
+A['rn-save'] = () => {
+  const k = today(); const d = BD().days[k] = BD().days[k] || {}; const w = num($('#rn-w').value), s = num($('#rn-s').value); const q = $('.rano .dsc button.on');
+  if (w != null) d.weight = w; if (s != null) d.sleep = s; if (q) d.sleepQ = +q.dataset.v; rnEdit = false; save(true); render(); toast('Ráno uloženo');
+};
+
+// ---------- Dnešek: bez spánku (je v Ráno), + nálada, jak šel den, minulý týden ----------
+const _62dn = dnesHTML;
+dnesHTML = function () {
+  let h = _62dn(); const k = today(); const d = BD().days[k] || {};
+  h = h.replace(/<button class="dnr" data-a="dn-ed" data-v="sleep">[\s\S]*?<\/button>/, '');
+  const row = (id, l, v, sub) => `<button class="dnr" data-a="dn-ed" data-v="${id}"><span>${l}</span><b>${v}</b>${sub ? `<small>${sub}</small>` : ''}</button>`;
+  const lm = dkey(addDays(monday(pdate(k)), -7)); const wk = (F().weeks || {})[lm] || {}; const wkDone = ['hunger', 'digest', 'sleep', 'energy'].every(x => wk[x]) || wk.exc;
+  const dow = (pdate(k).getDay() + 6) % 7;
+  const add = row('mood', 'Nálada', d.mood ? `${d.mood}/5` : '–', '') + row('day', 'Jak šel den', d.dayRate ? `${d.dayRate}/5` : '–', d.dayNote ? esc(d.dayNote) : 'večer, 1 špatný · 5 skvělý')
+    + (!wkDone && dow <= 2 ? row('week', 'Minulý týden', 'ohodnotit', 'hlad, trávení, spánek, energie · pro hodnocení nabírání') : '');
+  return h.replace(/<\/section>\s*$/, add + '</section>');
+};
+const _62ed = A['dn-ed'];
+A['dn-ed'] = b => {
+  const v = b.dataset.v; const k = today(); const d = BD().days[k] = BD().days[k] || {};
+  if (v === 'mood') { dnK = v; return sheet(`<h2>Nálada</h2>${scale('mood', 5, 1, d.mood)}<p class="mut" style="font-size:13px;margin-top:10px">1 špatná · 5 výborná</p><div class="actions"><button class="btn" data-a="close">Zavřít</button><button class="btn white" data-a="dn-save">Uložit</button></div>`); }
+  if (v === 'day') { dnK = v; return sheet(`<h2>Jak šel den</h2>${scale('dayRate', 5, 1, d.dayRate)}<div class="form" style="margin-top:12px"><label class="f">Poznámka (nepovinné)<input id="dn-a" value="${esc(d.dayNote || '')}" placeholder="co se povedlo, co ne"></label></div><div class="actions"><button class="btn" data-a="close">Zavřít</button><button class="btn white" data-a="dn-save">Uložit</button></div>`); }
+  if (v === 'week') return wkSheet();
+  return _62ed(b);
+};
+const _62sv = A['dn-save'];
+A['dn-save'] = () => {
+  const k = today(); const d = BD().days[k] = BD().days[k] || {}; const sc = f => { const x = $(`.dsc[data-f="${f}"] button.on`); return x ? +x.dataset.v : undefined; };
+  if (dnK === 'mood') { const q = sc('mood'); if (q) d.mood = q; save(true); closeSheet(); return render(); }
+  if (dnK === 'day') { const q = sc('dayRate'); if (q) d.dayRate = q; d.dayNote = ($('#dn-a')?.value || '').trim(); save(true); closeSheet(); return render(); }
+  return _62sv();
+};
+function wkSheet() {
+  const lm = dkey(addDays(monday(pdate(today())), -7)); const f = F(); f.weeks = f.weeks || {}; const wk = f.weeks[lm] || {}; const V = (PN().vyjimky || {});
+  sheet(`<h2>Minulý týden</h2><p class="mut" style="margin:4px 0 12px">${fday(lm)} – ${fday(dkey(addDays(pdate(lm), 6)))} · podle toho se hodnotí tempo nabírání</p>
+    ${[['hunger', 'Hlad'], ['digest', 'Trávení'], ['sleep', 'Spánek'], ['energy', 'Energie']].map(([x, l]) => `<div class="fsc"><span>${l}</span><div class="seg">${[1, 2, 3, 4, 5].map(v => `<button data-a="wk-r" data-k="${x}" data-v="${v}" class="${wk[x] === v ? 'on' : ''}">${v}</button>`).join('')}</div></div>`).join('')}
+    <button class="sw ${wk.exc ? 'on' : ''}" data-a="wk-exc" style="margin-top:10px"><span>Výjimka<small>Nemoc, cesta, hodně slané jídlo, změna tréninku – týden se nehodnotí</small></span><span class="k"></span></button>
+    ${wk.exc ? `<div class="chips" style="margin-top:10px">${(V.duvody || ['nemoc', 'cesta', 'slané jídlo', 'jiné']).map(x => `<button class="chip ${wk.excWhy === x ? 'on' : ''}" data-a="wk-why" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>` : ''}
+    <div class="actions"><button class="btn white" data-a="close">Hotovo</button></div>`);
+}
+const wkSet = fn => { const lm = dkey(addDays(monday(pdate(today())), -7)); const f = F(); f.weeks = f.weeks || {}; const w = f.weeks[lm] = f.weeks[lm] || {}; fn(w); save(true); wkSheet(); };
+A['wk-r'] = b => wkSet(w => { w[b.dataset.k] = +b.dataset.v; });
+A['wk-exc'] = () => wkSet(w => { w.exc = !w.exc; });
+A['wk-why'] = b => wkSet(w => { w.excWhy = b.dataset.v; });
+// po zavření listu obnovit úvod (aby zmizel řádek „Minulý týden“, když je hotovo)
+const _62close = closeSheet; closeSheet = function () { _62close.apply(this, arguments); if (view.n === 'home') setTimeout(render, 0); };
+
+// ---------- úvod: Ráno nad Dnešek ----------
+const _62home = vHome;
+vHome = function () { const h = _62home(); const i = h.indexOf('<section class="dnes">'); return i < 0 ? h : h.slice(0, i) + ranoHTML() + h.slice(i); };
+
+// ---------- Míry: jen obvody, InBody, fotky, grafy, historie (denní záznam je na úvodu) ----------
+const _62mery = vMery;
+vMery = function () {
+  if (!view.t || view.t === 'den') view.t = 'miry';
+  return _62mery().replace(/<button data-a="mtab" data-v="den"[^>]*>[^<]*<\/button>/, '');
+};
+
+// ---------- Pokrok: bez zadávání (hodnocení týdne je v Dnešku) ----------
+const _62vy = XV['f-vyvoj'];
+XV['f-vyvoj'] = function () {
+  return _62vy().replace(/<div class="fsec"><div class="lbl">Minulý týden · [\s\S]*?(?=<div class="fsec"><div class="lbl">Krok příjmu)/, '')
+    .replace(/<button class="btn" data-a="tab" data-v="mery">[\s\S]*?<\/button>/, '');
+};
+
+// ---------- report: nálada a hodnocení dne ----------
+const _62rep = XV['f-report'];
+XV['f-report'] = function () {
+  const h = _62rep(); const mon = repMon(); const ks = [...Array(7)].map((_, i) => dkey(addDays(pdate(mon), i))); const D = ks.map(k => BD().days[k] || {});
+  const mo = avgOf(D.map(x => x.mood)), dr = avgOf(D.map(x => x.dayRate)); if (mo == null && dr == null) return h;
+  const box = `<div class="rsec"><div class="rlbl">Nálada a den</div><div class="r3"><div><span>Nálada Ø</span><b>${mo != null ? nf(mo, 1) + '/5' : '–'}</b></div><div><span>Den Ø</span><b>${dr != null ? nf(dr, 1) + '/5' : '–'}</b></div><div><span>Zapsáno</span><b>${D.filter(x => x.mood || x.dayRate).length}/7</b></div></div></div>`;
+  const i = h.lastIndexOf('<button class="rnote"'); return i < 0 ? h : h.slice(0, i) + box + h.slice(i);
 };
 
 render();
