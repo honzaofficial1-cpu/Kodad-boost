@@ -863,3 +863,11 @@ html.food nav.tabs{grid-template-columns:repeat(4,1fr)!important}
 .rano .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rano .two .f{min-width:0}.rano .two input{width:100%;min-width:0}
 .rano.done{display:flex;justify-content:space-between;align-items:center;padding:14px 16px}.rano.done b{display:block;font-size:16px}.rano.done small{display:block;margin-top:2px;color:var(--mut);font-size:13px}.rano.done em{font-style:normal;color:var(--mut);font-size:13px}
 .rnb{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}.rnb .btn{min-width:120px}
+/* v2.49: chuť pod jídlem */
+.fmeal.hastst{border-bottom:0;padding-bottom:6px}
+.tst{display:flex;align-items:center;gap:6px;margin:0;padding:0 2px 12px 40px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut);white-space:nowrap}
+.tst span{width:64px;flex:none}
+.tst button{width:34px;height:30px;flex:none;padding:0}
+.tst button.sk{width:30px;font-size:18px;margin-left:auto}
+html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
+.mcr .mcp{min-width:62px;line-height:1.15}.mcr .mcp small{display:block;margin-top:2px;line-height:1}

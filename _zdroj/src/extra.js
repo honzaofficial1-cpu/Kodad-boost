@@ -137,7 +137,7 @@ Object.assign(A, {
   },
   'push-copy': () => pushCopy(),
 });
-(function () { try { const q = new URLSearchParams(location.search); if (q.get('open') === 'den') { history.replaceState(null, '', location.pathname); setTimeout(() => go('mery', { t: 'den', d: today() }), 0); } } catch (e) { } })();
+(function () { try { const q = new URLSearchParams(location.search); if (q.get('open') === 'den' || q.get('open') === 'vecer') { history.replaceState(null, '', location.pathname); setTimeout(() => go('home'), 0); } } catch (e) { } })();
 
 // ✓ u série: když chybí opakování, doplní cílové (z placeholderu) – rychlé potvrzení
 A.ck = b => {

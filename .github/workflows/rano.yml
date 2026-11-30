@@ -1,9 +1,12 @@
-name: Ranní upozornění
+name: Ranní a večerní upozornění
 on:
   schedule:
     # 7:30 v Praze: letní čas = 5:30 UTC, zimní = 6:30 UTC (skript pustí jen ten správný)
     - cron: '30 5 * * *'
     - cron: '30 6 * * *'
+    # 21:30 v Praze – večerní hodnocení dne
+    - cron: '30 19 * * *'
+    - cron: '30 20 * * *'
     # neděle 19:00 v Praze – souhrn týdne
     - cron: '0 17 * * 0'
     - cron: '0 18 * * 0'

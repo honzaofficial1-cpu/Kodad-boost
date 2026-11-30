@@ -19,6 +19,8 @@ if (ev === 'schedule') {
   if (dow === '0') {
     if (local !== (cfg.weekHour ?? 19)) { console.log(`Přeskakuji (${sched}, Praha ${off}).`); process.exit(0); }
     payload = { title: 'Souhrn týdne', body: 'Tvůj týden je spočítaný – tréninky, rekordy a tempo nabírání.', url: './?open=week' };
+  } else if (local === (cfg.eveHour ?? 21)) {
+    payload = { title: 'Jak šel den?', body: 'Nálada a hodnocení dne – 10 vteřin. Odškrtni i jídla, co ještě chybí.', url: './?open=vecer' };
   } else {
     if (local !== cfg.hour) { console.log(`Přeskakuji (${sched}, Praha ${off}).`); process.exit(0); }
     const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', weekday: 'short' }).format(new Date());
