@@ -4,8 +4,9 @@ function plTpls() {
   (p && p.on && p.cycle || []).forEach(d => { const t = d && tplById(d.tid); if (t && !seen.has(t.id)) { seen.add(t.id); out.push({ t, focus: d.focus || '' }); } });
   return { main: out, rest: S.templates.filter(t => !seen.has(t.id)) };
 }
-const plN = (t, ex) => (t.n && t.n[ex.id]) || ex.sets.length;
-const plSets = (t, ex) => adjSets(ex.sets, plN(t, ex));
+const plRg = (t, ex) => t.rg && Array.isArray(t.rg[ex.id]) && t.rg[ex.id].length ? t.rg[ex.id] : null; // rozsahy jen pro tento trénink
+const plN = (t, ex) => (plRg(t, ex) || []).length || (t.n && t.n[ex.id]) || ex.sets.length;
+const plSets = (t, ex) => plRg(t, ex) || adjSets(ex.sets, plN(t, ex));
 function plRangeTxt(sets) { return sets.map(c => `${c.min}–${c.max}${c.fail ? '<sup>F</sup>' : ''}`).join(' / '); }
 function plBlock(t, focus, open) {
   const exs = t.ex.map(exById).filter(Boolean);
@@ -55,7 +56,7 @@ A['pl-n'] = b => { plRead(); const s = plDraft.sets, v = +b.dataset.v; if (v > 0
 A['pl-save'] = () => {
   plRead(); const d = plDraft; if (d.sets.some(c => !(c.min >= 1) || c.min > c.max)) return toast('Od musí být menší nebo rovno Do');
   const t = tplById(d.tid), ex = exById(d.id);
-  d.sets.forEach((c, i) => { ex.sets[i] = { ...ex.sets[i], ...c }; });
+  if (plRg(t, ex)) t.rg[ex.id] = d.sets.map(c => ({ ...c })); else d.sets.forEach((c, i) => { ex.sets[i] = { ...ex.sets[i], ...c }; });
   t.n = t.n || {}; t.n[ex.id] = d.sets.length;
   save(true); closeSheet(); render(); toast('Uloženo, platí od dalšího tréninku');
 };

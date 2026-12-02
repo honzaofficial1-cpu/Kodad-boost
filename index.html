@@ -1570,7 +1570,7 @@ html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 </head>
 <body>
 <div id="app"></div><div id="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div>
-<script>const APP_VERSION = "2.53.0";
+<script>const APP_VERSION = "2.54.0";
 const MARK = "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 994 296\"><path fill=\"currentColor\" d=\"M612 5L611 4L571 4L570 5L567 5L566 4L561 4L560 5L448 5L447 6L442 6L441 5L439 6L438 5L435 5L434 6L430 6L429 5L426 5L425 6L414 6L413 5L409 5L408 6L385 5L378 11L366 27L355 39L352 44L335 63L323 79L316 86L312 92L282 127L274 138L267 145L263 151L233 186L233 187L219 203L219 204L210 213L210 214L202 222L202 223L192 232L186 236L171 243L169 243L162 246L155 247L154 248L149 248L148 249L140 249L139 250L85 250L84 251L78 251L77 250L37 250L29 258L29 259L24 264L19 271L13 277L13 278L4 288L0 294L1 295L48 295L49 296L51 295L58 295L59 296L94 296L95 295L97 295L98 296L100 296L101 295L154 295L155 294L184 294L185 293L202 293L203 292L232 291L233 290L241 290L242 289L253 289L254 288L263 288L264 287L271 287L272 286L281 286L282 285L288 285L289 284L294 284L295 283L301 283L302 282L313 281L314 280L328 278L332 276L336 276L337 275L352 272L358 269L361 269L362 268L367 267L369 265L379 262L393 255L408 245L433 221L436 216L448 203L456 192L477 168L485 157L492 150L494 146L506 133L506 132L521 115L525 109L544 88L548 82L560 69L563 64L570 57L570 56L578 48L578 47L589 35L594 28L602 20L604 16L611 9ZM994 1L993 0L974 0L973 1L967 1L966 0L964 0L963 1L866 1L865 2L860 2L859 1L842 2L840 1L839 2L804 2L794 7L792 7L786 11L784 11L777 15L775 15L760 23L758 23L749 28L747 28L734 35L732 35L717 43L715 43L706 48L704 48L696 53L694 53L689 56L685 57L683 59L681 59L670 65L668 65L658 70L656 72L647 76L645 78L636 82L634 84L629 86L624 90L619 92L614 96L606 100L586 115L579 119L575 123L559 135L554 140L553 140L537 155L536 155L502 190L502 193L509 191L512 189L529 184L532 182L538 181L549 176L555 175L558 173L566 171L569 169L586 164L589 162L597 160L606 168L606 169L620 185L632 201L655 228L663 239L677 255L680 260L686 266L694 277L704 288L749 288L750 287L755 287L756 288L760 288L761 287L914 287L916 286L916 284L896 264L895 264L827 199L826 199L797 171L796 171L776 151L775 151L766 142L765 142L757 133L749 127L736 113L736 109L742 104L747 103L757 98L762 97L767 94L777 91L782 88L784 88L787 86L789 86L792 84L794 84L797 82L802 81L807 78L809 78L812 76L814 76L817 74L824 72L829 69L831 69L844 63L849 62L854 59L856 59L861 56L863 56L866 54L873 52L878 49L880 49L883 47L885 47L898 41L903 40L910 36L912 36L920 32L925 31L937 25L939 25L942 23L944 23L947 21L949 21L952 19L954 19L957 17L959 17L962 15L969 13L974 10L976 10L979 8L981 8L984 6L993 3Z\"/></svg>";
 // ===== Výchozí knihovna cviků (informace jsou skryté pod „Info o cviku“) =====
 const R = (min, max, fail = true) => ({ min, max, fail });
@@ -7857,8 +7857,9 @@ function plTpls() {
   (p && p.on && p.cycle || []).forEach(d => { const t = d && tplById(d.tid); if (t && !seen.has(t.id)) { seen.add(t.id); out.push({ t, focus: d.focus || '' }); } });
   return { main: out, rest: S.templates.filter(t => !seen.has(t.id)) };
 }
-const plN = (t, ex) => (t.n && t.n[ex.id]) || ex.sets.length;
-const plSets = (t, ex) => adjSets(ex.sets, plN(t, ex));
+const plRg = (t, ex) => t.rg && Array.isArray(t.rg[ex.id]) && t.rg[ex.id].length ? t.rg[ex.id] : null; // rozsahy jen pro tento trénink
+const plN = (t, ex) => (plRg(t, ex) || []).length || (t.n && t.n[ex.id]) || ex.sets.length;
+const plSets = (t, ex) => plRg(t, ex) || adjSets(ex.sets, plN(t, ex));
 function plRangeTxt(sets) { return sets.map(c => `${c.min}–${c.max}${c.fail ? '<sup>F</sup>' : ''}`).join(' / '); }
 function plBlock(t, focus, open) {
   const exs = t.ex.map(exById).filter(Boolean);
@@ -7908,7 +7909,7 @@ A['pl-n'] = b => { plRead(); const s = plDraft.sets, v = +b.dataset.v; if (v > 0
 A['pl-save'] = () => {
   plRead(); const d = plDraft; if (d.sets.some(c => !(c.min >= 1) || c.min > c.max)) return toast('Od musí být menší nebo rovno Do');
   const t = tplById(d.tid), ex = exById(d.id);
-  d.sets.forEach((c, i) => { ex.sets[i] = { ...ex.sets[i], ...c }; });
+  if (plRg(t, ex)) t.rg[ex.id] = d.sets.map(c => ({ ...c })); else d.sets.forEach((c, i) => { ex.sets[i] = { ...ex.sets[i], ...c }; });
   t.n = t.n || {}; t.n[ex.id] = d.sets.length;
   save(true); closeSheet(); render(); toast('Uloženo, platí od dalšího tréninku');
 };
@@ -9276,6 +9277,48 @@ document.addEventListener('input', ev => {
   after(u2, idIn(u2, /^Tlak na ramena/), idIn(u2, /^Stahování horní kladky/));
   after(u2, idIn(u2, P), idIn(u2, /^Tlak na ramena/));
   S.settings.migUpp4 = 1; save(true);
+})();
+
+// ===================== v2.54: Upper 1 / Upper 2 přesně podle zadání (pořadí, série, rozsahy) =====================
+// rozsahy jen pro jeden trénink (t.rg) – při startu tréninku se použijí pro daný cvik
+const _68add = addEntry;
+addEntry = function (s, exId, n) {
+  const tp = s && s.tid && tplById(s.tid); const rg = tp && tp.rg && tp.rg[exId];
+  if (!rg || !rg.length) return _68add(s, exId, n);
+  const r = _68add(s, exId, rg.length); const e = s.entries[s.entries.length - 1];
+  if (e && e.exId === exId) { e.rg = rg.map(c => ({ ...c })); e.n = rg.length; rgApplyEntry(e, e.rg); e.sets.length = rg.length; }
+  return r;
+};
+const _68rgs = A['rg-save'];
+A['rg-save'] = b => {
+  const s = sesById(view.id); const e = s && s.entries[rgDraft.idx]; const tp = s && s.tid && tplById(s.tid);
+  if (!e || !tp || !tp.rg || !tp.rg[e.exId]) return _68rgs(b);
+  if (!rgValid()) return; tp.rg[e.exId] = rgDraft.sets.map(c => ({ ...c })); tp.n = tp.n || {}; tp.n[e.exId] = tp.rg[e.exId].length;
+  e.rg = tp.rg[e.exId].map(c => ({ ...c })); e.n = e.rg.length; rgApplyEntry(e, e.rg); refillWeights(s); save(true); closeSheet(); render(); toast('Uloženo pro ' + tp.name);
+};
+(function () {
+  if (S.settings.migUpp5) return;
+  const R = (a, b, f) => ({ min: a, max: b, fail: !!f });
+  const U1 = [['T-bar s oporou hrudníku, široký úchop', [R(5, 7), R(7, 9)]], ['Šikmý tlak na stroji, úzký úchop', [R(5, 7), R(7, 9)]], ['Stahování horní kladky širokým nadhmatem', [R(5, 7)]],
+    ['Upažování na stroji', [R(5, 7), R(6, 9)]], ['Pullover na stroji', [R(5, 8)]], ['Pec deck obouruč', [R(5, 7), R(6, 9)]], ['Tricepsové stlačování lana jednoruč', [R(5, 7), R(7, 9)]],
+    ['Tricepsová extenze nad hlavou s jednoručkou jednoruč', [R(5, 8)]], ['Preacher curl jednoruč', [R(5, 7), R(7, 9)]], ['Upažování na kladce jednoruč', [R(7, 9)]],
+    ['Reverse pec deck delt flys', [R(5, 8, 1)]], ['Bicepsový zdvih na kladce nadhmatem', [R(5, 7)]]];
+  const U2 = [['Rovný tlak v multipressu', [R(5, 7), R(6, 8)]], ['T-bar s oporou hrudníku, úzký neutrální úchop', [R(5, 7), R(6, 9)]], ['Upažování na kladce jednoruč', [R(6, 8), R(7, 10)]],
+    ['Pullover na stroji', [R(5, 8)]], ['Tlak na ramena vsedě v multipressu', [R(4, 6), R(5, 8)]], ['Stahování horní kladky širokým nadhmatem', [R(5, 7)]], ['Pec deck obouruč', [R(5, 7), R(6, 9)]],
+    ['Incline curl', [R(5, 8), R(6, 9)]], ['Tricepsová extenze nad hlavou s jednoručkou jednoruč', [R(5, 8), R(6, 9)]], ['Tricepsové stlačování lana jednoruč', [R(5, 7)]], ['Reverse pec deck jednoruč', [R(7, 9)]]];
+  const norm = x => String(x || '').toLowerCase().replace(/\s*\+\s*kelso.*$/, '').replace(/\s+/g, ' ').trim();
+  const by = n => S.exercises.find(e => norm(e.name) === norm(n)) || S.exercises.find(e => norm(e.name).startsWith(norm(n)));
+  const u1 = S.templates.find(t => t.name === 'Upper 1'), u2 = S.templates.find(t => t.name === 'Upper 2');
+  const all = [...U1, ...U2].map(([n]) => [n, by(n)]); const miss = all.filter(x => !x[1]).map(x => x[0]);
+  if (!u1 || !u2 || miss.length) { S.settings.migUpp5miss = miss; setTimeout(() => toast('Plán neupraven – chybí cvik: ' + (miss.join(', ') || 'Upper 1/2')), 1500); return; }
+  // společné rozsahy cviku: 2sériový zápis určuje oba rozsahy; 1sériový jen top, pokud cvik jinde 2sériový není
+  const spec = {}; [...U1, ...U2].forEach(([n, sets]) => { const id = by(n).id; (spec[id] = spec[id] || []).push(sets); });
+  Object.entries(spec).forEach(([id, L]) => { const ex = exById(id); const two = L.find(x => x.length >= 2);
+    if (two) ex.sets = two.map(c => ({ ...c })); else { ex.sets = ex.sets.length ? ex.sets.map(c => ({ ...c })) : [{ ...L[0][0] }]; ex.sets[0] = { ...L[0][0] }; } });
+  const apply = (t, L) => { t.ex = []; t.n = {}; t.rg = {}; L.forEach(([n, sets]) => { const ex = by(n); t.ex.push(ex.id); t.n[ex.id] = sets.length;
+    const def = adjSets(ex.sets, sets.length); if (sets.some((c, i) => !def[i] || def[i].min !== c.min || def[i].max !== c.max || !!def[i].fail !== c.fail)) t.rg[ex.id] = sets.map(c => ({ ...c })); }); };
+  apply(u1, U1); apply(u2, U2);
+  delete S.settings.migUpp5miss; S.settings.migUpp5 = 1; save(true);
 })();
 
 render();
