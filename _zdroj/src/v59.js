@@ -151,7 +151,7 @@ function dnesHTML() {
     ${row('sleep', 'Spánek', sleepH != null ? `${nf(sleepH, 1)} h${d.sleepQ ? ` · ${d.sleepQ}/5` : ''}` : '–', 'cíl 8–9 h')}
     ${row('steps', 'Kroky', d.steps != null ? thou(d.steps) : '–', `cíl ${thou(G.step)}`)}
     ${row('fluid', 'Tekutiny', d.fluidOk ? `${kg(G.fluid)} l ✓` : `${kg(G.fluid)} l`, d.fluidOk ? 'splněno' : 'klepni, až vypiješ')}
-    ${row('food', 'Jídelníček', ok + jn ? `${ok}/4 podle plánu${jn ? ` · ${jn} jinak` : ''}` : '–', d.foodNote ? esc(d.foodNote) : 'z odškrtnutých jídel')}
+    ${row('food', 'Jídelníček', ok + jn ? `${ok}/${SLOTS.length} podle plánu${jn ? ` · ${jn} jinak` : ''}` : '–', d.foodNote ? esc(d.foodNote) : 'z odškrtnutých jídel')}
     ${row('fat', 'Únava', d.fatigue ? `${d.fatigue}/5` : '–', '1 svěží · 5 vyřízený')}
     ${row('sore', 'Bolest svalů', d.sore && d.sore.v != null ? `${esc(d.sore.part || '')} ${d.sore.v}/10` : '–', '')}
     ${row('joint', 'Klouby, šlachy', d.joint && d.joint.v != null ? `${esc(d.joint.place || '')} ${d.joint.v}/10` : '–', '')}
