@@ -69,8 +69,9 @@ function planDayF(w, di, k) {
 }
 // moduly podle kroku: vrací {slot: [{surovina,g,typ}]}
 function stepMods(step, day) {
-  const U = JD.urovne_prijmu, R = RX(), out = { snidane: [], obed: [], svacina: [], vecere: [] };
-  const list = step > 0 ? U.poradi_nahoru.slice(0, step) : step < 0 ? U.poradi_dolu.slice(0, -step) : [];
+  const U = JD.urovne_prijmu, R = RX(), out = { snidane: [], obed: [], svacina: [], vecere: [], pate_jidlo: [] };
+  if (step > 0) return stepModsUp(step, day);
+  const list = step < 0 ? U.poradi_dolu.slice(0, -step) : [];
   list.forEach(m => {
     const rec = R[day.jidla[m.slot]]; if (!rec) return; const sign = step < 0 ? -1 : 1;
     if (m.typ === 'priloha' && rec.modul_prilohy) out[m.slot].push({ surovina: rec.modul_prilohy.surovina, g: sign * rec.modul_prilohy.g, typ: 'příloha' });

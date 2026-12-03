@@ -63,7 +63,7 @@ function microFood(k) {
   return t;
 }
 // suplementy z aplikace ↔ suplementy_obsah z plánu (podle názvu)
-const supKey = s => { s = String(s || '').toLowerCase(); return /d3|vitamin d/.test(s) ? 'd3' : /hořč|horc|magnes/.test(s) ? 'mg' : /omega|ryb[ií] olej|fish/.test(s) ? 'o3' : s.replace(/vilgain|\s+/g, ''); };
+const supKey = s => { s = String(s || '').toLowerCase(); return /d3|vitamin d/.test(s) ? 'd3' : /hořč|horc|magnes/.test(s) ? 'mg' : /omega|ryb[ií] olej|fish/.test(s) ? 'o3' : /kreatin|creatin/.test(s) ? 'kre' : /dark knight|protein|syrovátk|whey/.test(s) ? 'prot' : s.replace(/vilgain|\s+/g, ''); };
 function microSupp(k) {
   const f = F(); const T = (f.supTaken || {})[k] || {}; const O = JD.suplementy_obsah || []; const t = {}; const done = new Set();
   Object.keys(T).forEach(id => { const s = (f.sup || [])[+id.split(':')[0]]; if (!s) return; const key = supKey(s.name); if (done.has(key)) return; const o = O.find(x => supKey(x.nazev) === key); if (!o) return; done.add(key); Object.entries(o.obsah || {}).forEach(([n, v]) => { t[n] = (t[n] || 0) + v; }); });

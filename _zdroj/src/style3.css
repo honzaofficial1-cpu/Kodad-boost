@@ -898,3 +898,10 @@ html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 #pov .pov-in{height:auto;gap:.45em}
 #pov footer{margin-top:.2em}
 #pov .pov-b p{padding:.12em 0}
+/* v2.55: páté jídlo, mimo plán, suplementy 3.4 */
+.p5ch{display:block;width:100%;margin:-4px 0 6px;padding:8px 0 12px 40px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--hot);font-size:14px;font-weight:600}
+.p5list{display:grid;gap:8px}.p5o{display:block;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:none;color:var(--fg)}.p5o b{display:block;font-size:15px}.p5o small{color:var(--mut);font-size:13px}
+.p5o.on{border-color:#2E8B57;box-shadow:inset 0 0 0 1px #2E8B57}
+.fmeal.off .fmn b{color:var(--fg)}.tag.op{background:#F6E7D8;color:#8A4B12}
+.fsteps li small{display:block;color:var(--mut);font-size:12px}
+.s34{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.s34 b{display:block;font-size:15px}.s34 small{color:var(--mut);font-size:13px}.s34 p{margin:4px 0 0;font-size:12px;color:var(--mut)}.s34 .btn{flex:none;padding:0 16px;height:38px}
