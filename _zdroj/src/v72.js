@@ -24,9 +24,5 @@ A['dn-ed'] = b => {
 const _72rs = A['rn-save'];
 A['rn-save'] = b => { _72rs(b); closeSheet(); };
 A['dn-mery'] = () => go('mery', { t: 'miry', md: today() });
-// připomínky v Jídle: vážení vede na úvod, nákupy podle plánu (ne / út / čt)
-const _72rem = remindersF;
-remindersF = function (k) {
-  return _72rem(k).filter(x => !/^Nákup N\d/.test(x[0])).map(x => x[0] === 'Ranní vážení' ? [x[0], x[1], 'home'] : x)
-    .concat(SHOP_DOW.includes(new Date().getDay()) ? [['Nákup', `do ${fday(nextShop(today()))} podle plánu`, 'f-nakup']] : []);
-};
+// recept: gramáže přesně pro ten den (včetně „o 30 g méně k obědu“ za ořechy/kefír)
+rcpData = withUP(rcpData);

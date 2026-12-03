@@ -345,11 +345,10 @@ A['f-export'] = async () => {
 // ---------- připomínky a upozornění ----------
 function remindersF(k) {
   const f = F(); const di = dIdx(today()); const out = [];
-  if (!BD().days[today()]?.weight) out.push(['Ranní vážení', 'nalačno, po toaletě', 'mery']);
+  if (!BD().days[today()]?.weight) out.push(['Ranní vážení', 'nalačno, po toaletě', 'home']);
   if (di === 6) out.push(['Neděle: pas a týdenní hodnocení', 'pas ráno nalačno, ve výši pupku', 'f-vyvoj']);
   if (f.start) { const wi = Math.floor((toU(today()) - toU(f.start)) / (7 * DMS)); if (di === 6 && wi % 4 === 3) out.push(['Obvody a fotky', 'jednou za 4 týdny', 'mery']); }
-  if (di === 5) out.push(['Nákup N1', 'víkendový nákup na Po–St', 'f-nakup']);
-  if (di === 2) out.push(['Nákup N2', 'středeční nákup na Čt–Ne', 'f-nakup']);
+  if (typeof SHOP_DOW !== 'undefined' && SHOP_DOW.includes(new Date().getDay())) out.push(['Nákup', `do ${fday(nextShop(today()))} podle plánu`, 'f-nakup']);
   supAlerts().forEach(({ s, st }) => out.push([`${s.name} ${st.daysLeft <= 2 ? 'skoro došel' : 'dochází'}`, st.end ? `vydrží do ${fday(st.end)}` : 'došel', 'f-sup', st.daysLeft <= 2]));
   if (k && k !== today()) return '';
   return out.length ? `<div class="frem">${out.map(([t, d, go, crit]) => `<button class="${crit ? 'crit' : ''}" data-a="tab" data-v="${go}"><b>${t}</b><small>${d}</small></button>`).join('')}</div>` : '';
