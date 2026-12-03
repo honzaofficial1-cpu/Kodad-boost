@@ -33,10 +33,10 @@ A['f-meal'] = function (b) {
 
 // ---------- start kroku 0 (7. 12.): upozornění den předem a v den startu ----------
 function startNote() {
-  const f = F(); const s = f.calStart || '2026-12-07'; const t = today(); const d = daysBetween(t, s); if (d < 0 || d > 1) return '';
+  const f = F(); const s = STEP0; const t = today(); const d = daysBetween(t, s); if (d < 0 || d > 1) return '';
   if ((f.dismiss || {})['start' + s]) return '';
-  const msg = d === 1 ? `<b>Zítra začíná plán na 3 400 kcal</b><span>Od pondělí krok 0. Ráno se zvaž a jez podle Dnes. První týden váha klidně skočí o 1–2 kg (voda a glykogen), to je v pořádku.</span>`
-    : `<b>Dnes začíná plán na 3 400 kcal</b><span>Krok 0 a 4 týdny kalibrace. Važ se každé ráno (stačí aspoň 3× týdně). Po kalibraci ti appka řekne, jestli přidat.</span>`;
+  const msg = d === 1 ? `<b>Zítra začíná plán na 3 400 kcal</b><span>Od neděle krok 0, kalibrace běží od pondělí. Ráno se zvaž a jez podle Dnes. První týden váha klidně skočí o 1–2 kg (voda a glykogen), to je v pořádku.</span>`
+    : `<b>Dnes začíná plán na 3 400 kcal</b><span>Krok 0. Od zítřka 4 týdny kalibrace. Važ se každé ráno (stačí aspoň 3× týdně). Po kalibraci ti appka řekne, jestli přidat.</span>`;
   return `<div class="startn">${msg}<button data-a="start-ok" data-v="${s}" aria-label="Zavřít">${ico('x')}</button></div>`;
 }
 A['start-ok'] = b => { const f = F(); (f.dismiss = f.dismiss || {})['start' + b.dataset.v] = 1; save(); render(); };

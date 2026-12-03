@@ -905,3 +905,10 @@ html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 .fmeal.off .fmn b{color:var(--fg)}.tag.op{background:#F6E7D8;color:#8A4B12}
 .fsteps li small{display:block;color:var(--mut);font-size:12px}
 .s34{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.s34 b{display:block;font-size:15px}.s34 small{color:var(--mut);font-size:13px}.s34 p{margin:4px 0 0;font-size:12px;color:var(--mut)}.s34 .btn{flex:none;padding:0 16px;height:38px}
+/* v2.56: výhled */
+.vhl{margin:28px 0 0}
+.vhbig{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}.vhbig>div{border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.vhbig span{display:block;font-size:12px;color:var(--mut)}.vhbig b{display:block;font-size:24px;margin:2px 0;font-variant-numeric:tabular-nums}.vhbig small{font-size:12px;color:var(--mut)}
+.vhn{font-size:12px;color:var(--mut);margin:6px 2px 10px;line-height:1.4}
+.vht{border-top:1px solid var(--line)}.vhr{display:grid;grid-template-columns:1.4fr 1fr .8fr 1fr;gap:6px;padding:7px 2px;border-bottom:1px solid var(--line);font-size:13px;font-variant-numeric:tabular-nums}
+.vhr.h{color:var(--mut);font-size:12px}.vhr span:not(:first-child){text-align:right}.vhr.chg{font-weight:600}.vhr i{font-style:normal;color:#2E8B57}

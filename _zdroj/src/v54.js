@@ -73,11 +73,12 @@ A['f-meal'] = function (b) {
 };
 
 // ---------- JÍDLO: od pondělí 7. 12. 2026 krok 0 (verze 3 400) a od něj kalibrace ----------
-const CAL2 = '2026-12-07';
+const CAL2 = '2026-12-07'; // kalibrace (týdny Po–Ne) od pondělí
+const STEP0 = '2026-12-06'; // krok 0 už od neděle
 (function () {
   const f = F(); if (!f.calStart) { f.calStart = CAL2; save(true); }
-  if (today() >= CAL2 && !S.settings.krok0_0712) {
-    if (f.step !== 0) setStep(0, 'plán: od 7. 12. finální verze 3 400');
+  if (today() >= STEP0 && !S.settings.krok0_0712) {
+    if (f.step !== 0) setStep(0, 'plán: od 6. 12. finální verze 3 400');
     const P = phase(); P.from = CAL2; S.settings.krok0_0712 = 1; save(true);
   }
 })();
@@ -86,8 +87,8 @@ const _54cal = calibState;
 calibState = function () { const f = F(); const st = f.start; if (f.calStart && st) f.start = f.calStart; try { return _54cal.apply(this, arguments); } finally { f.start = st; } };
 const _54fplan = XV['f-plan'];
 XV['f-plan'] = function () {
-  const h = _54fplan(); const f = F(); if (today() >= (f.calStart || CAL2)) return h;
-  const note = `<div class="fnote54"><b>Od pondělí ${fday(f.calStart || CAL2).replace(/^\S+ /, '')}: krok 0 · verze 3 400</b><span>Přepne se samo. Od toho dne běží 4 týdny kalibrace (první týden se nehodnotí). Do té doby si krok měníš ručně jako teď.</span></div>`;
+  const h = _54fplan(); const f = F(); if (today() >= STEP0) return h;
+  const note = `<div class="fnote54"><b>Od neděle ${fday(STEP0).replace(/^\S+ /, '')}: krok 0 · verze 3 400</b><span>Přepne se samo. Od pondělí ${fday(f.calStart || CAL2).replace(/^\S+ /, '')} běží 4 týdny kalibrace (první týden se nehodnotí). Do té doby si krok měníš ručně jako teď.</span></div>`;
   const h2 = h.replace(/(Kalibrace)\s*[–-]\s*týden\s*[-−–]?\d+\s*ze\s*\d+/i, `$1 od ${fday(f.calStart || CAL2).replace(/^\S+ /, '')}`); const i = h2.indexOf('</header>'); return i < 0 ? h2 : h2.slice(0, i + 9) + note + h2.slice(i + 9);
 };
 
