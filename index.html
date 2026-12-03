@@ -1580,11 +1580,17 @@ html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 .vhn{font-size:12px;color:var(--mut);margin:6px 2px 10px;line-height:1.4}
 .vht{border-top:1px solid var(--line)}.vhr{display:grid;grid-template-columns:1.4fr 1fr .8fr 1fr;gap:6px;padding:7px 2px;border-bottom:1px solid var(--line);font-size:13px;font-variant-numeric:tabular-nums}
 .vhr.h{color:var(--mut);font-size:12px}.vhr span:not(:first-child){text-align:right}.vhr.chg{font-weight:600}.vhr i{font-style:normal;color:#2E8B57}
+/* v2.57: tip čitelný i ve světlém Jídle */
+.tip .tipb b{color:#fff}
+html.food .tip{background:#fff;color:#14211A;border:1px solid #D5E2D9;box-shadow:0 10px 30px rgba(20,33,26,.14)}
+html.food .tip .tipb b{color:#14211A}html.food .tip .tipb small{color:#2E8B57}html.food .tip .tipw{color:#5B6B61}html.food .tip .tipx{color:#5B6B61}
+html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rgbuy button.on small,html.food .rgbuy button.on b{color:#fff}
+.rano.insheet{border:0;padding:0;margin:0}
 </style>
 </head>
 <body>
 <div id="app"></div><div id="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div>
-<script>const APP_VERSION = "2.56.1";
+<script>const APP_VERSION = "2.57.0";
 const MARK = "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 994 296\"><path fill=\"currentColor\" d=\"M612 5L611 4L571 4L570 5L567 5L566 4L561 4L560 5L448 5L447 6L442 6L441 5L439 6L438 5L435 5L434 6L430 6L429 5L426 5L425 6L414 6L413 5L409 5L408 6L385 5L378 11L366 27L355 39L352 44L335 63L323 79L316 86L312 92L282 127L274 138L267 145L263 151L233 186L233 187L219 203L219 204L210 213L210 214L202 222L202 223L192 232L186 236L171 243L169 243L162 246L155 247L154 248L149 248L148 249L140 249L139 250L85 250L84 251L78 251L77 250L37 250L29 258L29 259L24 264L19 271L13 277L13 278L4 288L0 294L1 295L48 295L49 296L51 295L58 295L59 296L94 296L95 295L97 295L98 296L100 296L101 295L154 295L155 294L184 294L185 293L202 293L203 292L232 291L233 290L241 290L242 289L253 289L254 288L263 288L264 287L271 287L272 286L281 286L282 285L288 285L289 284L294 284L295 283L301 283L302 282L313 281L314 280L328 278L332 276L336 276L337 275L352 272L358 269L361 269L362 268L367 267L369 265L379 262L393 255L408 245L433 221L436 216L448 203L456 192L477 168L485 157L492 150L494 146L506 133L506 132L521 115L525 109L544 88L548 82L560 69L563 64L570 57L570 56L578 48L578 47L589 35L594 28L602 20L604 16L611 9ZM994 1L993 0L974 0L973 1L967 1L966 0L964 0L963 1L866 1L865 2L860 2L859 1L842 2L840 1L839 2L804 2L794 7L792 7L786 11L784 11L777 15L775 15L760 23L758 23L749 28L747 28L734 35L732 35L717 43L715 43L706 48L704 48L696 53L694 53L689 56L685 57L683 59L681 59L670 65L668 65L658 70L656 72L647 76L645 78L636 82L634 84L629 86L624 90L619 92L614 96L606 100L586 115L579 119L575 123L559 135L554 140L553 140L537 155L536 155L502 190L502 193L509 191L512 189L529 184L532 182L538 181L549 176L555 175L558 173L566 171L569 169L586 164L589 162L597 160L606 168L606 169L620 185L632 201L655 228L663 239L677 255L680 260L686 266L694 277L704 288L749 288L750 287L755 287L756 288L760 288L761 287L914 287L916 286L916 284L896 264L895 264L827 199L826 199L797 171L796 171L776 151L775 151L766 142L765 142L757 133L749 127L736 113L736 109L742 104L747 103L757 98L762 97L767 94L777 91L782 88L784 88L787 86L789 86L792 84L794 84L797 82L802 81L807 78L809 78L812 76L814 76L817 74L824 72L829 69L831 69L844 63L849 62L854 59L856 59L861 56L863 56L866 54L873 52L878 49L880 49L883 47L885 47L898 41L903 40L910 36L912 36L920 32L925 31L937 25L939 25L942 23L944 23L947 21L949 21L952 19L954 19L957 17L959 17L962 15L969 13L974 10L976 10L979 8L981 8L984 6L993 3Z\"/></svg>";
 // ===== Výchozí knihovna cviků (informace jsou skryté pod „Info o cviku“) =====
 const R = (min, max, fail = true) => ({ min, max, fail });
@@ -5508,7 +5514,7 @@ const _17fden = XV['f-den'];
 XV['f-den'] = withUP(function () {
   let h = _17fden(); const k = view.d || today(); const c = cyc(k); if (!c || c.before) return h; const day = planDayF(c.w, c.di, k); const R = RX();
   (day.upMeal || []).forEach(m => { const r = R[day.jidla[m.slot]]; const base = r.suroviny.find(i => i.surovina === m.surovina); const nm = SUR(m.surovina).nazev.split(' (')[0].toLowerCase();
-    h = h.replace(`${m.g} g ${nm}`, `${nm} ${base.g + m.g} g`); });
+    h = h.replace(`${m.g} g ${nm}`, `${nm} ${base.g + m.g} g místo ${base.g} g`); });
   return h;
 });
 XV['f-tyden'] = withUP(XV['f-tyden']);
@@ -9521,6 +9527,68 @@ XV['f-vyvoj'] = function () {
   const h = _70vy(); const box = vyhledHTML(); if (!box) return h;
   const i = h.indexOf('<div class="pokplan">'); if (i >= 0) return h.slice(0, i) + box + h.slice(i);
   const j = h.lastIndexOf('</div>' + tabs()); return j < 0 ? h : h.slice(0, j) + box + h.slice(j);
+};
+
+// ===================== v2.57: jednodušší nákup – kdy jdu, od kdy, na kolik dní =====================
+const SHOP_DOW = [0, 2, 4]; // plán: nákup ne / út / čt
+const nextShop = k => { for (let i = 1; i <= 7; i++) { const d = addDays(pdate(k), i); if (SHOP_DOW.includes(d.getDay())) return dkey(d); } return dkey(addDays(pdate(k), 3)); };
+const plus = (k, n) => dkey(addDays(pdate(k), n));
+function rngDefault() { const b = today(); const from = plus(b, 1); return { buy: b, from, to: nextShop(b), auto: 1 }; }
+const _71nakup = XV['f-nakup'];
+XV['f-nakup'] = function () {
+  if (view.list !== 'Z') view.list = 'R';
+  const f = F(); if (f.start && (!f.rng || !f.rng.buy || f.rng.buy < today())) { f.rng = rngDefault(); save(); }
+  let h = _71nakup();
+  const segs = `<div class="seg">${[['R', 'Nákup'], ['Z', 'Zásoba doma']].map(([v, l]) => `<button data-a="f-list" data-v="${v}" class="${v === view.list ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  h = h.replace(/<div class="seg">(?:(?!<\/div>)[\s\S])*?data-a="f-list"[\s\S]*?<\/div>/, segs);
+  if (view.list !== 'R' || !f.rng) return h;
+  const r = f.rng; const n = daysBetween(r.from, r.to) + 1; const ns = nextShop(r.buy); const fromToday = r.from === r.buy;
+  const lens = [['plan', `Do dalšího nákupu (${DOW[pdate(ns).getDay()]})`], [2, '2 dny'], [3, '3 dny'], [4, '4 dny'], [7, 'Týden']];
+  const isPlan = r.to === ns;
+  const box = `<div class="lbl" style="margin:16px 2px 8px">Od kdy</div>
+    <div class="seg nk2">${[[1, r.buy === today() ? 'Od dneška' : 'Od dne nákupu'], [0, 'Od dalšího dne']].map(([v, l]) => `<button data-a="nk-from" data-v="${v}" class="${(v === 1) === fromToday ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <div class="lbl" style="margin:16px 2px 8px">Na kolik dní</div>
+    <div class="chips">${lens.map(([v, l]) => `<button class="chip ${v === 'plan' ? (isPlan ? 'on' : '') : (!isPlan && n === v ? 'on' : '')}" data-a="nk-len" data-v="${v}">${l}</button>`).join('')}</div>`;
+  h = h.replace(/<div class="lbl" style="margin:16px 2px 8px">Na které dny[\s\S]*?<div class="chips" style="margin-top:10px">[\s\S]*?<\/div>/, box);
+  return h;
+};
+A['nk-from'] = b => { const r = F().rng; const n = daysBetween(r.from, r.to); const plan = r.to === nextShop(r.buy); r.from = b.dataset.v === '1' ? r.buy : plus(r.buy, 1); r.to = plan ? nextShop(r.buy) : plus(r.from, n); if (r.to < r.from) r.to = r.from; save(); const y = $('#app').scrollTop; render(); $('#app').scrollTop = y; };
+A['nk-len'] = b => { const r = F().rng; r.to = b.dataset.v === 'plan' ? nextShop(r.buy) : plus(r.from, +b.dataset.v - 1); if (r.to < r.from) r.to = r.from; save(); const y = $('#app').scrollTop; render(); $('#app').scrollTop = y; };
+// den nákupu: zachovat „od dneška / od dalšího dne“ i délku
+A['rg-buy'] = b => { const r = F().rng; const fromBuy = r.from === r.buy; const plan = r.to === nextShop(r.buy); const n = daysBetween(r.from, r.to);
+  r.buy = b.dataset.v; r.from = fromBuy ? r.buy : plus(r.buy, 1); r.to = plan ? nextShop(r.buy) : plus(r.from, n); save(); render(); };
+
+// ===================== v2.57: jedna karta Dnešek – váha, spánek, míry i denní hodnocení na jednom místě =====================
+const _72rano = ranoHTML;
+ranoHTML = () => ''; // samostatný blok Ráno už není, je součástí Dnešku
+function ranoForm() { const e = rnEdit; rnEdit = true; try { return _72rano(); } finally { rnEdit = e; } }
+function meryRow() {
+  const L = Object.keys(BD().meas || {}).sort(); const lm = L[L.length - 1]; const ago = lm ? daysBetween(lm, today()) : null;
+  const sub = 'pas 1× týdně · obvody, InBody a fotky 1× za 4 týdny';
+  const v = lm == null ? 'zapsat' : ago === 0 ? 'dnes' : ago === 1 ? 'včera' : `před ${ago} dny`;
+  return `<button class="dnr" data-a="dn-mery"><span>Míry</span><b>${v}</b><small>${sub}</small></button>`;
+}
+const _72dn = dnesHTML;
+dnesHTML = function () {
+  const h = _72dn(); const k = today(); const d = BD().days[k] || {}; const w = wDay(k); const sl = d.sleep ?? w?.sleepH; const sick = !!S.days[k]?.sick;
+  const rows = `<button class="dnr" data-a="dn-ed" data-v="rano"><span>Váha</span><b>${d.weight != null ? kg(d.weight) + ' kg' : 'zvážit'}</b><small>${d.weight != null ? (sick ? 'nemocný' : 'ráno nalačno') : 'ráno nalačno, po záchodě'}</small></button>`
+    + `<button class="dnr" data-a="dn-ed" data-v="rano"><span>Spánek</span><b>${sl != null ? nf(sl, 1) + ' h' : '–'}</b><small>${d.sleepQ ? `kvalita ${d.sleepQ}/5` : d.sleep == null && w?.sleepH != null ? 'z WHOOPu' : 'hodiny a kvalita'}</small></button>`;
+  const i = h.indexOf('</div>', h.indexOf('<div class="dnh">')); let out = i < 0 ? h : h.slice(0, i + 6) + rows + h.slice(i + 6);
+  return out.replace(/<\/section>\s*$/, meryRow() + '</section>');
+};
+const _72ed = A['dn-ed'];
+A['dn-ed'] = b => {
+  if (b.dataset.v !== 'rano') return _72ed(b);
+  sheet(`<h2>Ráno</h2>${ranoForm().replace('<section class="rano">', '<section class="rano insheet">').replace(/<div class="dnh">[\s\S]*?<\/div>/, '<p class="mut" style="margin:0 0 10px">Nalačno, po záchodě. Spánek se doplní z WHOOPu, když ho nezadáš.</p>')}`);
+};
+const _72rs = A['rn-save'];
+A['rn-save'] = b => { _72rs(b); closeSheet(); };
+A['dn-mery'] = () => go('mery', { t: 'miry', md: today() });
+// připomínky v Jídle: vážení vede na úvod, nákupy podle plánu (ne / út / čt)
+const _72rem = remindersF;
+remindersF = function (k) {
+  return _72rem(k).filter(x => !/^Nákup N\d/.test(x[0])).map(x => x[0] === 'Ranní vážení' ? [x[0], x[1], 'home'] : x)
+    .concat(SHOP_DOW.includes(new Date().getDay()) ? [['Nákup', `do ${fday(nextShop(today()))} podle plánu`, 'f-nakup']] : []);
 };
 
 render();

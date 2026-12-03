@@ -912,3 +912,9 @@ html.food .tst button.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
 .vhn{font-size:12px;color:var(--mut);margin:6px 2px 10px;line-height:1.4}
 .vht{border-top:1px solid var(--line)}.vhr{display:grid;grid-template-columns:1.4fr 1fr .8fr 1fr;gap:6px;padding:7px 2px;border-bottom:1px solid var(--line);font-size:13px;font-variant-numeric:tabular-nums}
 .vhr.h{color:var(--mut);font-size:12px}.vhr span:not(:first-child){text-align:right}.vhr.chg{font-weight:600}.vhr i{font-style:normal;color:#2E8B57}
+/* v2.57: tip čitelný i ve světlém Jídle */
+.tip .tipb b{color:#fff}
+html.food .tip{background:#fff;color:#14211A;border:1px solid #D5E2D9;box-shadow:0 10px 30px rgba(20,33,26,.14)}
+html.food .tip .tipb b{color:#14211A}html.food .tip .tipb small{color:#2E8B57}html.food .tip .tipw{color:#5B6B61}html.food .tip .tipx{color:#5B6B61}
+html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rgbuy button.on small,html.food .rgbuy button.on b{color:#fff}
+.rano.insheet{border:0;padding:0;margin:0}

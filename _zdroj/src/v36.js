@@ -147,7 +147,7 @@ const _17fden = XV['f-den'];
 XV['f-den'] = withUP(function () {
   let h = _17fden(); const k = view.d || today(); const c = cyc(k); if (!c || c.before) return h; const day = planDayF(c.w, c.di, k); const R = RX();
   (day.upMeal || []).forEach(m => { const r = R[day.jidla[m.slot]]; const base = r.suroviny.find(i => i.surovina === m.surovina); const nm = SUR(m.surovina).nazev.split(' (')[0].toLowerCase();
-    h = h.replace(`${m.g} g ${nm}`, `${nm} ${base.g + m.g} g`); });
+    h = h.replace(`${m.g} g ${nm}`, `${nm} ${base.g + m.g} g místo ${base.g} g`); });
   return h;
 });
 XV['f-tyden'] = withUP(XV['f-tyden']);
