@@ -1,56 +1,144 @@
 {
- "week": "2026-11-30",
- "created": "2026-11-29",
+ "week": "2026-12-07",
+ "created": "2026-12-06",
  "by": "Claude",
  "ideas": [
   {
-   "id": "2026-11-30-1",
-   "title": "Anděl, nebo čert? Gym edice",
+   "id": "2026-12-07-1",
+   "title": "Tier list: dárky pro člověka, co chodí do gymu",
    "category": "KAM",
-   "format": "RYCHLOVKY ⚡",
-   "why": "Mikuláš je v sobotu 5. 12. Red flag/green flag jsi bral – tohle je mikulášská verze. Vydej 4.–5. 12.",
-   "how": "Mluvíš od první vteřiny. Hlas řekne situaci, ty ANDĚL 😇 / ČERT 😈 a jednu větu. Klidně s rohama z papíru 😄",
+   "format": "TIER LIST 📊",
+   "why": "Lidi teď hledají dárky – tohle si uloží a pošlou. Vydej do 18. 12., ať to stihnou koupit.",
+   "how": "Tabule S–F + SATAN, mluvíš od první vteřiny, ke každé věci kartička. 30–40 s.",
    "hook": {
-    "say": "Hlas: Nechá pot na lavičce? → Čert. A pořádnej.",
-    "see": "Já do kamery v gymu – mluvím od první vteřiny",
-    "txt": "ANDĚL, NEBO ČERT? 😇😈"
+    "say": "Permanentka do gymu jako dárek? SATAN tier. Pokud o ni sám nestál.",
+    "see": "Já před tabulí, permanentka letí do SATAN",
+    "txt": "TIER LIST: DÁRKY PRO GYM ČLOVĚKA 🎁"
    },
    "body": [
     {
-     "say": "Hlas: Vrací činky na místo? → Anděl.",
+     "say": "Hlas: Trhačky. → S tier. Levný a každej je využije.",
+     "see": "Do S"
+    },
+    {
+     "say": "Hlas: Dobrej šejkr. → A tier. Nikdy jich neni dost.",
+     "see": "Do A"
+    },
+    {
+     "say": "Hlas: Masážní pistole. → A tier. Po leg day zlatá.",
+     "see": "Do A"
+    },
+    {
+     "say": "Hlas: Kreatin. → B tier. Užitečný, ale jako dárek trochu nuda.",
+     "see": "Do B"
+    },
+    {
+     "say": "Hlas: Tričko s nápisem „No pain no gain“. → D tier. Sorry.",
+     "see": "Do D"
+    },
+    {
+     "say": "Hlas: Spalovač tuků. → F tier. To mu rovnou řekni, že je tlustej.",
+     "see": "Do F"
+    }
+   ],
+   "end": "Nejlepší dárek? Něco, co fakt použije každej trénink.",
+   "cta": "Co bys chtěl ty? 👇",
+   "caption": "Dárky pro gym člověka od S po SATAN 🎁 #tierlist #darky #vanoce #gym",
+   "shots": [
+    {
+     "text": "Já před tier tabulí – všechny odpovědi",
+     "type": "me",
+     "place": "Doma"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-2",
+   "title": "Co bych řekl 17letýmu sobě",
+   "category": "KAM",
+   "format": "PŘÍBĚH 🌊",
+   "why": "Tvoje vlastní cesta (pod 70 kg na 2 metry, Lolko, covid, začátek cvičení) – lidi tě sledují kvůli příběhu, ne kvůli dalšímu tipu. Na konci roku ideální.",
+   "how": "Mluvíš do kamery od první vteřiny, klidně s fotkou ze 17 let na začátek. Mluv vlastními slovy, scénář je jen kostra.",
+   "hook": {
+    "say": "Kdybych mohl říct jednu věc sedmnáctiletýmu sobě, byla by tohle.",
+    "see": "Fotka ze 17 let → střih na mě teď",
+    "txt": "CO BYCH ŘEKL 17LETÝMU SOBĚ"
+   },
+   "body": [
+    {
+     "say": "Neboj se převlíkat na tělocviku. Za pár let budeš rád, že jsi začal.",
+     "see": "Stará fotka"
+    },
+    {
+     "say": "Nemusíš bejt nejlepší. Stačí bejt každej den o kousek lepší.",
+     "see": "Já v gymu"
+    },
+    {
+     "say": "A ten čas u Lolka? Dej půlku do gymu. Uvidíš, co se stane.",
+     "see": "Já teď"
+    }
+   ],
+   "end": "Nikdy neni pozdě začít. Já začal, když nikdo nevěřil.",
+   "cta": "Co bys řekl ty svýmu mladšímu já? 👇",
+   "caption": "Co bych řekl 17letýmu sobě 🌊 #pribeh #motivace #gym #transformace",
+   "shots": [
+    {
+     "text": "Já do kamery – celý příběh",
+     "type": "me",
+     "place": "Doma"
+    },
+    {
+     "text": "Fotka ze 17 let",
+     "type": "broll",
+     "place": "Doma"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-3",
+   "title": "Mýtus, nebo pravda? Zimní edice",
+   "category": "KAM",
+   "format": "RYCHLOVKY ⚡",
+   "why": "Mýtus/pravda jsi bral. Zima je teď hlavní téma a sauna/otužování sedí na tvoje témata.",
+   "how": "Mluvíš od první vteřiny. Hlas řekne tvrzení, ty MÝTUS / PRAVDA / NAPŮL a jedna věta. Jeden záběr.",
+   "hook": {
+    "say": "Hlas: V sauně spálíš tuk? → Mýtus. Ztratíš vodu, napiješ se a je zpátky.",
+    "see": "Já do kamery – mluvím od první vteřiny",
+    "txt": "MÝTUS, NEBO PRAVDA? ZIMA ❄️"
+   },
+   "body": [
+    {
+     "say": "Hlas: V zimě potřebuješ vitamín D? → Pravda. Většina z nás ho teď má málo – nech si ho změřit.",
      "see": ""
     },
     {
-     "say": "Hlas: Zabírá tři stroje najednou? → Čert.",
+     "say": "Hlas: Otužování zvedá imunitu? → Napůl. Lidi chyběli míň v práci, ale nemocní byli stejně.",
      "see": ""
     },
     {
-     "say": "Hlas: Zeptá se, jestli se můžete prostřídat? → Anděl.",
+     "say": "Hlas: V mrazu nemůžeš běhat? → Mýtus. Obleč se do vrstev a začni pomalu.",
      "see": ""
     },
     {
-     "say": "Hlas: Dá ti jistit, když tě vidí bojovat? → Anděl. Takovej kámoš je zlato.",
+     "say": "Hlas: V zimě se přirozeně víc přibírá? → Napůl. Spíš se míň hejbeš a víc jíš.",
      "see": ""
     },
     {
-     "say": "Hlas: Dvacet minut se natáčí u zrcadla? → … no… další.",
-     "see": ""
-    },
-    {
-     "say": "Hlas: Přijde i v prosinci, když je venku tma? → Anděl. Tohle je ta největší vlastnost.",
+     "say": "Hlas: Studená sprcha po tréninku zastaví růst svalů? → Napůl. Ledová lázeň hned po tréninku může růst zpomalit, krátká sprcha neřeš.",
      "see": ""
     }
    ],
-   "end": "Buď anděl. Aspoň v gymu.",
-   "cta": "Označ kámoše, co je čert 😈",
-   "caption": "Anděl, nebo čert v gymu? 😇😈 Označ kámoše #mikulas #gym #fitness #gymhumor",
+   "end": "Zima neni výmluva. Je to jen jiný oblečení.",
+   "cta": "Napiš další zimní mýtus 👇",
+   "caption": "Mýtus, nebo pravda? Zimní edice ❄️ #mytus #zima #otuzovani #fitness",
    "shots": [
     {
-     "text": "Já do kamery v gymu – všechny odpovědi",
+     "text": "Já do kamery – všechny odpovědi",
      "type": "me",
      "place": "Gym"
     }
-   ]
+   ],
+   "src": "Buijze a kol. 2016, PLoS One – studená sprcha: o 29 % méně absencí, počet dní nemoci stejný; Cashman a kol. 2016, AJCN – nedostatek vitamínu D v Evropě; Roberts a kol. 2015, J Physiol – pravidelná ledová lázeň po tréninku zpomalila růst svalů"
   },
   {
    "id": "2026-11-30-2",
@@ -1138,65 +1226,56 @@
  ],
  "daily": [
   {
-   "date": "2026-11-30",
-   "title": "Listopad v gymu za 15 sekund",
-   "how": "Sestřih 1s záběrů z listopadu (co máš v telefonu). Text: „Listopad: hotovo. Prosinec: 12 tréninků do Vánoc. Jdeš?“ – rovnou upoutávka na sérii.",
+   "date": "2026-12-07",
+   "title": "Pondělí: tejden začíná v gymu",
+   "how": "Budík, bunda, dveře gymu, první série. Text: „Pondělí. Bez vyjednávání.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-12-01",
-   "title": "1. prosince: trénink 1 z 12",
-   "how": "Kalendář / zápisník, zakroužkuješ dnešek, střih na první sérii. Text: „1. prosince. Trénink 1 z 12. Kdo jde se mnou? 🎄“",
+   "date": "2026-12-08",
+   "title": "Jeden cvik, co mi změnil záda",
+   "how": "Ukázka jednoho cviku ze 2 úhlů, text proč. Ukázky cviků teď letí.",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-12-02",
-   "title": "Venku mínus, v gymu tričko",
-   "how": "Venku: bunda, čepice, pára z pusy. Střih: v gymu v tričku, pot na čele. Text: „Zima? Jaká zima.“",
+   "date": "2026-12-09",
+   "title": "Středa ve 22:00: telefon pryč",
+   "how": "Odkládáš telefon mimo ložnici, zhasínáš. Text: „Nejlevnější suplement.“",
+   "format": "EZ s textem",
+   "place": "Doma"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Vánoční trhy vs. moje kroky",
+   "how": "Rychlé záběry z trhů, na konci hodinky s počtem kroků. Text: „Svařák jo, ale 15 000 kroků taky.“",
    "format": "EZ s textem",
    "place": "Venku"
   },
   {
-   "date": "2026-12-03",
-   "title": "Moje rozcvička za 30 sekund",
-   "how": "4 pohyby po 5 s (kroužení ramen, hluboký dřep, výpady, lehká série). Text u každého. Na konci: „Bez rozcvičky nejdu. Ty?“",
+   "date": "2026-12-11",
+   "title": "Pátek: 4 tréninky tento tejden ✓",
+   "how": "Zápisník, odškrtáváš. Text: „Ne dokonalej tejden. Ale odchozenej.“",
+   "format": "EZ s textem",
+   "place": "Doma"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Sobota ráno, prázdnej gym",
+   "how": "Prázdnej gym v 8:00, procházíš mezi stroji. Text: „Víkend. Náskok.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-12-04",
-   "title": "Pátek večer: odměna, nebo trénink?",
-   "how": "Text na obrazovce: „Pátek večer. Zasloužím si odměnu.“ → střih: ty v gymu s úsměvem. „Tohle je ta odměna.“",
-   "format": "EZ s textem",
-   "place": "Gym"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Mikuláš v gymu: anděl, nebo čert?",
-   "how": "Dva záběry: vracíš činku na místo (text „😇“), pak necháš činku ležet (text „😈“) a zavrtíš hlavou. Na konci: „Kterej jsi ty? 👇“",
-   "format": "EZ s textem",
-   "place": "Gym"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2. advent: druhá svíčka, druhej tejden",
-   "how": "Zapálíš druhou adventní svíčku, střih na trénink. Text: „2. advent. Do Vánoc ještě 6 tréninků. Kdo jede se mnou?“",
+   "date": "2026-12-13",
+   "title": "3. advent: tři svíčky, tři tejdny",
+   "how": "Zapálíš třetí svíčku, střih na trénink. Text: „Do Vánoc ještě jeden tejden. Dotáhnem to.“",
    "format": "EZ s textem",
    "place": "Doma"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-05",
-   "title": "Mikuláš",
-   "prep": "vydat 3.–5. 12.",
-   "why": "Čert a anděl = tvůj SATAN tier. Rychlá a vtipná věc.",
-   "ideas": [
-    "Anděl, nebo čert? Jídlo do diety (tier list se SATAN řádkem)"
-   ]
-  },
   {
    "date": "2026-12-21",
    "title": "Vánoce – poslední týden",
