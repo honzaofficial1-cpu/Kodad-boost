@@ -918,3 +918,7 @@ html.food .tip{background:#fff;color:#14211A;border:1px solid #D5E2D9;box-shadow
 html.food .tip .tipb b{color:#14211A}html.food .tip .tipb small{color:#2E8B57}html.food .tip .tipw{color:#5B6B61}html.food .tip .tipx{color:#5B6B61}
 html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rgbuy button.on small,html.food .rgbuy button.on b{color:#fff}
 .rano.insheet{border:0;padding:0;margin:0}
+/* v2.59: doporučení při výměně jídla */
+.swctx{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--card2,#F1F5F2);font-size:13px;color:var(--mut);line-height:1.4}
+.swst{display:inline-block;margin-right:6px;padding:2px 7px;border-radius:6px;background:#E3F1E7;color:#2E8B57;font-size:11px;font-weight:700;vertical-align:2px}
+.swy{color:#2E8B57;font-weight:600}
