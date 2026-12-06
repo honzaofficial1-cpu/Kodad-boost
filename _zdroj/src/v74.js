@@ -39,3 +39,11 @@ A['f-swap'] = b => {
     ${top.map(x => item(x, 1)).join('')}${top.length && rest.length ? '<p class="lbl" style="margin:14px 2px 6px">Ostatní</p>' : ''}${rest.map(x => item(x, 0)).join('')}</div>
     <div class="actions"><button class="btn" data-a="close">Zrušit</button></div>`);
 };
+// ruční výměna jídla má vždy přednost (dřív ji u svačiny přebilo pravidlo trénink/volno)
+const _74pd = planDayF;
+planDayF = function (w, di, k) {
+  const d = _74pd.apply(this, arguments); if (!d || !k) return d; const sw = (FX().swaps || {})[k]; if (!sw) return d; const R = RX();
+  Object.entries(sw).forEach(([s, kod]) => { if (!(s in d.jidla) || d.jidla[s] === kod || !R[kod]) return; const old = R[d.jidla[s]];
+    if (old) addN(d.soucet_dne, old.hodnoty_porce, -1); addN(d.soucet_dne, R[kod].hodnoty_porce); d.jidla[s] = kod; if (d.upMeal) d.upMeal = d.upMeal.filter(m => m.slot !== s); });
+  return d;
+};
