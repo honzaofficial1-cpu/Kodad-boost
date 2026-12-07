@@ -922,3 +922,23 @@ html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rg
 .swctx{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--card2,#F1F5F2);font-size:13px;color:var(--mut);line-height:1.4}
 .swst{display:inline-block;margin-right:6px;padding:2px 7px;border-radius:6px;background:#E3F1E7;color:#2E8B57;font-size:11px;font-weight:700;vertical-align:2px}
 .swy{color:#2E8B57;font-weight:600}
+/* v2.60: počítadla bez … */
+#sheet .pn:has(.qsob){background:#3B5F75;color:#fff}
+.qsob{color:#fff}.qsob .qchips button{color:#D6E6EF;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.06)}.qsob .qchips button.on{background:#fff;color:#2C4A5C}
+.qt{text-align:center;margin:22px 0 14px;font-size:15px;color:#D6E6EF}
+.qbars{display:grid;gap:8px}
+.qb{height:52px;border-radius:12px;background:rgba(255,255,255,.08);clip-path:polygon(0 0,100% 0,94% 100%,0 100%);overflow:hidden}
+.qb i{display:flex;align-items:center;gap:6px;height:100%;padding-left:18px;font-style:italic;font-size:20px;color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);transition:width .6s ease}
+.qb i b{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.qd i{background:#5CCBA4}.qh i{background:#5BB6EC}.qm i{background:#6C9BDF}.qs i{background:#8B87D2}
+.qsave{display:flex;align-items:baseline;gap:10px;margin:16px 2px 0;color:#D6E6EF}.qsave b{font-size:20px;color:#fff}.qsave small{margin-left:auto;font-size:12px}
+.qlast{margin:18px 0 0;background:#fff;border-radius:16px;color:#1E2E38;overflow:hidden}
+.qrow{display:flex;align-items:center;gap:12px;padding:12px 14px}.qrow+.qrow{border-top:1px solid #E5ECF0}.qrow b{display:block;font-size:16px}.qrow small{color:#6A7C87;font-size:13px}.qrow>div{flex:1}
+.qrow .hex{width:40px;height:44px;flex:none}
+.hex .hx1{fill:#7CC4EE;stroke:#fff;stroke-width:5}.hex .hx2{fill:#4E9FD6}.hex text{font:800 40px/1 system-ui,sans-serif;fill:#fff}
+.hex.dim .hx1{fill:#C9D9E3}.hex.dim .hx2{fill:#AFC4D1}
+.qnb{height:6px;border-radius:3px;background:#E5ECF0;margin-top:6px;overflow:hidden}.qnb i{display:block;height:100%;background:#5CCBA4;border-radius:3px}
+.qfrom{text-align:center;margin:14px 0 0;font-size:13px;color:#C3D6E1}
+.qms{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 0 8px}.qmt{margin:0 0 18px;font-size:15px;color:#D6E6EF}
+.qms .hex.big{width:150px;height:165px;margin-bottom:18px}.qms b{font-size:20px}.qms span{color:#D6E6EF;margin:4px 0 24px}.qms .btn{min-width:180px}
+#sheet .pn:has(.qsob) .actions .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}
