@@ -934,14 +934,21 @@ html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rg
 .qsave{display:flex;align-items:baseline;gap:10px;margin:16px 2px 0;color:#D6E6EF}.qsave b{font-size:20px;color:#fff}.qsave small{margin-left:auto;font-size:12px}
 .qlast{margin:18px 0 0;background:#fff;border-radius:16px;color:#1E2E38;overflow:hidden}
 .qrow{display:flex;align-items:center;gap:12px;padding:12px 14px}.qrow+.qrow{border-top:1px solid #E5ECF0}.qrow b{display:block;font-size:16px}.qrow small{color:#6A7C87;font-size:13px}.qrow>div{flex:1}
-.qrow .hex{width:40px;height:44px;flex:none}
-.hex .hx1{fill:#7CC4EE;stroke:#fff;stroke-width:5}.hex .hx2{fill:#4E9FD6}.hex text{font:800 40px/1 system-ui,sans-serif;fill:#fff}
-.hex.dim .hx1{fill:#C9D9E3}.hex.dim .hx2{fill:#AFC4D1}
+.qrow .qbdg{width:46px;height:51px;flex:none}
 .qnb{height:6px;border-radius:3px;background:#E5ECF0;margin-top:6px;overflow:hidden}.qnb i{display:block;height:100%;background:#5CCBA4;border-radius:3px}
 .qfrom{text-align:center;margin:14px 0 0;font-size:13px;color:#C3D6E1}
 .qms{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 0 8px}.qmt{margin:0 0 18px;font-size:15px;color:#D6E6EF}
-.qms .hex.big{width:150px;height:165px;margin-bottom:18px}.qms b{font-size:20px}.qms span{color:#D6E6EF;margin:4px 0 24px}.qms .btn{min-width:180px}
+.qms .qbdg.big{width:200px;height:220px;margin-bottom:14px}.qms b{font-size:20px}.qms span{color:#D6E6EF;margin:4px 0 24px}.qms .btn{min-width:180px}
 #sheet .pn:has(.qsob) .actions .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}
 /* v2.61: výběr fermentu */
 .xferm{display:flex;align-items:center;gap:8px}.xferm .xrow{flex:1;min-width:0}
 .xch{flex:none;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:none;color:#2E8B57;font-weight:600;font-size:14px}
+
+/* v2.62: odznaky */
+button.qrow{width:100%;background:none;border:0;text-align:left;color:inherit;font:inherit}.qsh{color:#3E95CF;display:flex}.qsh .i{width:20px;height:20px}
+.qall{display:block;width:100%;padding:12px 14px;border:0;border-top:1px solid #E5ECF0;background:none;color:#3E7FB0;font-weight:600;text-align:left;font-size:14px}
+.qmsb{display:flex;gap:10px}.qmsb .btn{display:flex;align-items:center;gap:8px;justify-content:center}.qmsb .i{width:18px;height:18px}
+.qgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 8px;margin-top:6px}.qgrid button{background:none;border:0;color:#fff;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}
+.qgrid .qbdg{width:64px;height:70px}.qgrid button.off span{color:#A9C3D2}
+.qmsb{width:100%}.qms .qmsb .btn{min-width:0;flex:1}
+.qmsb .btn:not(.white){background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.22)}
