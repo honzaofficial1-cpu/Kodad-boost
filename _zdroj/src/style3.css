@@ -942,3 +942,6 @@ html.food .rgbuy button.on{background:#2E8B57;border-color:#2E8B57}html.food .rg
 .qms{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 0 8px}.qmt{margin:0 0 18px;font-size:15px;color:#D6E6EF}
 .qms .hex.big{width:150px;height:165px;margin-bottom:18px}.qms b{font-size:20px}.qms span{color:#D6E6EF;margin:4px 0 24px}.qms .btn{min-width:180px}
 #sheet .pn:has(.qsob) .actions .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}
+/* v2.61: výběr fermentu */
+.xferm{display:flex;align-items:center;gap:8px}.xferm .xrow{flex:1;min-width:0}
+.xch{flex:none;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:none;color:#2E8B57;font-weight:600;font-size:14px}
