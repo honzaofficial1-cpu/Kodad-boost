@@ -970,3 +970,8 @@ button.qrow{width:100%;background:none;border:0;text-align:left;color:inherit;fo
 .sig{padding:12px 14px;border-radius:14px;border:1px solid var(--line);margin-bottom:8px;border-left:4px solid #8AA0AE}.sig.warn{border-left-color:#C77E2C}.sig.good{border-left-color:#2E8B57}
 .sig b{font-size:15px}.sig p{margin:4px 0 0;font-size:13px;color:var(--mut);line-height:1.4}.sigs{margin:24px 0 0}
 .mrws{border-top:1px solid var(--line)}.mrw{display:grid;grid-template-columns:1fr auto 56px;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px}.mrw b{font-variant-numeric:tabular-nums}.mrw em{font-style:normal;text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}.mrw em.up{color:#2E8B57;font-weight:700}.mrw em.dn{color:#C77E2C;font-weight:700}
+/* v2.64: tempo, stolice */
+.tmp{display:flex;align-items:center;gap:10px;margin:6px 12px 10px}.tmp>span{font-size:13px;color:var(--mut);flex:none;width:48px}.tmp .seg{flex:1}.tmp .seg button{font-size:13px;height:34px}
+.tmpw{margin:6px 12px 0;font-size:12px;color:#E9A55A}
+.evst{gap:6px}
+.evst .chip.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
