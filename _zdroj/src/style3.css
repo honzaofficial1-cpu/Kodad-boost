@@ -975,3 +975,6 @@ button.qrow{width:100%;background:none;border:0;text-align:left;color:inherit;fo
 .tmpw{margin:6px 12px 0;font-size:12px;color:#E9A55A}
 .evst{gap:6px}
 .evst .chip.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+/* v2.65: úprava cviku v plánech */
+.plnm{margin-top:12px}.plord{display:flex;justify-content:space-between;align-items:center;margin:12px 2px 10px}.plord>span{color:var(--mut);font-size:14px}
+.plord>div{display:flex;align-items:center;gap:12px}.plord b{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}.plord .round[disabled]{opacity:.3}
