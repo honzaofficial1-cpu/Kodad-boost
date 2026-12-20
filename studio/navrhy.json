@@ -1,8 +1,103 @@
 {
- "week": "2026-12-14",
- "created": "2026-12-13",
+ "week": "2026-12-21",
+ "created": "2026-12-20",
  "by": "Claude",
  "ideas": [
+  {
+   "id": "2026-12-21-1",
+   "title": "20 minut doma, když je gym zavřenej",
+   "category": "EZ",
+   "format": "EZ SHIT ✔️",
+   "why": "Gymy mají o svátcích zavřeno a lidi hledají, co doma. Cvičení bez vybavení teď letí nejvíc. Vydej 24.–26. 12.",
+   "how": "Bez mluvení. 4 cviky po 5 s ukázky + text s počtem opakování. Do hudby, celé 20–25 s.",
+   "hook": {
+    "say": "",
+    "see": "Zavřené dveře gymu / cedule",
+    "txt": "GYM ZAVŘENEJ? 20 MINUT DOMA 🎄"
+   },
+   "body": [
+    {
+     "say": "",
+     "see": "Dřepy – 4 × 20"
+    },
+    {
+     "say": "",
+     "see": "Kliky – 4 × max"
+    },
+    {
+     "say": "",
+     "see": "Výpady – 4 × 12 na nohu"
+    },
+    {
+     "say": "",
+     "see": "Plank – 4 × 40 s"
+    }
+   ],
+   "end": "",
+   "cta": "Ulož si to na svátky 📌",
+   "caption": "Gym zavřenej? Tohle dáš doma za 20 minut 🎄 #domacitrenink #vanoce #fitness #bezvybaveni",
+   "shots": [
+    {
+     "text": "Ukázky 4 cviků doma – 5 s každý",
+     "type": "broll",
+     "place": "Doma"
+    },
+    {
+     "text": "Zavřené dveře gymu",
+     "type": "broll",
+     "place": "Venku"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-2",
+   "title": "Lednový nováček: green flag, nebo red flag?",
+   "category": "KAM",
+   "format": "RYCHLOVKY ⚡",
+   "why": "V lednu přijde do gymu nejvíc nových lidí. Red flagy jsi bral – tohle je přátelská verze pro nováčky (ne výsměch). Vydej 2.–5. 1.",
+   "how": "Mluvíš od první vteřiny, v klidu a s úsměvem – fandíš jim. Hlas řekne situaci, ty GREEN 💚 / RED 🚩 + jedna věta.",
+   "hook": {
+    "say": "Hlas: Přijde s jednoduchým plánem? → Green. Takovej vydrží.",
+    "see": "Já do kamery v gymu",
+    "txt": "NOVÁČEK V LEDNU: 💚 NEBO 🚩"
+   },
+   "body": [
+    {
+     "say": "Hlas: Hned dvě hodiny denně? → Red. Za dva tejdny vyhoří.",
+     "see": ""
+    },
+    {
+     "say": "Hlas: Zeptá se trenéra na techniku? → Green. Chytrej tah.",
+     "see": ""
+    },
+    {
+     "say": "Hlas: Kopíruje trénink influencera, kterej bere všechno? → Red.",
+     "see": ""
+    },
+    {
+     "say": "Hlas: Zapisuje si váhy? → Green. Za měsíc uvidí progres.",
+     "see": ""
+    },
+    {
+     "say": "Hlas: Váží se každej den a panikaří? → Red. Koukej na trend, ne na jeden den.",
+     "see": ""
+    },
+    {
+     "say": "Hlas: Přijde i třetí tejden? → Green. Tohle je ta největší výhra.",
+     "see": ""
+    }
+   ],
+   "end": "Kdo vydrží do února, vyhrál. Držím palce.",
+   "cta": "Označ kámoše, co v lednu začíná 💪",
+   "caption": "Nováček v lednu: green flag, nebo red flag? 💚🚩 #novyrok #zacatecnik #gym #motivace",
+   "shots": [
+    {
+     "text": "Já do kamery v gymu – všechny odpovědi",
+     "type": "me",
+     "place": "Gym"
+    }
+   ]
+  },
   {
    "id": "2026-12-14-1",
    "title": "Vánoce: jdu do gymu, nebo nejdu?",
@@ -134,55 +229,6 @@
     },
     {
      "text": "Já do kamery – závěr",
-     "type": "me",
-     "place": "Doma"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07-1",
-   "title": "Tier list: dárky pro člověka, co chodí do gymu",
-   "category": "KAM",
-   "format": "TIER LIST 📊",
-   "why": "Lidi teď hledají dárky – tohle si uloží a pošlou. Vydej do 18. 12., ať to stihnou koupit.",
-   "how": "Tabule S–F + SATAN, mluvíš od první vteřiny, ke každé věci kartička. 30–40 s.",
-   "hook": {
-    "say": "Permanentka do gymu jako dárek? SATAN tier. Pokud o ni sám nestál.",
-    "see": "Já před tabulí, permanentka letí do SATAN",
-    "txt": "TIER LIST: DÁRKY PRO GYM ČLOVĚKA 🎁"
-   },
-   "body": [
-    {
-     "say": "Hlas: Trhačky. → S tier. Levný a každej je využije.",
-     "see": "Do S"
-    },
-    {
-     "say": "Hlas: Dobrej šejkr. → A tier. Nikdy jich neni dost.",
-     "see": "Do A"
-    },
-    {
-     "say": "Hlas: Masážní pistole. → A tier. Po leg day zlatá.",
-     "see": "Do A"
-    },
-    {
-     "say": "Hlas: Kreatin. → B tier. Užitečný, ale jako dárek trochu nuda.",
-     "see": "Do B"
-    },
-    {
-     "say": "Hlas: Tričko s nápisem „No pain no gain“. → D tier. Sorry.",
-     "see": "Do D"
-    },
-    {
-     "say": "Hlas: Spalovač tuků. → F tier. To mu rovnou řekni, že je tlustej.",
-     "see": "Do F"
-    }
-   ],
-   "end": "Nejlepší dárek? Něco, co fakt použije každej trénink.",
-   "cta": "Co bys chtěl ty? 👇",
-   "caption": "Dárky pro gym člověka od S po SATAN 🎁 #tierlist #darky #vanoce #gym",
-   "shots": [
-    {
-     "text": "Já před tier tabulí – všechny odpovědi",
      "type": "me",
      "place": "Doma"
     }
@@ -1362,53 +1408,53 @@
  ],
  "daily": [
   {
-   "date": "2026-12-14",
-   "title": "Tejden do Vánoc: 3 tréninky ✓",
-   "how": "Zápisník, zakroužkuješ 3 tréninky na tenhle tejden, střih na první sérii. Text: „Poslední tejden před Vánoci. Dotáhnu to.“",
+   "date": "2026-12-21",
+   "title": "Pondělí: poslední trénink před svátkama",
+   "how": "Text: „Poslední trénink před Vánoci.“ → plná série, ručník přes rameno. „Teď můžou přijít.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-12-15",
-   "title": "Kolik kroků je nákup dárků",
-   "how": "Hodinky ráno: 0 kroků. Rychlé záběry z nákupů. Večer hodinky: 14 000. Text: „Nákupy dárků = kardio.“",
+   "date": "2026-12-22",
+   "title": "Kolik kroků je úklid před Vánoci",
+   "how": "Hodinky ráno 0, večer číslo, mezi tím rychlé střihy úklidu. Text: „Úklid = kardio.“",
+   "format": "EZ s textem",
+   "place": "Doma"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Den před Štědrým: ranní trénink",
+   "how": "Ráno tma, prázdnej gym, první série. Text: „Zítra Štědrej den. Dneska ještě makám.“",
+   "format": "EZ s textem",
+   "place": "Gym"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Štědrej den: procházka místo gauče",
+   "how": "Zasněžená/zimní cesta, kroky na hodinkách. Text: „Veselé Vánoce. Pohyb je dárek pro sebe.“",
    "format": "EZ s textem",
    "place": "Venku"
   },
   {
-   "date": "2026-12-16",
-   "title": "Balím dárky z mýho S tieru",
-   "how": "Balíš trhačky / šejkr do vánočního papíru, text u každého: „S tier dárek 🎁“. Na konci: „Tier list dárků už brzo.“ – upoutávka.",
+   "date": "2026-12-25",
+   "title": "Gym zavřenej? Kliky pod stromečkem",
+   "how": "Kliky u stromečku, text: „Gym zavřenej. Výmluva taky.“",
    "format": "EZ s textem",
    "place": "Doma"
   },
   {
-   "date": "2026-12-17",
-   "title": "Čtvrtek: plán tréninků přes svátky",
-   "how": "Kalendář 24.–31. 12., zakroužkuješ 3 dny na trénink. Text: „Svátky ≠ pauza. 3 tréninky a jsem v pohodě.“",
+   "date": "2026-12-26",
+   "title": "Štěpán: zpátky v pohybu",
+   "how": "Rychlá procházka nebo domácí trénink, text: „Svátky jo. Pauza na tejden ne.“",
    "format": "EZ s textem",
-   "place": "Doma"
+   "place": "Venku"
   },
   {
-   "date": "2026-12-18",
-   "title": "Poslední pracovní pátek: ještě trénink",
-   "how": "Text: „Poslední pracovní pátek před Vánoci.“ → střih na tebe v gymu na sérii. Text: „Svátky začnou až po tomhle.“",
+   "date": "2026-12-27",
+   "title": "Neděle mezi svátky: prázdnej gym",
+   "how": "Úplně prázdnej gym, procházíš mezi stroji. Text: „Nejlepší tréninky roku jsou teď.“",
    "format": "EZ s textem",
    "place": "Gym"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Sobota: všichni pečou, já makám",
-   "how": "Prázdnej gym v 8:00, 3 záběry: šatna, série, ručník. Text: „Všichni pečou cukroví. Já si ho jdu zasloužit.“",
-   "format": "EZ s textem",
-   "place": "Gym"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "4. advent: všechny svíčky hořej",
-   "how": "Zapálíš čtvrtou svíčku, střih na trénink. Text: „4 svíčky. 4 tejdny. Do Vánoc jsem to dotáhl. 🎄“",
-   "format": "EZ s textem",
-   "place": "Doma"
   }
  ],
  "events": [
