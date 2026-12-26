@@ -1085,3 +1085,6 @@ input,select,textarea{font-size:16px}
   .fmeal>.fmn{grid-column:2;grid-row:2}.fmeal>.fmk{grid-column:3;grid-row:1/3}
   .hdr.h2b{grid-template-columns:auto 1fr auto;gap:6px}.hbtns .round{width:40px;height:40px}
 }
+.ktag{display:inline-block;margin:3px 0 2px;padding:2px 8px;border-radius:999px;background:rgba(46,139,87,.16);color:#4CB97C;font-size:11.5px;font-weight:600}
+.li .t .ktag{display:table}
+.kinfo{margin:14px 0 4px;padding:12px 14px;border-radius:14px;background:var(--card)}.kinfo p{margin:8px 0 0;font-size:14px;line-height:1.45}.kinfo p.mut{font-size:13px}.kinfo small{display:block;margin-top:8px;font-size:12px;color:var(--mut)}

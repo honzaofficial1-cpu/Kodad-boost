@@ -2,9 +2,9 @@
  "meta": {
   "format": "nabiraci-system",
   "schema": 2,
-  "nazev": "Nabírací systém v4.0 (stavebnice, cyklus 1 týden, krok 0 = 3 500 kcal)",
-  "verze": "4.0",
-  "datum": "2026-12-26",
+  "nazev": "Nabírací systém v4.1 (stavebnice 3 500 kcal + kuchařka)",
+  "verze": "4.1",
+  "datum": "2026-12-27",
   "vychozi_krok": 0,
   "aktualni_krok": 0,
   "jednotky": "gramy; maso syrové, přílohy suché, ovoce jedlá část, konzervy slité",
@@ -29,7 +29,8 @@
    "urovne_prijmu",
    "stavebnice",
    "nahrady_ovoce",
-   "zobrazeni_zeleniny"
+   "zobrazeni_zeleniny",
+   "kucharka"
   ],
   "delka_cyklu_tydnu": 1,
   "bloky": [
@@ -38,7 +39,8 @@
    "Pá–So",
    "Ne"
   ],
-  "zmeny_4_0": "Nová verze, nahrazuje 3.x. Cyklus 1 týden (jen T1). 6 hlavních jídel (H1, H8, H6, H3, H14 + volné místo H5/H4/H-V2), snídaně S1 (Út S4), svačina vždy P1 (rýžová kaše s kakaem a ořechy). Ořechy jsou v P1, k obědu se už nic neubírá ani nepřidává (žádné úpravy ořechy/ubrat_k_obedu). Ferment jako úprava dne: kefír 200 ml s náhradami. Recepty mají pole karta = jednořádkový souhrn „co a kolik na talíři“. Nový blok stavebnice: volné místo a tabulky záměn. Krok 0 = 3 500 kcal; kroky −7 až +10 se stejným pořadím jako 3.4, jen krok −6 = bez ořechů ve svačině."
+  "zmeny_4_0": "Nová verze, nahrazuje 3.x. Cyklus 1 týden (jen T1). 6 hlavních jídel (H1, H8, H6, H3, H14 + volné místo H5/H4/H-V2), snídaně S1 (Út S4), svačina vždy P1 (rýžová kaše s kakaem a ořechy). Ořechy jsou v P1, k obědu se už nic neubírá ani nepřidává (žádné úpravy ořechy/ubrat_k_obedu). Ferment jako úprava dne: kefír 200 ml s náhradami. Recepty mají pole karta = jednořádkový souhrn „co a kolik na talíři“. Nový blok stavebnice: volné místo a tabulky záměn. Krok 0 = 3 500 kcal; kroky −7 až +10 se stejným pořadím jako 3.4, jen krok −6 = bez ořechů ve svačině.",
+  "zmeny_4_1": "Jen přidané recepty z Kuchařky 5.0 na výměnu (pole kucharka u receptu, blok kucharka). Cyklus, gramáže 4.0, nákup, kroky, volné místo i pravidla jsou beze změny. Nové suroviny: mozzarella, skrob, mango, kokos_mleko_light."
  },
  "plan_nabirani": {
   "verze": "3.2 (27. 11. 2026)",
@@ -3655,6 +3657,146 @@
    "baleni": "250 g",
    "zdroj_kategorie": 3,
    "proc": "hořčík, polyfenoly a chuť bez cukru"
+  },
+  "mozzarella": {
+   "nazev": "Mozzarella (po slití)",
+   "na_100g": {
+    "kcal": 247,
+    "bilkoviny_g": 18,
+    "sacharidy_g": 1,
+    "tuky_g": 19,
+    "vlaknina_g": 0,
+    "nasycene_g": 13,
+    "vit_a_ug": 179,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0.4,
+    "vit_e_mg": 0.2,
+    "vit_k_ug": 2.3,
+    "b12_ug": 1.6,
+    "folat_ug": 7,
+    "vapnik_mg": 400,
+    "horcik_mg": 17,
+    "zelezo_mg": 0.2,
+    "zinek_mg": 2.5,
+    "draslik_mg": 60,
+    "selen_ug": 12,
+    "jod_ug": 15,
+    "sodik_mg": 200,
+    "epa_dha_g": 0
+   },
+   "poznamka": "odhad, zkontroluj etiketu",
+   "kategorie_nakupu": "Lednice",
+   "baleni": "125 g",
+   "zdroj_kategorie": 3,
+   "proc": "vápník, bílkovina, tažný sýr na zapékání",
+   "nahrady": [
+    {
+     "surovina": "parmazan",
+     "pomer": 0.64
+    }
+   ]
+  },
+  "skrob": {
+   "nazev": "Kukuřičný škrob",
+   "na_100g": {
+    "kcal": 351.9,
+    "bilkoviny_g": 0.3,
+    "sacharidy_g": 87,
+    "tuky_g": 0.1,
+    "vlaknina_g": 0.9,
+    "nasycene_g": 0,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0,
+    "vit_k_ug": 0,
+    "b12_ug": 0,
+    "folat_ug": 0,
+    "vapnik_mg": 0,
+    "horcik_mg": 3,
+    "zelezo_mg": 0.5,
+    "zinek_mg": 0.1,
+    "draslik_mg": 3,
+    "selen_ug": 2.8,
+    "jod_ug": 0,
+    "sodik_mg": 9,
+    "epa_dha_g": 0
+   },
+   "poznamka": "odhad",
+   "kategorie_nakupu": "Zásoba",
+   "baleni": "200 g",
+   "zdroj_kategorie": 3,
+   "proc": "obalí maso a zahustí omáčku"
+  },
+  "mango": {
+   "nazev": "Mango (dužina)",
+   "na_100g": {
+    "kcal": 63.6,
+    "bilkoviny_g": 0.8,
+    "sacharidy_g": 13.4,
+    "tuky_g": 0.4,
+    "vlaknina_g": 1.6,
+    "nasycene_g": 0.1,
+    "vit_a_ug": 54,
+    "vit_c_mg": 36,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0.9,
+    "vit_k_ug": 4.2,
+    "b12_ug": 0,
+    "folat_ug": 43,
+    "vapnik_mg": 11,
+    "horcik_mg": 10,
+    "zelezo_mg": 0.2,
+    "zinek_mg": 0.1,
+    "draslik_mg": 168,
+    "selen_ug": 0.6,
+    "jod_ug": 0,
+    "sodik_mg": 1,
+    "epa_dha_g": 0
+   },
+   "poznamka": "odhad; jde i mražené",
+   "kategorie_nakupu": "Ovoce a zelenina",
+   "baleni": "1 ks ≈ 250 g dužiny",
+   "zdroj_kategorie": 3,
+   "proc": "vitamin C a karotenoidy",
+   "nahrady": [
+    {
+     "surovina": "boruvky",
+     "pomer": 1.08
+    }
+   ]
+  },
+  "kokos_mleko_light": {
+   "nazev": "Kokosové mléko light (Vitasia, Lidl)",
+   "na_100g": {
+    "kcal": 128.0,
+    "bilkoviny_g": 1.1,
+    "sacharidy_g": 1.4,
+    "tuky_g": 13,
+    "vlaknina_g": 0.5,
+    "nasycene_g": 11.5,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0,
+    "vit_k_ug": 0,
+    "b12_ug": 0,
+    "folat_ug": 0,
+    "vapnik_mg": 0,
+    "horcik_mg": 20,
+    "zelezo_mg": 0.8,
+    "zinek_mg": 0.3,
+    "draslik_mg": 110,
+    "selen_ug": 0,
+    "jod_ug": 0,
+    "sodik_mg": 15,
+    "epa_dha_g": 0
+   },
+   "poznamka": "~128 kcal/100 ml (databáze výrobku); jiné značky light mívají i jen 60–70 kcal",
+   "kategorie_nakupu": "Zásoba",
+   "baleni": "400 ml",
+   "zdroj_kategorie": 2,
+   "proc": "chuť; hlavně nasycené tuky, proto jen 80 ml"
   }
  },
  "recepty": [
@@ -5148,6 +5290,1530 @@
    "zelenina_volna_g": 0,
    "lednice_dni": 0,
    "mrazak_dni": 0
+  },
+  {
+   "kod": "H-K1",
+   "slot": "Hlavní jídlo",
+   "nazev": "Korejské hovězí s okurkovým salátem a rýží",
+   "suroviny": [
+    {
+     "surovina": "hov_zadni",
+     "nazev": "Hovězí v celku – kýta (zadní), syrové",
+     "g": 175,
+     "poznamka": "plátky 3 mm přes vlákno",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "basmati",
+     "nazev": "Rýže basmati (suchá)",
+     "g": 105,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "okurka",
+     "nazev": "Okurka",
+     "g": 200,
+     "poznamka": "tenká kolečka",
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "sojova_omacka",
+     "nazev": "Sójová omáčka (se sníženým obsahem soli)",
+     "g": 15,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 8,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "ryzovy_ocet",
+     "nazev": "Rýžový ocet (neochucený)",
+     "g": 15,
+     "poznamka": "půl do omáčky, půl do salátu",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "skrob",
+     "nazev": "Kukuřičný škrob",
+     "g": 5,
+     "poznamka": "obalit maso",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "paprika",
+     "nazev": "Paprika červená",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "sezam",
+     "nazev": "Sezam",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "cesnek",
+     "nazev": "Česnek",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "zazvor",
+     "nazev": "Zázvor",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "cibule_jarni",
+     "nazev": "Jarní cibulka",
+     "g": 15,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 843,
+    "bilkoviny_g": 50.7,
+    "sacharidy_g": 108.0,
+    "tuky_g": 21.9,
+    "vlaknina_g": 5.8,
+    "nasycene_g": 5.1
+   },
+   "priprava": "Rýži dej vařit. Okurku smíchej s půlkou octa a sezamem a nech stát. Maso nakrájené přes vlákno obal ve škrobu, na hodně rozpáleném oleji ho opékej 2–3 minuty po menších dávkách. Přidej papriku, česnek a zázvor, po půl minutě vlij sójovou omáčku, med a zbytek octa. Jakmile omáčka maso obalí, je hotovo. Místo pálivé pasty gochujang stačí lžička sladké papriky.",
+   "skladovani": "Maso s omáčkou 2 dny v lednici. Rýži sněz do druhého dne, okurku dělej čerstvou.",
+   "poznamka": "Ve 4.0 máš z asijské kuchyně jen kari. Tohle je hotové za 20 minut. Škrob udrží libovou kýtu měkkou i při prudkém opečení.",
+   "modul_prilohy": {
+    "surovina": "basmati",
+    "g": 30
+   },
+   "zelenina_volna_g": 100,
+   "lednice_dni": 2,
+   "mrazak_dni": 60,
+   "povinne_duvod": "okurka je salát k masu",
+   "karta": "hovězí kýta 175 g · rýže 105 g · okurka 200 g · sójová omáčka 15 g · med 8 g · rýžový ocet 15 g · škrob 5 g · olej 10 g · zelenina 100 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 367–368",
+    "cas_min": 20,
+    "porce": 1,
+    "proc": "Ve 4.0 máš z asijské kuchyně jen kari. Tohle je hotové za 20 minut. Škrob udrží libovou kýtu měkkou i při prudkém opečení.",
+    "zmena": "Masa 175 g místo 200 g, bez pálivé pasty, víc rýže a zelenina navíc."
+   }
+  },
+  {
+   "kod": "H-K2",
+   "slot": "Hlavní jídlo",
+   "nazev": "Krůtí kuličky se zázvorem v medovo-sójové glazuře",
+   "suroviny": [
+    {
+     "surovina": "krut_mlete",
+     "nazev": "Krůtí mleté, syrové",
+     "g": 180,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "basmati",
+     "nazev": "Rýže basmati (suchá)",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mrkev",
+     "nazev": "Mrkev",
+     "g": 60,
+     "poznamka": "najemno nastrouhat do masa",
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "sojova_omacka",
+     "nazev": "Sójová omáčka (se sníženým obsahem soli)",
+     "g": 15,
+     "poznamka": "10 do glazury, 5 do masa",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "ryzovy_ocet",
+     "nazev": "Rýžový ocet (neochucený)",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "skrob",
+     "nazev": "Kukuřičný škrob",
+     "g": 8,
+     "poznamka": "pojivo místo strouhanky",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_sezamovy",
+     "nazev": "Sezamový olej",
+     "g": 3,
+     "poznamka": "nebo olivový",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "brokolice",
+     "nazev": "Brokolice",
+     "g": 200,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "zazvor",
+     "nazev": "Zázvor",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "cesnek",
+     "nazev": "Česnek",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "cibule_jarni",
+     "nazev": "Jarní cibulka",
+     "g": 15,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "sezam",
+     "nazev": "Sezam",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 844,
+    "bilkoviny_g": 50.8,
+    "sacharidy_g": 110.4,
+    "tuky_g": 20.0,
+    "vlaknina_g": 9.7,
+    "nasycene_g": 4.8
+   },
+   "priprava": "Mleté smíchej s mrkví, škrobem, zázvorem, česnekem, cibulkou a třetinou sójové omáčky. Mokrýma rukama udělej kuličky po 3–4 cm a peč 18–20 minut na 200 °C, uvnitř mají mít 74 °C. Zbytek sójové omáčky, med, ocet a 2–3 lžíce vody svař 2–3 minuty do lesku a kuličky v tom protoč. K tomu rýže a brokolice.",
+   "skladovani": "Upečené kuličky 2–3 dny v lednici nebo 2 měsíce v mrazáku. Glazuru udělej až při ohřevu.",
+   "poznamka": "Várka do mrazáku a úplně jiná chuť než krůtí s rajčatovou omáčkou. Mrkev v mase drží šťávu.",
+   "modul_prilohy": {
+    "surovina": "basmati",
+    "g": 30
+   },
+   "zelenina_volna_g": 200,
+   "lednice_dni": 3,
+   "mrazak_dni": 60,
+   "varka": true,
+   "povinne_duvod": "mrkev patří do masa",
+   "karta": "krůtí mleté 180 g · rýže 100 g · mrkev 60 g · sójová omáčka 15 g · med 10 g · rýžový ocet 10 g · škrob 8 g · sezamový olej 3 g · zelenina 200 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 315–316",
+    "cas_min": 40,
+    "porce": 3,
+    "proc": "Várka do mrazáku a úplně jiná chuť než krůtí s rajčatovou omáčkou. Mrkev v mase drží šťávu.",
+    "zmena": "Originál má na porci odhadem kolem 8 g soli (sójovka, rybí omáčka i sůl). Tady je 15 g sójovky se sníženým obsahem soli a dost."
+   }
+  },
+  {
+   "kod": "H-K3",
+   "slot": "Hlavní jídlo",
+   "nazev": "Kari rýže s krevetami a hráškem",
+   "suroviny": [
+    {
+     "surovina": "krevety",
+     "nazev": "Krevety oloupané (syrové)",
+     "g": 200,
+     "poznamka": "mražené, oloupané",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "basmati",
+     "nazev": "Rýže basmati (suchá)",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "hrasek",
+     "nazev": "Hrášek mražený",
+     "g": 120,
+     "poznamka": "mražený",
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 12,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mandle",
+     "nazev": "Mandle",
+     "g": 15,
+     "poznamka": "nasekat a opražit",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "paprika",
+     "nazev": "Paprika červená",
+     "g": 150,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "citron",
+     "nazev": "Citronová šťáva",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "cesnek",
+     "nazev": "Česnek",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 857,
+    "bilkoviny_g": 58.8,
+    "sacharidy_g": 99.4,
+    "tuky_g": 22.3,
+    "vlaknina_g": 11.9,
+    "nasycene_g": 2.8
+   },
+   "priprava": "Rýži uvař. Krevety rozmraz, důkladně osuš a opékej 1–2 minuty z každé strany, pak je dej stranou. V oleji krátce rozvoň lžičku kari, přidej česnek, papriku a zmrzlý hrášek na 3 minuty. Vmíchej rýži a krevety, jen prohřej. Navrch mandle a citron.",
+   "skladovani": "Nejlepší čerstvé. Zbytek do druhého dne, ohřát jen jednou.",
+   "poznamka": "Záchranné jídlo. Krevety, hrášek i rýže čekají doma měsíce, takže ho uvaříš, i když není nakoupeno. Místo papriky klidně mražená zelenina.",
+   "modul_prilohy": {
+    "surovina": "basmati",
+    "g": 30
+   },
+   "zelenina_volna_g": 150,
+   "lednice_dni": 1,
+   "mrazak_dni": 0,
+   "povinne_duvod": "hrášek dodává vlákninu a bílkoviny",
+   "karta": "krevety 200 g · rýže 100 g · hrášek 120 g · olej 12 g · mandle 15 g · zelenina 150 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 424",
+    "cas_min": 25,
+    "porce": 1,
+    "proc": "Záchranné jídlo. Krevety, hrášek i rýže čekají doma měsíce, takže ho uvaříš, i když není nakoupeno. Místo papriky klidně mražená zelenina.",
+    "zmena": "Krevet 200 g místo 160 g kvůli bílkovinám, mandle místo makadamů."
+   }
+  },
+  {
+   "kod": "H-K4",
+   "slot": "Hlavní jídlo",
+   "nazev": "Mexická zapečená mísa s hovězím a fazolemi",
+   "suroviny": [
+    {
+     "surovina": "hov_mlete5",
+     "nazev": "Hovězí mleté (do 5 % tuku), syrové",
+     "g": 160,
+     "poznamka": "syrové rovnou do mísy",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "basmati",
+     "nazev": "Rýže basmati (suchá)",
+     "g": 105,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "fazole_cerne",
+     "nazev": "Černé fazole (konzerva, slité)",
+     "g": 80,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "kukurice",
+     "nazev": "Kukuřice sladká (konzerva, slitá)",
+     "g": 70,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mozzarella",
+     "nazev": "Mozzarella (po slití)",
+     "g": 30,
+     "poznamka": "125 g na 4 porce",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vyvar_bez_soli",
+     "nazev": "Vývar domácí bez soli / voda",
+     "g": 200,
+     "poznamka": "ml, horký; stačí voda",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "rajcata",
+     "nazev": "Rajčata",
+     "g": 60,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "paprika",
+     "nazev": "Paprika červená",
+     "g": 40,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mrkev",
+     "nazev": "Mrkev",
+     "g": 30,
+     "poznamka": "nastrouhat",
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "limetka",
+     "nazev": "Limetková šťáva",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 839,
+    "bilkoviny_g": 56.4,
+    "sacharidy_g": 111.3,
+    "tuky_g": 16.3,
+    "vlaknina_g": 10.8,
+    "nasycene_g": 7.8
+   },
+   "priprava": "Na 4 porce vynásob všechno čtyřmi. Syrové mleté rozdrob do pekáče, přidej propláchnutou rýži, fazole, kukuřici, zeleninu, 2 lžičky kmínu, 2 lžičky uzené papriky, oregano a česnek. Zalij horkým vývarem, promíchej a utěsni alobalem. Peč 45–50 minut na 180 °C. Odkryj, zkontroluj, že je rýže měkká, posyp mozzarellou a dopeč 10–15 minut.",
+   "skladovani": "Je v ní rýže: zchlaď do hodiny, jednu porci sněz do druhého dne, zbytek hned zamraz (2 měsíce).",
+   "poznamka": "Nic předem nesmažíš ani nevaříš a umyješ jeden pekáč. Čtyři porce pokryjí cesty do Budějovic.",
+   "modul_prilohy": {
+    "surovina": "basmati",
+    "g": 30
+   },
+   "zelenina_volna_g": 130,
+   "lednice_dni": 1,
+   "mrazak_dni": 60,
+   "varka": true,
+   "karta": "hovězí mleté 160 g · rýže 105 g · černé fazole 80 g · kukuřice 70 g · mozzarella 30 g · vývar bez soli 200 ml · zelenina 130 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 321",
+    "cas_min": 70,
+    "porce": 4,
+    "proc": "Nic předem nesmažíš ani nevaříš a umyješ jeden pekáč. Čtyři porce pokryjí cesty do Budějovic.",
+    "zmena": "Rýže 105 g místo 45 g, libovější maso, bez kupované směsi koření."
+   }
+  },
+  {
+   "kod": "H-K5",
+   "slot": "Hlavní jídlo",
+   "nazev": "Turecké rolky z tortilly s mletým masem a česnekovým jogurtem",
+   "suroviny": [
+    {
+     "surovina": "hov_mlete5",
+     "nazev": "Hovězí mleté (do 5 % tuku), syrové",
+     "g": 160,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "tortilla_cz",
+     "nazev": "Celozrnná tortilla Santa Maria",
+     "g": 160,
+     "poznamka": "4 ks",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "recky_jogurt_0",
+     "nazev": "Řecký jogurt 0 % (Milko)",
+     "g": 140,
+     "poznamka": "1 kelímek na dip",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "paprika",
+     "nazev": "Paprika červená",
+     "g": 80,
+     "poznamka": "nadrobno do masa",
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "cibule",
+     "nazev": "Cibule",
+     "g": 30,
+     "poznamka": "nastrouhat a vymačkat",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 4,
+     "poznamka": "na potření",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "rajcata",
+     "nazev": "Rajčata",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "okurka",
+     "nazev": "Okurka",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cesnek",
+     "nazev": "Česnek",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "citron",
+     "nazev": "Citronová šťáva",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 850,
+    "bilkoviny_g": 63.5,
+    "sacharidy_g": 93.6,
+    "tuky_g": 21.8,
+    "vlaknina_g": 12.3,
+    "nasycene_g": 6.8
+   },
+   "priprava": "Mleté smíchej s paprikou, cibulí, česnekem, petrželkou, kmínem a oreganem. Rozetři 2–3 mm vrstvu na tortilly, pevně sroluj, nakrájej na špalíčky a napíchej na špejle. Potři olejem a peč 18–20 minut na 180 °C, maso musí být propečené (71 °C). Dip: jogurt, česnek, citron. Vedle rajče s okurkou.",
+   "skladovani": "Upečené 2 dny v lednici, v troubě znovu zkřupnou. Dip zvlášť. Dobré i studené na cestu.",
+   "poznamka": "Křupavý kebab z trouby za cenu tortilly a mletého. Jí se rukama a dá se vzít s sebou.",
+   "modul_prilohy": {
+    "surovina": "tortilla_cz",
+    "g": 40
+   },
+   "zelenina_volna_g": 200,
+   "lednice_dni": 2,
+   "mrazak_dni": 60,
+   "povinne_duvod": "paprika drží maso šťavnaté",
+   "karta": "hovězí mleté 160 g · tortilla 160 g · řecký jogurt 140 g · paprika 80 g · cibule 30 g · olej 4 g · zelenina 200 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 381–382",
+    "cas_min": 35,
+    "porce": 1,
+    "proc": "Křupavý kebab z trouby za cenu tortilly a mletého. Jí se rukama a dá se vzít s sebou.",
+    "zmena": "Tortilla místo lavashe, maso do 5 % tuku a jogurt 0 % v dipu."
+   }
+  },
+  {
+   "kod": "H-N4",
+   "slot": "Hlavní jídlo",
+   "nazev": "Losos s opečenými gnocchi a špenátem v cottage omáčce",
+   "suroviny": [
+    {
+     "surovina": "losos",
+     "nazev": "Losos atlantický chovaný (syrový)",
+     "g": 140,
+     "poznamka": "na 2 porce 280 g",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "gnocchi",
+     "nazev": "Gnocchi Combino (Lidl)",
+     "g": 250,
+     "poznamka": "2 porce = 1 balení 500 g",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cottage",
+     "nazev": "Cottage sýr Pilos",
+     "g": 100,
+     "poznamka": "2 porce = 1 balení",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cibule",
+     "nazev": "Cibule",
+     "g": 40,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "spenat",
+     "nazev": "Špenát (čerstvý/mražený)",
+     "g": 150,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 3,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cesnek",
+     "nazev": "Česnek",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "citron",
+     "nazev": "Citronová šťáva",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    },
+    {
+     "surovina": "rajcata",
+     "nazev": "Rajčata",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 878,
+    "bilkoviny_g": 55.9,
+    "sacharidy_g": 95.4,
+    "tuky_g": 27.7,
+    "vlaknina_g": 11.6,
+    "nasycene_g": 8.2
+   },
+   "priprava": "Gnocchi nevař, opékej je 6–8 minut na oleji, až mají kůrku, a dej stranou. Ve stejné pánvi změkči cibuli, přidej česnek a špenát. Stáhni z plotny a vmíchej rozmixovanou cottage, nesmí se vařit, jinak se srazí. Nesol, gnocchi už slané jsou. Lososa na kostky opeč 4–5 minut zvlášť, všechno spoj a zakápni citronem.",
+   "skladovani": "Omáčka s lososem 2 dny v lednici, gnocchi opékej čerstvé. Nemrazit.",
+   "poznamka": "Z vařených noků je kaše, z opečených křupavá příloha. Omáčka je z cottage, takže přidá bílkoviny.",
+   "modul_prilohy": {
+    "surovina": "gnocchi",
+    "g": 70
+   },
+   "zelenina_volna_g": 100,
+   "lednice_dni": 2,
+   "mrazak_dni": 0,
+   "varka": true,
+   "povinne_duvod": "špenát tvoří omáčku",
+   "karta": "losos 140 g · gnocchi 250 g · cottage 100 g · cibule 40 g · špenát 150 g · olej 3 g · zelenina 100 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 334 a 433",
+    "cas_min": 25,
+    "porce": 2,
+    "proc": "Z vařených noků je kaše, z opečených křupavá příloha. Omáčka je z cottage, takže přidá bílkoviny.",
+    "zmena": "Cottage místo tvarohu. Proti verzi 3.4 míň lososa a oleje, aby porce seděla na 4.0."
+   }
+  },
+  {
+   "kod": "H-N2",
+   "slot": "Hlavní jídlo",
+   "nazev": "Kuře na paprice s celozrnnými těstovinami",
+   "suroviny": [
+    {
+     "surovina": "kur_prsa",
+     "nazev": "Kuřecí maso – prsa (syrová)",
+     "g": 150,
+     "poznamka": "jde i stehna bez kůže (~+15 kcal, −4 g bílkovin na porci)",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cibule",
+     "nazev": "Cibule",
+     "g": 60,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "paprika",
+     "nazev": "Paprika červená",
+     "g": 100,
+     "poznamka": "čerstvá",
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 8,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vyvar_bez_soli",
+     "nazev": "Vývar domácí bez soli / voda",
+     "g": 250,
+     "poznamka": "ml",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cottage",
+     "nazev": "Cottage sýr Pilos",
+     "g": 100,
+     "poznamka": "1 balení 200 g na 2",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mouka_spaldova",
+     "nazev": "Celozrnná špaldová mouka",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "testoviny_cz",
+     "nazev": "Celozrnné těstoviny (suché)",
+     "g": 115,
+     "poznamka": "suché",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "okurka",
+     "nazev": "Okurka",
+     "g": 150,
+     "poznamka": "okurkový salát s octem a koprem",
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 845,
+    "bilkoviny_g": 66.5,
+    "sacharidy_g": 97.5,
+    "tuky_g": 18.0,
+    "vlaknina_g": 14.0,
+    "nasycene_g": 4.9
+   },
+   "priprava": "Cibuli zpěň na oleji, stáhni z plotny a vmíchej lžíci sladké papriky, ať nezhořkne. Přidej kuře na kostky a čerstvou papriku, podlij vývarem a duš 15 minut. Cottage rozmixuj s moukou a trochou horké omáčky, vlij zpátky a 2 minuty prohřívej. Vedle těstoviny a okurkový salát.",
+   "skladovani": "Omáčka 2 dny v lednici, nemrazit. Těstoviny zvlášť.",
+   "poznamka": "Klasická paprika bez smetany, omáčku zahustí rozmixovaná cottage a trocha mouky.",
+   "modul_prilohy": {
+    "surovina": "testoviny_cz",
+    "g": 30
+   },
+   "zelenina_volna_g": 150,
+   "lednice_dni": 2,
+   "mrazak_dni": 0,
+   "varka": true,
+   "povinne_duvod": "paprika je základ omáčky",
+   "karta": "kuřecí prsa 150 g · cibule 60 g · paprika 100 g · olej 8 g · vývar bez soli 250 ml · cottage 100 g · špaldová mouka 10 g · celozrnné těstoviny 115 g · zelenina 150 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 260–261",
+    "cas_min": 35,
+    "porce": 2,
+    "proc": "Klasická paprika bez smetany, omáčku zahustí rozmixovaná cottage a trocha mouky.",
+    "zmena": "Proti verzi 3.4 míň těstovin, aby porce seděla na 4.0. Originál zahušťuje vločkami, tady je špaldová mouka."
+   }
+  },
+  {
+   "kod": "S-K1",
+   "slot": "Snídaně",
+   "nazev": "Burrito do mrazáku s vejci, krůtím a fazolemi",
+   "suroviny": [
+    {
+     "surovina": "tortilla_cz",
+     "nazev": "Celozrnná tortilla Santa Maria",
+     "g": 120,
+     "poznamka": "3 malé, nebo 2 velké",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vejce",
+     "nazev": "Vejce celá (bez skořápky)",
+     "g": 110,
+     "poznamka": "2 ks",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "krut_mlete",
+     "nazev": "Krůtí mleté, syrové",
+     "g": 80,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "fazole_cerne",
+     "nazev": "Černé fazole (konzerva, slité)",
+     "g": 60,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mozzarella",
+     "nazev": "Mozzarella (po slití)",
+     "g": 30,
+     "poznamka": "125 g na 4 porce",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "rajcata",
+     "nazev": "Rajčata",
+     "g": 150,
+     "poznamka": "vedle, ne dovnitř",
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "jablko",
+     "nazev": "Jablko (jedlá část)",
+     "g": 130,
+     "poznamka": "ovoce ⇄ podle tabulky ovoce",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 832,
+    "bilkoviny_g": 50.3,
+    "sacharidy_g": 84.3,
+    "tuky_g": 29.2,
+    "vlaknina_g": 15.4,
+    "nasycene_g": 10.8
+   },
+   "priprava": "Na 4 porce vynásob všechno čtyřmi. Krůtí opeč s kmínem a uzenou paprikou, přidej fazole a odpař vodu. Vejce zamíchej zvlášť a stáhni je ještě vláčná. Směs nech vychladnout, naplň tortilly, přidej mozzarellu a pevně zabal do pečicího papíru. Ráno odmotej, 2–3 minuty v mikrovlnce a pak nasucho na pánev dokřupava.",
+   "skladovani": "Mrazák 2 měsíce, lednice 2 dny. Rajčata dovnitř nedávej, po rozmrazení pustí vodu. Prohřát až doprostřed.",
+   "poznamka": "Plnohodnotná snídaně z mrazáku na rána, kdy odjíždíš.",
+   "modul_prilohy": {
+    "surovina": "tortilla_cz",
+    "g": 40
+   },
+   "zelenina_volna_g": 150,
+   "lednice_dni": 2,
+   "mrazak_dni": 60,
+   "varka": true,
+   "karta": "tortilla 120 g · vejce 2 ks · krůtí mleté 80 g · černé fazole 60 g · mozzarella 30 g · jablko 130 g · zelenina 150 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 92",
+    "cas_min": 35,
+    "porce": 4,
+    "proc": "Plnohodnotná snídaně z mrazáku na rána, kdy odjíždíš.",
+    "zmena": "Krůtí a fazole místo hovězího (šetří limit červeného masa a přidá vlákninu), míň sýra."
+   }
+  },
+  {
+   "kod": "S-K2",
+   "slot": "Snídaně",
+   "nazev": "Vaječná quesadilla se špenátem z jedné pánve",
+   "suroviny": [
+    {
+     "surovina": "vejce",
+     "nazev": "Vejce celá (bez skořápky)",
+     "g": 165,
+     "poznamka": "3 ks",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "tortilla_cz",
+     "nazev": "Celozrnná tortilla Santa Maria",
+     "g": 120,
+     "poznamka": "3 ks, nebo 2 velké",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cottage",
+     "nazev": "Cottage sýr Pilos",
+     "g": 100,
+     "poznamka": "½ balení",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "spenat",
+     "nazev": "Špenát (čerstvý/mražený)",
+     "g": 60,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": true,
+     "nutne": true
+    },
+    {
+     "surovina": "parmazan",
+     "nazev": "Parmazán",
+     "g": 15,
+     "poznamka": "nastrouhat",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 3,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "rajcata",
+     "nazev": "Rajčata",
+     "g": 150,
+     "poznamka": null,
+     "skupina": "zelenina_volna",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "pomeranc",
+     "nazev": "Pomeranč (bez slupky)",
+     "g": 100,
+     "poznamka": "ovoce ⇄ podle tabulky ovoce",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 838,
+    "bilkoviny_g": 51.8,
+    "sacharidy_g": 75.2,
+    "tuky_g": 34.1,
+    "vlaknina_g": 11.8,
+    "nasycene_g": 12.7
+   },
+   "priprava": "Vejce rozšlehej a část vlij na olej jako tenkou omeletu. Dokud je navrchu tekutá, posyp špenátem a parmazánem a přitiskni na ni tortillu, vejce ji přilepí. Otoč, potři cottage, přelož napůl a opeč dokřupava. Zopakuj s dalšími tortillami. Nesol, sůl je v parmazánu, cottage i tortille. Vedle rajčata a ovoce.",
+   "skladovani": "Čerstvě, 12 minut.",
+   "poznamka": "Tortilla se přilepí na tekuté vejce, takže nic nevypadává a umyješ jednu pánev. Suroviny jsou skoro stejné jako u tvé běžné snídaně.",
+   "modul_prilohy": {
+    "surovina": "tortilla_cz",
+    "g": 40
+   },
+   "zelenina_volna_g": 150,
+   "lednice_dni": 0,
+   "mrazak_dni": 0,
+   "povinne_duvod": "špenát patří dovnitř",
+   "karta": "vejce 3 ks · tortilla 120 g · cottage 100 g · špenát 60 g · parmazán 15 g · olej 3 g · pomeranč 100 g · zelenina 150 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 90",
+    "cas_min": 12,
+    "porce": 1,
+    "proc": "Tortilla se přilepí na tekuté vejce, takže nic nevypadává a umyješ jednu pánev. Suroviny jsou skoro stejné jako u tvé běžné snídaně.",
+    "zmena": "Tři vejce místo dvou, cottage a parmazán místo 50 g mozzarelly: víc bílkovin, míň tuku."
+   }
+  },
+  {
+   "kod": "S-Ne A",
+   "slot": "Snídaně",
+   "nazev": "Čokoládové palačinky s jogurtovým krémem a borůvkami",
+   "suroviny": [
+    {
+     "surovina": "mouka_spaldova",
+     "nazev": "Celozrnná špaldová mouka",
+     "g": 85,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mleko",
+     "nazev": "Mléko polotučné 1,5 %",
+     "g": 150,
+     "poznamka": "+ trochu vody podle hustoty",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vejce",
+     "nazev": "Vejce celá (bez skořápky)",
+     "g": 55,
+     "poznamka": "1 ks",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "kakao",
+     "nazev": "Kakao nealkalizované, neslazené",
+     "g": 12,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "olej_olivovy",
+     "nazev": "Extra panenský olivový olej",
+     "g": 4,
+     "poznamka": "na pánev",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "recky_jogurt_0",
+     "nazev": "Řecký jogurt 0 % (Milko)",
+     "g": 140,
+     "poznamka": "krém, 1 kelímek",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "whey",
+     "nazev": "Syrovátkový protein Veiny Galaxy (vanilka)",
+     "g": 10,
+     "poznamka": "do krému",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 20,
+     "poznamka": "do krému",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "boruvky",
+     "nazev": "Borůvky",
+     "g": 150,
+     "poznamka": null,
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vlasske",
+     "nazev": "Vlašské ořechy",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 860,
+    "bilkoviny_g": 50.6,
+    "sacharidy_g": 103.8,
+    "tuky_g": 23.3,
+    "vlaknina_g": 16.4,
+    "nasycene_g": 6.4
+   },
+   "priprava": "Mouku, kakao a špetku soli rozšlehej s mlékem a vejcem, podle potřeby zřeď vodou a nech 10 minut stát, ať celozrnná mouka nasaje. Upeč 4–5 tenkých palačinek. Jogurt smíchej s proteinem a medem, naplň, zalij teplými borůvkami a posyp ořechy.",
+   "skladovani": "Čerstvě. Upečené palačinky bez krému vydrží den v lednici.",
+   "poznamka": "Nedělní sladká snídaně, která má přes 50 g bílkovin a celozrnnou mouku.",
+   "modul_prilohy": {
+    "surovina": "mouka_spaldova",
+    "g": 30
+   },
+   "zelenina_volna_g": 0,
+   "lednice_dni": 1,
+   "mrazak_dni": 0,
+   "karta": "špaldová mouka 85 g · mléko 150 ml · vejce 1 ks · kakao 12 g · olej 4 g · řecký jogurt 140 g · protein 10 g · med 20 g · borůvky 150 g · vlašské ořechy 10 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 17–18",
+    "cas_min": 25,
+    "porce": 1,
+    "proc": "Nedělní sladká snídaně, která má přes 50 g bílkovin a celozrnnou mouku.",
+    "zmena": "Vrácené ze 3.4 beze změny gramáží. Jogurtový krém místo ricotty a tvarohu, borůvky místo malin."
+   }
+  },
+  {
+   "kod": "P-K1",
+   "slot": "Svačina",
+   "nazev": "Mango sticky rice s kokosovo-jogurtovým krémem",
+   "suroviny": [
+    {
+     "surovina": "sushi_ryze",
+     "nazev": "Rýže na sushi (suchá)",
+     "g": 100,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "kokos_mleko_light",
+     "nazev": "Kokosové mléko light (Vitasia, Lidl)",
+     "g": 80,
+     "poznamka": "ml",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "recky_jogurt_0",
+     "nazev": "Řecký jogurt 0 % (Milko)",
+     "g": 140,
+     "poznamka": "1 kelímek",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "whey",
+     "nazev": "Syrovátkový protein Veiny Galaxy (vanilka)",
+     "g": 10,
+     "poznamka": "vanilkový nebo kokosový; čokoládový se sem nehodí",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mango",
+     "nazev": "Mango (dužina)",
+     "g": 200,
+     "poznamka": "zralé, nebo mražené",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "sezam",
+     "nazev": "Sezam",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 758,
+    "bilkoviny_g": 31.7,
+    "sacharidy_g": 120.5,
+    "tuky_g": 15.3,
+    "vlaknina_g": 5.6,
+    "nasycene_g": 10.6
+   },
+   "priprava": "Propláchnutou rýži vař se 200 ml vody 12 minut pod pokličkou. Do horké vmíchej půlku kokosového mléka a špetku soli a nech 10 minut dojít mimo plotnu. Zbytek kokosového mléka rozmíchej s jogurtem, proteinem a medem. Rýže, mango, krém, sezam.",
+   "skladovani": "Do druhého dne v lednici. Zbytek kokosového mléka zamraz po 80 ml.",
+   "poznamka": "Thajský dezert, který je vlastně rýže s ovocem. Málo vlákniny, takže sedne před trénink.",
+   "modul_prilohy": {
+    "surovina": "sushi_ryze",
+    "g": 30
+   },
+   "zelenina_volna_g": 0,
+   "lednice_dni": 1,
+   "mrazak_dni": 0,
+   "svacina_typ": "pred_treninkem",
+   "karta": "rýže na sushi 100 g · kokosové mléko light 80 ml · řecký jogurt 140 g · protein 10 g · mango 200 g · med 10 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 34",
+    "cas_min": 25,
+    "porce": 1,
+    "proc": "Thajský dezert, který je vlastně rýže s ovocem. Málo vlákniny, takže sedne před trénink.",
+    "zmena": "Krém je z jogurtu, ne jen z proteinu, a kokosového mléka je míň kvůli nasyceným tukům. Hodnoty v knize u toho receptu nesedí, jsou spočítané znovu."
+   }
+  },
+  {
+   "kod": "P-K2",
+   "slot": "Svačina",
+   "nazev": "Borůvkové kefírové smoothie s mandlemi a datlemi",
+   "suroviny": [
+    {
+     "surovina": "kefir",
+     "nazev": "Kefírové mléko Pilos 4 %",
+     "g": 300,
+     "poznamka": "ml",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "recky_jogurt_0",
+     "nazev": "Řecký jogurt 0 % (Milko)",
+     "g": 140,
+     "poznamka": "1 kelímek",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "boruvky",
+     "nazev": "Borůvky",
+     "g": 150,
+     "poznamka": "mražené",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "banan",
+     "nazev": "Banán (bez slupky)",
+     "g": 130,
+     "poznamka": "zralý",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "datle",
+     "nazev": "Datle (bez pecek)",
+     "g": 60,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mandle",
+     "nazev": "Mandle",
+     "g": 20,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 771,
+    "bilkoviny_g": 32.1,
+    "sacharidy_g": 100.6,
+    "tuky_g": 23.5,
+    "vlaknina_g": 14.3,
+    "nasycene_g": 8.1
+   },
+   "priprava": "Datle zalij na 5 minut horkou vodou. Všechno rozmixuj dohladka, mandle první s trochou kefíru. Lžička skořice a špetka soli dělají chuť borůvkového koláče.",
+   "skladovani": "Hned, nebo do druhého dne v lednici v uzavřené láhvi.",
+   "poznamka": "Zároveň tvůj denní ferment (300 ml kefíru) a tekuté kalorie na dny, kdy už nemůžeš jíst. Bílkoviny bez prášku.",
+   "modul_prilohy": {
+    "surovina": "datle",
+    "g": 25
+   },
+   "zelenina_volna_g": 0,
+   "lednice_dni": 1,
+   "mrazak_dni": 0,
+   "svacina_typ": "pred_treninkem",
+   "karta": "kefír 300 ml · řecký jogurt 140 g · borůvky 150 g · banán 130 g · datle 60 g · mandle 20 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 232",
+    "cas_min": 5,
+    "porce": 1,
+    "proc": "Zároveň tvůj denní ferment (300 ml kefíru) a tekuté kalorie na dny, kdy už nemůžeš jíst. Bílkoviny bez prášku.",
+    "zmena": "Protein v prášku je pryč, místo něj víc kefíru a jogurtu. Kešu máslo nahradily celé mandle."
+   }
+  },
+  {
+   "kod": "P-K3",
+   "slot": "Svačina",
+   "nazev": "Rýžový nákyp s borůvkami a cottage krémem",
+   "suroviny": [
+    {
+     "surovina": "arborio",
+     "nazev": "Rýže arborio (suchá)",
+     "g": 85,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "cottage",
+     "nazev": "Cottage sýr Pilos",
+     "g": 100,
+     "poznamka": "1 balení na 2 porce",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vejce",
+     "nazev": "Vejce celá (bez skořápky)",
+     "g": 55,
+     "poznamka": "1 ks",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "recky_jogurt_0",
+     "nazev": "Řecký jogurt 0 % (Milko)",
+     "g": 70,
+     "poznamka": "1 kelímek na 2 porce",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "boruvky",
+     "nazev": "Borůvky",
+     "g": 150,
+     "poznamka": "nebo meruňky, švestky, višně",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 20,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vlasske",
+     "nazev": "Vlašské ořechy",
+     "g": 12,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "citron",
+     "nazev": "Citronová šťáva",
+     "g": 5,
+     "poznamka": null,
+     "skupina": "dochuceni",
+     "povinne": false,
+     "nutne": false,
+     "volitelne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 751,
+    "bilkoviny_g": 34.7,
+    "sacharidy_g": 108.7,
+    "tuky_g": 18.5,
+    "vlaknina_g": 5.3,
+    "nasycene_g": 5.5
+   },
+   "priprava": "Na 2 porce vynásob dvěma. Rýži uvař ve dvojnásobku vody a nech zchladnout. Cottage, jogurt, žloutky, med, citronovou kůru a skořici rozmixuj dohladka a spoj s rýží. Zlehka vmíchej sníh z bílků, navrch ovoce a ořechy. Peč 35–40 minut na 190 °C, až je střed pevný.",
+   "skladovani": "Zchlaď do hodiny a sněz do druhého dne, protože je v něm rýže. Jí se i studený.",
+   "poznamka": "Sladká svačina, která se krájí a dá se vzít do krabičky. Kaše tohle neumí.",
+   "modul_prilohy": {
+    "surovina": "arborio",
+    "g": 25
+   },
+   "zelenina_volna_g": 0,
+   "lednice_dni": 1,
+   "mrazak_dni": 0,
+   "varka": true,
+   "svacina_typ": "pred_treninkem",
+   "karta": "rýže arborio 85 g · cottage 100 g · vejce 1 ks · řecký jogurt 70 g · borůvky 150 g · med 20 g · vlašské ořechy 12 g",
+   "kucharka": {
+    "zdroj": "Kuchařka pro sportovce 5.0, s. 126",
+    "cas_min": 60,
+    "porce": 2,
+    "proc": "Sladká svačina, která se krájí a dá se vzít do krabičky. Kaše tohle neumí.",
+    "zmena": "Rozmixovaná cottage místo tvarohu, který moc nemusíš, a bez krupicového cukru."
+   }
   }
  ],
  "cyklus": {
@@ -18991,5 +20657,58 @@
     ]
    }
   }
+ },
+ "kucharka": {
+  "nazev": "Kuchařka",
+  "popis": "Recepty na výměnu za jídlo ve stejném slotu. Do týdenního cyklu nepatří, dokud je nevybereš.",
+  "pravidlo": "Hlavní jídla mají 820–890 kcal a aspoň 50 g bílkovin, snídaně 830–860 kcal, svačiny 750–780 kcal. Vyměňuj snídani za snídani, hlavní jídlo za hlavní jídlo a svačinu za svačinu.",
+  "skupiny": [
+   {
+    "nazev": "Hlavní jídlo",
+    "recepty": [
+     "H-K1",
+     "H-K2",
+     "H-K3",
+     "H-K4",
+     "H-K5",
+     "H-N4",
+     "H-N2"
+    ]
+   },
+   {
+    "nazev": "Snídaně",
+    "recepty": [
+     "S-K1",
+     "S-K2",
+     "S-Ne A"
+    ]
+   },
+   {
+    "nazev": "Svačina",
+    "recepty": [
+     "P-K1",
+     "P-K2",
+     "P-K3"
+    ]
+   }
+  ],
+  "jen_vikend": [
+   "S-Ne A"
+  ],
+  "do_mrazaku": [
+   "H-K1",
+   "H-K2",
+   "H-K4",
+   "H-K5",
+   "S-K1"
+  ],
+  "cerveno_maso": [
+   "H-K1",
+   "H-K4",
+   "H-K5"
+  ],
+  "ferment": [
+   "P-K2"
+  ]
  }
 }
