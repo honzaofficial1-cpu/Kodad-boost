@@ -82,9 +82,9 @@ A['ev-save'] = () => {
 function evResult() {
   const r = ready(); const S2 = daySignals().slice(0, 3);
   sheet(`<h2>Co z toho plyne</h2>
-    ${r ? `<div class="rdbig ${r.lvl}"><div class="rdn"><b>${r.sc}</b><small>připravenost</small></div><div><b>${r.t}</b><p>${esc(r.b)}</p>${r.extra ? `<p class="rdx">${esc(r.extra)}</p>` : ''}</div></div>` : '<p class="mut" style="margin:8px 0">Na připravenost zadej aspoň spánek a únavu.</p>'}
+    ${r ? `<div class="rdbig ${r.lvl}"><div class="rdn"><b>${r.sc}</b><small>připravenost</small></div><div><b>${r.t}</b><p>${esc(r.b)}</p>${r.extra ? `<p class="rdx">${esc(r.extra)}</p>` : ''}</div></div>` : '<p class="mut" style="margin:8px 0">Na připravenost zadej aspoň spánek a jak se cítíš.</p>'}
     ${S2.length ? `<p class="lbl" style="margin:16px 2px 8px">Za posledních 7 dní</p>${S2.map(x => `<div class="sig ${x.k || ''}"><b>${esc(x.t)}</b><p>${esc(x.b)}</p></div>`).join('')}` : '<p class="mut" style="margin:14px 2px 0;font-size:13px">Za posledních 7 dní nic, co by chtělo změnu.</p>'}
-    <p class="mut" style="font-size:12px;margin:12px 2px 0">Připravenost počítám ze spánku, WHOOPu, únavy, bolesti svalů a kloubů. Promítá se do tréninku dole v kartě a v zápisu tréninku.</p>
+    <p class="mut" style="font-size:12px;margin:12px 2px 0">Připravenost počítám z WHOOP recovery (když chybí, ze spánku) a z toho, jak se cítíš. Bolest svalů a kloubů ji nesnižuje, místo toho ti v tréninku označím cviky, které máš šetřit.</p>
     <div class="actions"><button class="btn white" data-a="close">Hotovo</button></div>`);
 }
 A['ev-res'] = () => evResult();
@@ -105,8 +105,8 @@ dnesHTML = function () {
 const _78wk = vWorkout;
 vWorkout = function () {
   const h = _78wk(); const s = sesById(view.id); if (!s || s.end || s.date !== today()) return h; const r = ready(); if (!r) return h;
-  const cut = (r.lvl === 'cut' || r.lvl === 'rest') && !s.cut;
-  const box = `<div class="rdw ${r.lvl}"><div class="rdn"><b>${r.sc}</b><small>připravenost</small></div><div><b>${r.t}</b><p>${esc(r.b)}${r.extra ? ' ' + esc(r.extra) : ''}</p>${cut ? '<button class="btn" data-a="rd-cut">O sérii méně u všech cviků</button>' : s.cut ? '<p class="rdx">Série ubrané.</p>' : ''}</div></div>`;
+  const jx = typeof jointEx === 'function' ? jointEx(s) : [];
+  const box = `<div class="rdw ${r.lvl}"><div class="rdn"><b>${r.sc}</b><small>připravenost</small></div><div><b>${r.t}</b><p>${esc(r.b)}${r.extra ? ' ' + esc(r.extra) : ''}</p>${jx.length ? `<p class="rdx">Šetři: ${jx.map(esc).join(', ')}.</p>` : ''}</div></div>`;
   const e0 = s.entries[0] ? exCard(s, s.entries[0], 0).slice(0, 60) : ''; const i = e0 ? h.indexOf(e0) : -1; return i < 0 ? h : h.slice(0, i) + box + h.slice(i);
 };
 A['rd-cut'] = () => { const s = sesById(view.id); if (!s) return; s.entries.forEach(e => { const L = e.sets || []; if (L.length >= 2) { const z = L[L.length - 1]; if (!z || z.reps == null) { L.pop(); e.n = L.length; } } }); s.cut = 1; save(true); render(); toast('U každého cviku o sérii méně'); };

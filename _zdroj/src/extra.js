@@ -63,7 +63,7 @@ function weekSheet(monK) {
   const st = bStart(); const t = st ? pace(weekNo(dkey(addDays(mon, 3)), st)) : null;
   const tp = ch == null ? null : !t ? ['idle', 'adaptace'] : ch < t[0] ? ['warn', 'pod cílem'] : ch > t[1] + .05 ? ['bad', 'nad cílem'] : ['good', 'v cílovém tempu'];
   const adh = avgOf(ks.map(k => adhVal(bd[k]?.adherence)));
-  const en = avgOf(ks.map(k => bd[k]?.energy)), sl = avgOf(ks.map(k => bd[k]?.sleep));
+  const en = avgOf(ks.map(k => bd[k]?.feel ?? bd[k]?.energy)), sl = avgOf(ks.map(k => bd[k]?.sleep));
   const sick = ks.filter(k => S.days[k]?.sick).length;
   const exIds = [...new Set(ses.flatMap(s => s.entries.map(e => e.exId)))];
   const stag = exIds.map(id => ({ ex: exById(id), tr: trendOf(id) })).filter(x => x.ex && x.tr.t.startsWith('stagnace'));

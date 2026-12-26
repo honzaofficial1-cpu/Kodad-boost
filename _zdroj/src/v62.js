@@ -81,7 +81,7 @@ XV['f-vyvoj'] = function () {
 const _62rep = XV['f-report'];
 XV['f-report'] = function () {
   const h = _62rep(); const mon = repMon(); const ks = [...Array(7)].map((_, i) => dkey(addDays(pdate(mon), i))); const D = ks.map(k => BD().days[k] || {});
-  const mo = avgOf(D.map(x => x.mood)), dr = avgOf(D.map(x => x.dayRate)); if (mo == null && dr == null) return h;
-  const box = `<div class="rsec"><div class="rlbl">Nálada a den</div><div class="r3"><div><span>Nálada Ø</span><b>${mo != null ? nf(mo, 1) + '/5' : '–'}</b></div><div><span>Den Ø</span><b>${dr != null ? nf(dr, 1) + '/5' : '–'}</b></div><div><span>Zapsáno</span><b>${D.filter(x => x.mood || x.dayRate).length}/7</b></div></div></div>`;
+  const mo = avgOf(D.map(x => x.feel ?? x.mood)), dr = avgOf(D.map(x => x.dayRate)); if (mo == null && dr == null) return h;
+  const box = `<div class="rsec"><div class="rlbl">Pocit a den</div><div class="r3"><div><span>Pocit Ø</span><b>${mo != null ? nf(mo, 1) + '/5' : '–'}</b></div><div><span>Den Ø</span><b>${dr != null ? nf(dr, 1) + '/5' : '–'}</b></div><div><span>Zapsáno</span><b>${D.filter(x => x.feel || x.mood || x.dayRate).length}/7</b></div></div></div>`;
   const i = h.lastIndexOf('<button class="rnote"'); return i < 0 ? h : h.slice(0, i) + box + h.slice(i);
 };
