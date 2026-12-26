@@ -3,7 +3,6 @@
 const _85fden = XV['f-den'];
 XV['f-den'] = function () {
   const c = tplDom(_85fden()); const k = view.d || today();
-  c.querySelectorAll('.fmeal .fkarta').forEach(x => x.remove());
   const nav = c.querySelector('.fdnav > div'); if (nav) { const sm = nav.querySelector('small'); if (sm) { nav.dataset.info = sm.textContent; sm.textContent = flong(k); } nav.setAttribute('data-a', 'f-dinfo'); nav.setAttribute('role', 'button'); }
   const fh = c.querySelector('.feath > span'); if (fh) fh.textContent = 'Snědeno podle plánu';
   return domHtml(c);

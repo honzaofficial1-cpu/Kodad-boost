@@ -15,31 +15,6 @@ function trendPace(n = 28) {
   return { kgW: sl * 7, now: T[today()] ?? P[0][1], days: P.length, raw };
 }
 
-// ---------- hodnocení po 2 týdnech z trendu; krok jen při stabilní odchylce (obě poloviny stejným směrem) ----------
-const _86ev = evalData;
-evalData = function () {
-  const E = _86ev(); if (!E || !E.evals.length) return E; const T = wTrend(); const end = m => T[dkey(addDays(pdate(m), 6))];
-  const [plo, phi] = PH().pasmo_procent_hmotnosti_za_2_tydny || [0.3, 0.5];
-  E.evals.forEach(x => {
-    const a = end(x.from), b = end(x.mon), mid = end(dkey(addDays(pdate(x.mon), -7))); if (a == null || b == null) return;
-    x.raw = x.ch; x.ch = b - a; x.lo = b * plo / 100; x.hi = b * phi / 100; x.z = x.ch < x.lo ? 'pod' : x.ch > x.hi ? 'nad' : 'v';
-    x.pct = x.ch / b * 100; x.z2 = x.pct < 0.1 ? 'stoji' : x.pct > 1 ? 'vysoko' : null;
-    if (mid != null) { const zh = d => d < x.lo / 2 ? 'pod' : d > x.hi / 2 ? 'nad' : 'v'; x.stable = zh(mid - a) === x.z && zh(b - mid) === x.z; } else x.stable = false;
-    x.trend = 1;
-  });
-  return E;
-};
-const _86rec = recommend;
-recommend = function (E) {
-  let out = _86rec(E); if (!E || !E.evals.length || isCalib()) return out; out = Array.isArray(out) ? out : [out];
-  const L = E.evals[E.evals.length - 1]; if (!L.trend) return out; const big = out.filter(x => x.k === 'big');
-  const pc = `${sgn(Math.round(L.pct * 100) / 100).replace('.', ',')} % za 2 týdny podle vyhlazeného trendu`;
-  if (L.z === 'v') return [...big, ...out.filter(x => x.k === 'ok' || x.k === 'check'), ...(out.some(x => x.k === 'ok' || x.k === 'check') ? [] : [{ t: 'Beze změny, jde to dobře', d: `Trend ${pc}, v cílovém pásmu.`, k: 'ok' }])];
-  if (!L.stable) return [...big, { t: 'Zatím beze změny', d: `Trend ${pc}, ale v jednom z obou týdnů šel jinak. Krok měním, až odchylka vydrží celé 2 týdny.`, k: 'idle' }];
-  const up = L.z === 'pod'; const s = up ? 1 : -1; const key = L.mon + ':trend';
-  return [...big, { t: up ? 'Přidej 1 krok (+100 kcal)' : 'Uber 1 krok (−100 kcal)', d: `Trend ${pc}, oba týdny ${up ? 'pod' : 'nad'} pásmem ${nf(PH().pasmo_procent_hmotnosti_za_2_tydny?.[0] ?? 0.3, 1)}–${nf(PH().pasmo_procent_hmotnosti_za_2_tydny?.[1] ?? 0.5, 1)} %.`, k: up ? 'up' : 'down', steps: [s], rec: key, ok: (F().recOk || {})[key] }];
-};
-
 // ---------- kolik kcal reálně snědeno ----------
 function stepAt(k) { const f = F(); const L = (f.stepLog || []).filter(x => x.d <= k); return L.length ? L[L.length - 1].to : (f.stepLog?.[0]?.from ?? f.step); }
 function eatenKcal(k) {
@@ -67,14 +42,5 @@ function trendHTML() {
 const _86vy = XV['f-vyvoj'];
 XV['f-vyvoj'] = function () { const h = _86vy(); const box = trendHTML(); if (!box) return h; const i = h.indexOf('<section class="vhl">'); const j = i >= 0 ? i : h.indexOf('<div class="pokplan">'); return j < 0 ? h : h.slice(0, j) + box + h.slice(j); };
 
-// ---------- mikroživiny ze snědeného: minulé dny jen odškrtnutá jídla, dnes odškrtnutá + zbytek plánu ----------
-const _86mf = microFood;
-microFood = function (k) {
-  const t = _86mf(k); if (!t) return t; const e = FX().eaten[k] || {}; const any = Object.values(e).some(Boolean); if (!any && k < today()) return null;
-  const c = cyc(k); const day = planDayF(c.w, c.di, k); const R = RX(); const M = stepMods(F().step, day); const sub = SUBS();
-  SLOTS.forEach(([s]) => { const r = R[day.jidla[s]]; if (!r) return; const skip = k < today() ? e[s] !== 'ok' : e[s] === 'jinak'; if (!skip) return;
-    r.suroviny.forEach(i => { const sw = sub[`${k}|${s}|${i.surovina}`]; if (sw) micAdd(t, sw.to, -sw.g); else micAdd(t, i.surovina, -(i.g || 0)); }); (M[s] || []).forEach(m => micAdd(t, m.surovina, -m.g)); });
-  Object.keys(t).forEach(x => { if (t[x] < 0) t[x] = 0; }); return t;
-};
 // box ani sodík se nepřepočítávají: jídlo jde jen podle plánu
 (function () { const f = F(); if (f.boxBuf) { delete f.boxBuf; save(true); } })();
