@@ -76,29 +76,5 @@ microFood = function (k) {
     r.suroviny.forEach(i => { const sw = sub[`${k}|${s}|${i.surovina}`]; if (sw) micAdd(t, sw.to, -sw.g); else micAdd(t, i.surovina, -(i.g || 0)); }); (M[s] || []).forEach(m => micAdd(t, m.surovina, -m.g)); });
   Object.keys(t).forEach(x => { if (t[x] < 0) t[x] = 0; }); return t;
 };
-// ---------- sodík: cíl podle zátěže (silový trénink, box, pocení), ne obecných 2 g ----------
-const isBoxDay = k => S.activities.some(a => a.type === 'thai' && (a.date || dkey(new Date(a.ts))) === k);
-const isGymDay = k => S.sessions.some(s => s.date === k) || (typeof planDay === 'function' && !!planDay(k));
-function naTarget(k) { return 2000 + (isGymDay(k) ? 800 : 0) + (isBoxDay(k) ? 1200 : 0); }
-const _86md = microDays;
-microDays = function (keys) {
-  const C = CIL(); if (C?.sodik_mg) { C.sodik_mg._base = C.sodik_mg._base || C.sodik_mg.doporuceno; C.sodik_mg.doporuceno = Math.round(keys.reduce((a, k) => a + naTarget(k), 0) / keys.length);
-    C.sodik_mg.poznamka = `Cíl počítám podle zátěže: 2 g základ, +0,8 g v den tréninku, +1,2 g v den boxu (pot). Obecné doporučení EFSA je ${thou(C.sodik_mg._base)} mg.`; }
-  return _86md(keys);
-};
-
-// ---------- box: volitelných +300 kcal rychlých sacharidů ----------
-const BOXB = { kcal: 300, sacharidy_g: 68, bilkoviny_g: 4, tuky_g: 1 };
-const boxOk = () => { const f = F(); f.boxBuf = f.boxBuf || {}; return f.boxBuf; };
-const boxLikely = k => isBoxDay(k) || [7, 14, 21, 28].filter(d => isBoxDay(dkey(addDays(pdate(k), -d)))).length >= 2;
-const _86dt = dayTotals;
-dayTotals = function (day, step) { const t = _86dt.apply(this, arguments); const k = day && day._k; if (k && boxOk()[k]) addN(t, BOXB); return t; };
-const _86fd = XV['f-den'];
-XV['f-den'] = function () {
-  const h = _86fd(); const k = view.d || today(); if (!boxLikely(k) && !boxOk()[k]) return h; const on = boxOk()[k];
-  const row = `<button class="xrow ${on ? 'on' : ''}" data-a="box-buf" data-k="${k}"><i class="cbx"></i><span>Box: +300 kcal rychlých sacharidů<small>banán a 2 rýžové chlebíčky s medem, hodinu před tréninkem nebo hned po něm</small></span></button>`;
-  const i = h.indexOf('<div class="fsec xtr">'); if (i >= 0) { const j = h.indexOf('</div>', h.indexOf('<div class="lbl">', i)) + 6; return h.slice(0, j) + row + h.slice(j); }
-  const m = h.indexOf('<div class="fmeals">'); if (m < 0) return h; let d = 0, p = m; do { const o = h.indexOf('<div', p + 1), c = h.indexOf('</div>', p + 1); if (o >= 0 && o < c) { d++; p = o; } else { d--; p = c; } } while (d >= 0 && p > 0);
-  return h.slice(0, p + 6) + `<div class="fsec xtr"><div class="lbl">Navíc k dnešku</div>${row}</div>` + h.slice(p + 6);
-};
-A['box-buf'] = b => { const O = boxOk(); const k = b.dataset.k; if (O[k]) delete O[k]; else O[k] = 1; save(); const y = $('#app').scrollTop; render(); $('#app').scrollTop = y; };
+// box ani sodík se nepřepočítávají: jídlo jde jen podle plánu
+(function () { const f = F(); if (f.boxBuf) { delete f.boxBuf; save(true); } })();
