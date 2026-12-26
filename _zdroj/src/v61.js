@@ -70,6 +70,6 @@ XV['f-den'] = function () {
   h = h.replace(/<em class="tag o">([^<]*)<\/em>/g, (m, t) => `<em class="tag o">${esc(mergeMods(t.replace(/&amp;/g, '&')))}</em>`);
   const x = extrasHTML(k);
   h = h.replace(/<div class="fsec"><div class="lbl">Navíc k dnešku<\/div><ul class="fup">[\s\S]*?<\/ul><\/div>/, '');
-  if (x) { const i = h.indexOf('<div class="dtips">'); h = i >= 0 ? h.slice(0, i) + x + h.slice(i) : h.replace('<div class="fsec"><div class="lbl fsuph">', x + '<div class="fsec"><div class="lbl fsuph">'); }
+  if (x) { const i = h.indexOf('<div class="dtips">'); h = i >= 0 ? h.slice(0, i) + x + h.slice(i) : (h.includes('<div class="fsec"><div class="lbl fsuph">') ? h.replace('<div class="fsec"><div class="lbl fsuph">', x + '<div class="fsec"><div class="lbl fsuph">') : h.replace(/(<div class="fmeals">[\s\S]*?<\/div>)/, '$1' + x)); }
   return h;
 };

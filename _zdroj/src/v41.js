@@ -38,7 +38,7 @@ XV['f-tyden'] = withUP(function () {
   const tag = (x, s, r) => { const t = [];
     if ((x.day.z_varky || []).includes(s)) t.push(dailyCook(w) ? 'z krabičky – včerejší večeře' : 'z krabičky');
     if (s === 'vecere' && dailyCook(w)) t.push('uvař 2 porce');
-    if (s === 'svacina' && x.day.trenink) t.push('před tréninkem');
+    if (s === 'svacina' && x.day.trenink && parseFloat(JD.meta.verze) < 4) t.push('před tréninkem');
     if (!isV3() && s === 'vecere' && x.di === 2 && r.kod === thuBatch(w)) t.push(`do zásoby (${portions(r.kod, W) + 1} porce)`);
     if (!isV3() && s === 'vecere' && x.di === 6 && r.kod === monBatch(order[(order.indexOf(w) + 1) % order.length])) t.push('do zásoby na další týden');
     return t.map(v => `<em class="wtg">${v}</em>`).join(''); };

@@ -159,7 +159,7 @@ easyHTML = function (step) {
 // ---------- TRÉNINKOVÁ SVAČINA (urovne_prijmu.pravidlo_treninkove_svaciny) ----------
 const _56pd = planDayF;
 planDayF = function (w, di, k) {
-  const d = _56pd.apply(this, arguments); const rule = JD.urovne_prijmu && JD.urovne_prijmu.pravidlo_treninkove_svaciny; if (!d || !rule || !d.trenink) return d;
+  const d = _56pd.apply(this, arguments); const rule = JD.urovne_prijmu && JD.urovne_prijmu.pravidlo_treninkove_svaciny; if (!d || !rule || !d.trenink || parseFloat(JD.meta.verze) >= 4) return d;
   const R = RX(); const base = JD.cyklus[w].dny[di]; const orig = R[base.jidla.svacina]; if (!orig || orig.svacina_typ !== 'volny_den') return d; // jen den s volnou svačinou v plánu
   const codes = String(rule).match(/\b[SH]\d+\b/g) || []; const rice = new Set(codes.filter(x => x[0] === 'H')), riceB = new Set(codes.filter(x => x[0] === 'S'));
   const has = riceB.has(d.jidla.snidane) || ['obed', 'vecere'].some(s => rice.has(d.jidla[s]));

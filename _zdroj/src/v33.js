@@ -79,6 +79,9 @@ function stepMods(step, day) {
       // ubírání tuku: nikdy pod 0 g – uber jen to, co v receptu (po dřívějších úpravách) je
       if (g < 0) { const have = rec.suroviny.filter(i => i.surovina === t.surovina).reduce((a, i) => a + (i.g || 0), 0) + out[m.slot].filter(x => x.surovina === t.surovina).reduce((a, x) => a + x.g, 0); g = -Math.min(-g, Math.max(0, have)); }
       if (g) out[m.slot].push({ surovina: t.surovina, g, typ: 'tuk' }); }
+    // 4.0: konkrétní surovina a gramy přímo v kroku (krok −6: ze svačiny 15 g vlašských ořechů); nikdy pod 0 g
+    if (m.surovina && m.g && m.typ !== 'priloha' && m.typ !== 'tuk') { let g = m.g; if (g < 0) { const have = rec.suroviny.filter(i => i.surovina === m.surovina).reduce((a, i) => a + (i.g || 0), 0); g = -Math.min(-g, Math.max(0, have)); }
+      if (g) out[m.slot].push({ surovina: m.surovina, g, typ: m.typ === 'orechy' ? 'ořechy' : m.typ }); }
   });
   return out;
 }
@@ -101,7 +104,7 @@ XV['f-den'] = function () {
   const day = planDayF(c.w, c.di, k), R = RX(), M = stepMods(f.step, day), tot = dayTotals(day, f.step);
   const meals = SLOTS.map(([s, l, t]) => { const r = R[day.jidla[s]]; if (!r) return ''; const box = (day.z_varky || []).includes(s); const mods = M[s];
     const kc = r.hodnoty_porce.kcal + mods.reduce((a, m) => a + nutOf(m.surovina, m.g).kcal, 0);
-    return `<button class="fmeal" data-a="f-meal" data-id="${r.kod}" data-s="${s}" data-k="${k}"><span class="fmt"><i>${l}</i><small>${t}</small></span><span class="fmn"><b>${esc(r.nazev)}</b><small>${box ? `<em class="tag">${dailyCook(c.w) ? 'z krabičky – včerejší večeře' : 'z krabičky'}</em>` : ''}${s === 'vecere' && dailyCook(c.w) ? '<em class="tag o">uvař 2 porce, druhou do 1 h do krabičky</em>' : ''}${s === 'svacina' && day.trenink ? '<em class="tag o">před tréninkem</em>' : ''}${mods.length ? `<em class="tag o">${mods.map(m => `${m.g > 0 ? '+' : ''}${m.g} g ${SUR(m.surovina).nazev.split(' (')[0].toLowerCase()}`).join(', ')}</em>` : ''}</small></span><span class="fmk"><span>${r0(kc)}<small> kcal</small></span><em>B ${r0(r.hodnoty_porce.bilkoviny_g + mods.reduce((a, m) => a + nutOf(m.surovina, m.g).bilkoviny_g, 0))} g</em></span></button>`; }).join('');
+    return `<button class="fmeal" data-a="f-meal" data-id="${r.kod}" data-s="${s}" data-k="${k}"><span class="fmt"><i>${l}</i><small>${t}</small></span><span class="fmn"><b>${esc(r.nazev)}</b><small>${box ? `<em class="tag">${dailyCook(c.w) ? 'z krabičky – včerejší večeře' : 'z krabičky'}</em>` : ''}${s === 'vecere' && dailyCook(c.w) ? '<em class="tag o">uvař 2 porce, druhou do 1 h do krabičky</em>' : ''}${s === 'svacina' && day.trenink && parseFloat(JD.meta.verze) < 4 ? '<em class="tag o">před tréninkem</em>' : ''}${mods.length ? `<em class="tag o">${mods.map(m => `${m.g > 0 ? '+' : ''}${m.g} g ${SUR(m.surovina).nazev.split(' (')[0].toLowerCase()}`).join(', ')}</em>` : ''}</small></span><span class="fmk"><span>${r0(kc)}<small> kcal</small></span><em>B ${r0(r.hodnoty_porce.bilkoviny_g + mods.reduce((a, m) => a + nutOf(m.surovina, m.g).bilkoviny_g, 0))} g</em></span></button>`; }).join('');
   const up = (day.upravy || []).map(u => `<li>${esc(u.text)}</li>`).join('');
   const W = JD.cyklus[c.w]; const cook = isV3() ? null : c.di === 6 && W ? monBatch(cycOrder()[(c.wi + 1) % cycOrder().length]) : c.di === 2 ? thuBatch(c.w) : null;
   return `<div class="wrap">${fHdr('Jídlo')}${remindersF(k)}${nav}
