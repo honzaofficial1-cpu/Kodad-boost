@@ -1,51 +1,96 @@
 {
- "week": "2026-12-21",
- "created": "2026-12-20",
+ "week": "2026-12-28",
+ "created": "2026-12-27",
  "by": "Claude",
  "ideas": [
   {
-   "id": "2026-12-21-1",
-   "title": "20 minut doma, když je gym zavřenej",
-   "category": "EZ",
-   "format": "EZ SHIT ✔️",
-   "why": "Gymy mají o svátcích zavřeno a lidi hledají, co doma. Cvičení bez vybavení teď letí nejvíc. Vydej 24.–26. 12.",
-   "how": "Bez mluvení. 4 cviky po 5 s ukázky + text s počtem opakování. Do hudby, celé 20–25 s.",
+   "id": "2026-12-28-1",
+   "title": "Tier list: první cviky pro začátečníka",
+   "category": "KAM",
+   "format": "TIER LIST 📊",
+   "why": "V lednu přijde do gymu nejvíc nováčků a hledají, čím začít. Ukázky cviků teď letí. Vydej 3.–6. 1.",
+   "how": "Tabule S–F + SATAN, mluvíš od první vteřiny, ke každému cviku 2 s ukázky. 30–40 s.",
    "hook": {
-    "say": "",
-    "see": "Zavřené dveře gymu / cedule",
-    "txt": "GYM ZAVŘENEJ? 20 MINUT DOMA 🎄"
+    "say": "Mrtvej tah s maximální váhou první den? SATAN tier.",
+    "see": "Já před tabulí, pak střih na ukázku",
+    "txt": "TIER LIST: PRVNÍ CVIKY V GYMU"
    },
    "body": [
     {
-     "say": "",
-     "see": "Dřepy – 4 × 20"
+     "say": "Hlas: Dřep s jednoručkou na hrudi. → S tier. Naučí tě dřep bezpečně.",
+     "see": "Ukázka"
     },
     {
-     "say": "",
-     "see": "Kliky – 4 × max"
+     "say": "Hlas: Leg press. → A tier. Nohy makaj, záda v klidu.",
+     "see": "Ukázka"
     },
     {
-     "say": "",
-     "see": "Výpady – 4 × 12 na nohu"
+     "say": "Hlas: Přítahy na stroji. → A tier. Záda bez strachu z techniky.",
+     "see": "Ukázka"
     },
     {
-     "say": "",
-     "see": "Plank – 4 × 40 s"
+     "say": "Hlas: Tlaky s jednoručkama na lavici. → A tier. Prsa a ramena, bezpečnější než velká tyč.",
+     "see": "Ukázka"
+    },
+    {
+     "say": "Hlas: Jen biceps a břicho. → C tier. Fajn, ale tělo je větší než ruce.",
+     "see": "Ukázka"
+    },
+    {
+     "say": "Hlas: Kopírovat trénink influencera. → F tier.",
+     "see": "Do F"
     }
    ],
-   "end": "",
-   "cta": "Ulož si to na svátky 📌",
-   "caption": "Gym zavřenej? Tohle dáš doma za 20 minut 🎄 #domacitrenink #vanoce #fitness #bezvybaveni",
+   "end": "Začni jednoduše, zapisuj si to a přidávej. Zbytek přijde.",
+   "cta": "Čím jsi začínal ty? 👇",
+   "caption": "První cviky v gymu od S po SATAN 💪 Pro všechny, co začínají v lednu #zacatecnik #gym #novyrok #tierlist",
    "shots": [
     {
-     "text": "Ukázky 4 cviků doma – 5 s každý",
-     "type": "broll",
+     "text": "Já před tier tabulí – všechny odpovědi",
+     "type": "me",
      "place": "Doma"
     },
     {
-     "text": "Zavřené dveře gymu",
+     "text": "Ukázky cviků – 2 s každý",
      "type": "broll",
-     "place": "Venku"
+     "place": "Gym"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-2",
+   "title": "Moje 3 cíle na 2027 – veřejně",
+   "category": "KAM",
+   "format": "HEAD TALK 🗣️",
+   "why": "Když řekneš cíle nahlas, lidi tě budou sledovat, jestli je splníš – nejlepší důvod tě sledovat celý rok. Vydej 1.–2. 1.",
+   "how": "Mluvíš do kamery od první vteřiny. Řekni SVOJE skutečné cíle – tohle je jen kostra. Max 40 s.",
+   "hook": {
+    "say": "Řeknu vám svoje 3 cíle na tenhle rok. Veřejně, ať nemám kam utýct.",
+    "see": "Já do kamery",
+    "txt": "MOJE 3 CÍLE NA 2027"
+   },
+   "body": [
+    {
+     "say": "Jedna: [tvůj cíl v gymu – třeba závody / Hyrox / váha na benchi].",
+     "see": ""
+    },
+    {
+     "say": "Dva: [cíl mimo gym – spánek, disciplína, zdraví].",
+     "see": ""
+    },
+    {
+     "say": "Tři: [cíl pro obsah / tebe – třeba video každej tejden].",
+     "see": ""
+    }
+   ],
+   "end": "Na konci roku se k tomu vrátím. Držte mi palce – nebo mě kontrolujte.",
+   "cta": "Napiš svůj cíl na 2027 👇",
+   "caption": "Moje 3 cíle na 2027 – veřejně 🎯 Kontrolujte mě #cile #novyrok #motivace #gym",
+   "shots": [
+    {
+     "text": "Já do kamery – celý text",
+     "type": "me",
+     "place": "Doma"
     }
    ]
   },
@@ -93,51 +138,6 @@
    "shots": [
     {
      "text": "Já do kamery v gymu – všechny odpovědi",
-     "type": "me",
-     "place": "Gym"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-14-1",
-   "title": "Vánoce: jdu do gymu, nebo nejdu?",
-   "category": "KAM",
-   "format": "RYCHLOVKY ⚡",
-   "why": "Přesně tohle lidi teď řeší. „Jdu do fitka, nebo zůstávám doma?“ jsi bral – tohle je vánoční verze. Vydej 21.–23. 12.",
-   "how": "Mluvíš od první vteřiny. Hlas řekne situaci, ty JDU / NEJDU + jedna věta. Jeden záběr.",
-   "hook": {
-    "say": "Hlas: Štědrej den ráno? → Jdu. Lehce, hodinu, a pak s klidem k rodině.",
-    "see": "Já do kamery – mluvím od první vteřiny",
-    "txt": "VÁNOCE: JDU, NEBO NEJDU? 🎄"
-   },
-   "body": [
-    {
-     "say": "Hlas: Gym má 25. zavřeno? → Nejdu – dám 20 minut doma a procházku.",
-     "see": ""
-    },
-    {
-     "say": "Hlas: Po třetím obědě u babičky? → Nejdu do gymu, ale jdu na procházku.",
-     "see": ""
-    },
-    {
-     "say": "Hlas: Mezi svátky prázdnej gym? → Jdu. Nejlepší tréninky v roce.",
-     "see": ""
-    },
-    {
-     "say": "Hlas: Bolí mě všechno z cukroví? → Jdu. Pohyb pomůže víc než gauč.",
-     "see": ""
-    },
-    {
-     "say": "Hlas: Silvestr? → Jdu ráno. Večer pak s čistým svědomím.",
-     "see": ""
-    }
-   ],
-   "end": "Vánoce nejsou o tom vynechat všechno. Ani dát všechno.",
-   "cta": "Jak to máš ty o Vánocích? 👇",
-   "caption": "Vánoce: jdu do gymu, nebo nejdu? 🎄 #vanoce #gym #fitness #motivace",
-   "shots": [
-    {
-     "text": "Já do kamery – všechny odpovědi",
      "type": "me",
      "place": "Gym"
     }
@@ -1408,67 +1408,56 @@
  ],
  "daily": [
   {
-   "date": "2026-12-21",
-   "title": "Nejkratší den v roce, nejdelší trénink",
-   "how": "Ve 4 odpoledne tma venku, střih na tebe v gymu. Text: „21. prosince. Nejkratší den v roce. Od zítra už jen světleji. ☀️“",
+   "date": "2026-12-28",
+   "title": "Pondělí mezi svátky: zpátky v rytmu",
+   "how": "Budík, bunda, dveře gymu, první série. Text: „Svátky skončily. Rytmus ne.“",
    "format": "EZ s textem",
    "place": "Gym"
   },
   {
-   "date": "2026-12-22",
-   "title": "Kolik kroků je úklid před Vánoci",
-   "how": "Hodinky ráno 0, rychlé střihy úklidu (vysavač, okna, schody), večer číslo z hodinek. Text: „Úklid před Vánoci = kardio.“",
+   "date": "2026-12-29",
+   "title": "Kolik tréninků jsem dal v roce 2026",
+   "how": "Prolistuješ zápisník / appku, na konci číslo. Text: „2026: X tréninků. 2027: víc.“",
    "format": "EZ s textem",
    "place": "Doma"
   },
   {
-   "date": "2026-12-23",
-   "title": "Den před Štědrým: ranní trénink",
-   "how": "Ráno tma, prázdnej gym, první série, ručník přes rameno. Text: „Zítra Štědrej den. Dneska ještě makám.“",
-   "format": "EZ s textem",
-   "place": "Gym"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Štědrej den: procházka místo gauče",
-   "how": "Zimní cesta, kroky na hodinkách, na konci světýlka doma. Text: „Veselé Vánoce 🎄 Pohyb je dárek pro sebe.“",
-   "format": "EZ s textem",
-   "place": "Venku"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Gym zavřenej? Kliky pod stromečkem",
-   "how": "Kliky u stromečku, 10 opakování, světýlka v pozadí. Text: „Gym zavřenej. Výmluva taky. 🎄“",
+   "date": "2026-12-30",
+   "title": "Zrcadlo leden vs. prosinec",
+   "how": "Dvě fotky vedle sebe (z ledna a teď), text: „Rok. Žádnej zázrak. Jen pravidelnost.“",
    "format": "EZ s textem",
    "place": "Doma"
   },
   {
-   "date": "2026-12-26",
-   "title": "Štěpán: zpátky v pohybu",
-   "how": "Rychlá procházka nebo 20 minut domácího tréninku, 3 záběry. Text: „Svátky jo. Tejden na gauči ne.“",
-   "format": "EZ s textem",
-   "place": "Venku"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Neděle mezi svátky: prázdnej gym",
-   "how": "Úplně prázdnej gym, procházíš mezi stroji, pak jedna těžká série. Text: „Nejlepší tréninky roku jsou teď. Všichni jsou ještě u cukroví.“",
+   "date": "2026-12-31",
+   "title": "Silvestr: poslední trénink roku",
+   "how": "Prázdnej gym ráno, poslední série. Text: „Poslední trénink 2026. Večer slavím s čistým svědomím. 🎆“",
    "format": "EZ s textem",
    "place": "Gym"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "1. ledna: první trénink roku",
+   "how": "Ráno, první série nového roku. Text: „Den 1. Ne od pondělí. Dneska.“",
+   "format": "EZ s textem",
+   "place": "Gym"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Plnej gym v lednu",
+   "how": "Záběr na plnej gym, ty s úsměvem. Text: „Vítejte. Hlavně vydržte do února 💪“",
+   "format": "EZ s textem",
+   "place": "Gym"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Neděle: plán na první celej tejden",
+   "how": "Zápisník, 3 tréninky do kalendáře. Text: „2027 začíná teď. 3 tréninky tejdně.“",
+   "format": "EZ s textem",
+   "place": "Doma"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-21",
-   "title": "Vánoce – poslední týden",
-   "prep": "vydat do 21. 12.",
-   "why": "Hledání fitness vrcholí těsně před Vánoci. Dieta přes svátky řeší každý.",
-   "ideas": [
-    "Cukroví tier list",
-    "Vánoce a dieta: co si dát a co nedat",
-    "Jak nepřibrat 3 kila přes svátky"
-   ]
-  },
   {
    "date": "2026-12-31",
    "title": "Silvestr a předsevzetí",
