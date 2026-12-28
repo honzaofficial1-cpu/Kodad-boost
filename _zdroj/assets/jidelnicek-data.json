@@ -2,8 +2,8 @@
  "meta": {
   "format": "nabiraci-system",
   "schema": 2,
-  "nazev": "Nabírací systém v4.2 (stavebnice 3 500 kcal + kuchařka)",
-  "verze": "4.2",
+  "nazev": "Nabírací systém v4.3 (stavebnice 3 500 kcal + kuchařka)",
+  "verze": "4.3",
   "datum": "2026-12-28",
   "vychozi_krok": 0,
   "aktualni_krok": 0,
@@ -41,7 +41,8 @@
   ],
   "zmeny_4_0": "Nová verze, nahrazuje 3.x. Cyklus 1 týden (jen T1). 6 hlavních jídel (H1, H8, H6, H3, H14 + volné místo H5/H4/H-V2), snídaně S1 (Út S4), svačina vždy P1 (rýžová kaše s kakaem a ořechy). Ořechy jsou v P1, k obědu se už nic neubírá ani nepřidává (žádné úpravy ořechy/ubrat_k_obedu). Ferment jako úprava dne: kefír 200 ml s náhradami. Recepty mají pole karta = jednořádkový souhrn „co a kolik na talíři“. Nový blok stavebnice: volné místo a tabulky záměn. Krok 0 = 3 500 kcal; kroky −7 až +10 se stejným pořadím jako 3.4, jen krok −6 = bez ořechů ve svačině.",
   "zmeny_4_1": "Jen přidané recepty z Kuchařky 5.0 na výměnu (pole kucharka u receptu, blok kucharka). Cyklus, gramáže 4.0, nákup, kroky, volné místo i pravidla jsou beze změny. Nové suroviny: mozzarella, skrob, mango, kokos_mleko_light.",
-  "zmeny_4_2": "Příloha u chilli (H1) bulgur 95 g, u kari (H5) batáty 365 g, u svíčkové (H3) brambory 465 g místo rýže. Každý den tak vychází 1× rýže (kaše), 1× brambory nebo batáty a 1× obilná příloha. Nový blok stavebnice.prilohy s možnostmi, které jde přepínat. Nové suroviny: bataty, kuskus, kroupy. Ostatní jídla, kroky i ferment beze změny."
+  "zmeny_4_2": "Příloha u chilli (H1) bulgur 95 g, u kari (H5) batáty 365 g, u svíčkové (H3) brambory 465 g místo rýže. Každý den tak vychází 1× rýže (kaše), 1× brambory nebo batáty a 1× obilná příloha. Nový blok stavebnice.prilohy s možnostmi, které jde přepínat. Nové suroviny: bataty, kuskus, kroupy. Ostatní jídla, kroky i ferment beze změny.",
+  "zmeny_4_3": "Svačina se střídá: Út, Čt, So rýžová kaše (P1), Po, St, Pá, Ne kukuřičná (nový recept P1-K), ostatní přísady stejné. Kaši jde přepnout na rýžovou, kukuřičnou, krupicovou nebo jáhlovou (stavebnice.prilohy, typ kase, porci_nakup = porce podle nákupu). Nový blok stavebnice.prilohy.info: co příloha dá, kdy se hodí a co je její slabina. Nová surovina kukuricna_kase."
  },
  "plan_nabirani": {
   "verze": "3.2 (27. 11. 2026)",
@@ -321,9 +322,9 @@
   },
   "presnost": "Hodnoty surovin mají kategorii zdroje (1 etiketa, 2 databáze konkrétního výrobku, 3 obecný odhad). Energie je odhad; přesnost je pracovní předpoklad zhruba ±5–10 % (nejde o změřenou chybu). Skutečný příjem doladí kalibrace podle váhy.",
   "texty": {
-   "strategie_a_struktura": "Kostra je metoda z PDF: udržovací příjem, k němu +200–300 kcal a úpravy po 100–200 kcal. Doplnění přidávají kalibraci, cílové tempo a horní hranici.\n\n## Strategie\n\n| Oblast | Nastavení | Opora |\n| --- | --- | --- |\n| Metoda | Udržovací příjem → +200–300 kcal → podle vývoje ±100–200 kcal | PDF; Garthe 2013, Slater 2019 |\n| Ověření | 4 týdny kalibrace na kroku 0, porovná se průměr týdne 2 a 4 | dohodnuto |\n| Tempo | ~0,15–0,25 % hmotnosti týdně (při 90 kg ~0,27–0,45 kg za 2 týdny) | Iraki 2019 |\n| Bílkoviny | 2,0–2,2 g/kg, 4 jídla po ~0,4–0,55 g/kg | Morton 2018, Schoenfeld & Aragon 2018 |\n| Tuky | ~80–100 g, nasycené pod 10 % energie | Iraki 2019, EFSA |\n| Sacharidy | zbytek energie (~4,5 g/kg), víc před tréninkem a po něm | systematický přehled v PDF |\n| Vláknina | 40–60 g, v jídle před tréninkem méně | PDF, EFSA |\n| Tréninkové vs. volné dny | stejný příjem, mění se jen svačina | praktická volba |\n| Kofein | max. ~270 mg, co nejdřív před tréninkem | PDF |\n\n## Nutriční struktura (krok 0)\n\nPrůměr týdne (krok 0 = verze 3 500): **3488 kcal**, bílkoviny 202 g, sacharidy 422 g, tuky 100 g, vláknina 48 g.\n\n| Jídlo | kcal | Bílkoviny | Skladba |\n| --- | --- | --- | --- |\n| Snídaně | ~830 | ~47 g | vejce s cottage a chlebem (Út sardinky) + zelenina a ovoce |\n| Svačina | ~800 | ~31 g | rýžová kaše s kakaem a ořechy |\n| Ferment | ~20–120 | 1–15 g | kefír 200 ml nebo náhrada |\n| Oběd | ~840–900 | 55–67 g | hlavní jídlo podle dne |\n| Večeře | ~840–900 | 53–67 g | hlavní jídlo podle dne |\n\n## Týdenní rytmus\n\n- Cyklus 1 týden, 6 hlavních jídel; volné místo St, Čt a Ne (curry, gyros nebo slaná miska).\n- Ryby: losos 2×, sardinky 5 plechovek týdně (EPA+DHA ~1,6 g denně).\n- Červené maso 4 porce týdně (~640 g syrového ≈ 450 g hotového; WCRF max. 350–500 g).\n- Vejce ~19 týdně, luštěniny 5× týdně, ořechy 15 g a kakao 10 g denně.\n- Neděle bez vaření (porce z mrazáku).\n\n## Sledování\n\nRozhoduje trend týdenních průměrů hmotnosti spolu s pasem, fotkami a výkonem, nikdy jedno vážení. Pravidla hodnocení jsou v části Plán.\n",
+   "strategie_a_struktura": "Kostra je metoda z PDF: udržovací příjem, k němu +200–300 kcal a úpravy po 100–200 kcal. Doplnění přidávají kalibraci, cílové tempo a horní hranici.\n\n## Strategie\n\n| Oblast | Nastavení | Opora |\n| --- | --- | --- |\n| Metoda | Udržovací příjem → +200–300 kcal → podle vývoje ±100–200 kcal | PDF; Garthe 2013, Slater 2019 |\n| Ověření | 4 týdny kalibrace na kroku 0, porovná se průměr týdne 2 a 4 | dohodnuto |\n| Tempo | ~0,15–0,25 % hmotnosti týdně (při 90 kg ~0,27–0,45 kg za 2 týdny) | Iraki 2019 |\n| Bílkoviny | 2,0–2,2 g/kg, 4 jídla po ~0,4–0,55 g/kg | Morton 2018, Schoenfeld & Aragon 2018 |\n| Tuky | ~80–100 g, nasycené pod 10 % energie | Iraki 2019, EFSA |\n| Sacharidy | zbytek energie (~4,5 g/kg), víc před tréninkem a po něm | systematický přehled v PDF |\n| Vláknina | 40–60 g, v jídle před tréninkem méně | PDF, EFSA |\n| Tréninkové vs. volné dny | stejný příjem, mění se jen svačina | praktická volba |\n| Kofein | max. ~270 mg, co nejdřív před tréninkem | PDF |\n\n## Nutriční struktura (krok 0)\n\nPrůměr týdne (krok 0 = verze 3 500): **3488 kcal**, bílkoviny 202 g, sacharidy 422 g, tuky 100 g, vláknina 48 g.\n\n| Jídlo | kcal | Bílkoviny | Skladba |\n| --- | --- | --- | --- |\n| Snídaně | ~830 | ~47 g | vejce s cottage a chlebem (Út sardinky) + zelenina a ovoce |\n| Svačina | ~800 | ~31 g | rýžová nebo kukuřičná kaše s kakaem a ořechy |\n| Ferment | ~20–120 | 1–15 g | kefír 200 ml nebo náhrada |\n| Oběd | ~840–900 | 55–67 g | hlavní jídlo podle dne |\n| Večeře | ~840–900 | 53–67 g | hlavní jídlo podle dne |\n\n## Týdenní rytmus\n\n- Cyklus 1 týden, 6 hlavních jídel; volné místo St, Čt a Ne (curry, gyros nebo slaná miska).\n- Ryby: losos 2×, sardinky 5 plechovek týdně (EPA+DHA ~1,6 g denně).\n- Červené maso 4 porce týdně (~640 g syrového ≈ 450 g hotového; WCRF max. 350–500 g).\n- Vejce ~19 týdně, luštěniny 5× týdně, ořechy 15 g a kakao 10 g denně.\n- Neděle bez vaření (porce z mrazáku).\n\n## Sledování\n\nRozhoduje trend týdenních průměrů hmotnosti spolu s pasem, fotkami a výkonem, nikdy jedno vážení. Pravidla hodnocení jsou v části Plán.\n",
    "urovne_prijmu": "1 krok = ~100 kcal = 1 modul. Jídla zůstávají stejná, mění se příloha, ořechy nebo olej. Krok 0 = verze 3 500.\n\n| Krok | kcal | B (g) | S (g) | T (g) |\n| --- | --- | --- | --- | --- |\n| -7 | 2 767 | 185 | 313 | 77 |\n| -6 | 2 866 | 185 | 313 | 88 |\n| -5 | 2 969 | 188 | 314 | 98 |\n| -4 | 3 075 | 190 | 337 | 98 |\n| -3 | 3 181 | 193 | 360 | 98 |\n| -2 | 3 286 | 196 | 382 | 99 |\n| -1 | 3 383 | 199 | 399 | 100 |\n| 0 (3 500) | 3 488 | 202 | 422 | 100 |\n| +1 | 3 594 | 205 | 445 | 101 |\n| +2 | 3 700 | 208 | 467 | 101 |\n| +3 | 3 849 | 230 | 461 | 110 |\n| +4 | 3 954 | 233 | 484 | 110 |\n| +5 | 4 060 | 236 | 504 | 111 |\n| +6 | 4 163 | 238 | 505 | 121 |\n| +7 | 4 268 | 241 | 527 | 121 |\n| +8 | 4 373 | 244 | 548 | 122 |\n| +9 | 4 472 | 244 | 548 | 133 |\n| +10 | 4 578 | 247 | 568 | 134 |\n\n1 krok ≈ 100 kcal = 1 modul. Kroky se sčítají v daném pořadí. Krok 0 = verze 3 500. Dolů: −1 příloha večeře, −2 příloha snídaně, −3 příloha svačiny, −4 příloha oběda, −5 příloha večeře, −6 bez 15 g ořechů ve svačině, −7 olivový olej k obědu o 11 g méně. Nahoru: +1 příloha večeře, +2 příloha oběda, +3 páté jídlo P5 a zároveň oběd zpět na krok 0 a večeře −1 modul oproti kroku 0, +4 večeře zpět na krok 0, +5 páté jídlo +1 modul, +6 snídaně +15 g ořechů, +7 svačina +1 modul, +8 páté jídlo +1 modul, +9 oběd +11 g oleje, +10 páté jídlo +1 modul. Typ „tuk“ u snídaně = 15 g vlašských ořechů, u oběda a večeře = 11 g olivového oleje. Typ „orechy“ u svačiny = 15 g vlašských ořechů pryč. Typ „priloha“ = modul_prilohy daného receptu.\n\nOd kroku +3 přibývá páté jídlo (P5-A až P5-E). Porce hlavních jídel nad krok +2 nerostou.\n\n**Kdy přidat:** Po kalibraci se hodnotí každé 2 týdny podle průměru ranních vážení. Cíl +0,3–0,5 % hmotnosti za 2 týdny (při 90 kg 0,27–0,45 kg). Pod +0,1 % (stojí nebo klesá) → +1 krok hned. +0,1 až +0,3 % → počkat; podruhé po sobě → +1 krok. V pásmu → beze změny. Nad +0,5 % dvakrát po sobě nebo pas roste rychleji než váha → −1 krok. Nad +1 % (od 2. měsíce) → −1 krok hned. Nikdy podle jednoho vážení; zohlednit pas, fotky, výkon, hlad a spánek. Konec objemu určuje uživatel.",
-   "zameny_a_mimoradne_dny": "## Záměny\n\n- Hlavní jídla jdou prohodit mezi dny; energie se liší do ~±60 kcal.\n- Suroviny měň podle tabulek v části stavebnice (bílkoviny ~33 g, přílohy ~315 kcal, tuky ~90 kcal). Ovoce podle tabulky ovoce.\n- Přílohu u chilli, kari a svíčkové přepneš přímo u jídla. Rýže nejvýš jednou denně (běžně v kaši).\n- Volné místo (St, Čt, Ne večeře): curry H5, gyros H4 nebo slaná miska H-V2.\n- Ferment: kefír 200 ml, jogurt s živými kulturami 150 g, kysané zelí 100 g nebo kimchi 80 g.\n\n## Jiný trénink\n\n- Příjem i svačina jsou stejné v tréninkové i volné dny. Při ranním tréninku je snídaně jídlo před tréninkem.\n\n## Cesty s kuchyňkou\n\n- Snídaně, svačina a ferment jako doma (vejce, cottage, chléb, ovoce, mléko, kefír koupíš na místě; kaši, protein, kakao a ořechy vezmi s sebou).\n- Hlavní jídla zmražená v termotašce, na místě jen rýže nebo těstoviny. Bez mrazáku chilli nebo špagety se sardinkami (1 hrnec, ~6 surovin).\n\n## Cestovní varianty (z obchodu, max. 4 suroviny)\n\n- **Vejce, chléb, cottage, zelenina** (845 kcal, B 60 g): Vejce celá (bez skořápky) 165 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Cottage sýr Pilos 200 g, zelenina 150 g\n- **Cottage, chléb, banán, med (bez vaření)** (794 kcal, B 40 g): Cottage sýr Pilos 200 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Banán (bez slupky) 120 g, Med 20 g, zelenina 150 g\n- **Hovězí mleté s brambory a zeleninou** (899 kcal, B 56 g): Hovězí mleté (do 5 % tuku), syrové 200 g, Brambory (syrové, oloupané) 600 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Kuře s rýží a zeleninou** (892 kcal, B 55 g): Kuřecí maso – prsa (syrová) 180 g, Rýže basmati (suchá) 150 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Vejce s brambory a cottage** (927 kcal, B 58 g): Vejce celá (bez skořápky) 220 g, Brambory (syrové, oloupané) 500 g, Cottage sýr Pilos 150 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Bez vaření: sardinky, chléb, zelenina** (858 kcal, B 63 g): Sardinky Vilgain ve vlastní šťávě (slité) 170 g, Žitný kváskový chléb Breadway (Lidl) 250 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Řecký jogurt s banánem a medem (bez vaření)** (651 kcal, B 34 g): Řecký jogurt 0 % (Milko) 280 g, Banán (bez slupky) 150 g, Med 20 g, Datle (bez pecek) 50 g, Vlašské ořechy 20 g\n- **Tortilla s cottage a banánem (bez vaření)** (678 kcal, B 35 g): Celozrnná tortilla Santa Maria 120 g, Cottage sýr Pilos 200 g, Banán (bez slupky) 120 g, Med 10 g\n\nNa cesty: 1 snídaně + 1 svačina + 2 hlavní jídla z tohoto seznamu ≈ stejný příjem jako běžný den (verze 3 500). Na nižší verzi uber přílohu (chléb, brambory, rýže) o ~30 %. Kupuj jen to, co je v seznamu.",
+   "zameny_a_mimoradne_dny": "## Záměny\n\n- Hlavní jídla jdou prohodit mezi dny; energie se liší do ~±60 kcal.\n- Suroviny měň podle tabulek v části stavebnice (bílkoviny ~33 g, přílohy ~315 kcal, tuky ~90 kcal). Ovoce podle tabulky ovoce.\n- Přílohu u chilli, kari a svíčkové přepneš přímo u jídla. Stejně přepneš i kaši. Rýže nejvýš jednou denně, v rýžové kaši ji máš Út, Čt a So.\n- Volné místo (St, Čt, Ne večeře): curry H5, gyros H4 nebo slaná miska H-V2.\n- Ferment: kefír 200 ml, jogurt s živými kulturami 150 g, kysané zelí 100 g nebo kimchi 80 g.\n\n## Jiný trénink\n\n- Příjem i svačina jsou stejné v tréninkové i volné dny. Při ranním tréninku je snídaně jídlo před tréninkem.\n\n## Cesty s kuchyňkou\n\n- Snídaně, svačina a ferment jako doma (vejce, cottage, chléb, ovoce, mléko, kefír koupíš na místě; kaši, protein, kakao a ořechy vezmi s sebou).\n- Hlavní jídla zmražená v termotašce, na místě jen rýže nebo těstoviny. Bez mrazáku chilli nebo špagety se sardinkami (1 hrnec, ~6 surovin).\n\n## Cestovní varianty (z obchodu, max. 4 suroviny)\n\n- **Vejce, chléb, cottage, zelenina** (845 kcal, B 60 g): Vejce celá (bez skořápky) 165 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Cottage sýr Pilos 200 g, zelenina 150 g\n- **Cottage, chléb, banán, med (bez vaření)** (794 kcal, B 40 g): Cottage sýr Pilos 200 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Banán (bez slupky) 120 g, Med 20 g, zelenina 150 g\n- **Hovězí mleté s brambory a zeleninou** (899 kcal, B 56 g): Hovězí mleté (do 5 % tuku), syrové 200 g, Brambory (syrové, oloupané) 600 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Kuře s rýží a zeleninou** (892 kcal, B 55 g): Kuřecí maso – prsa (syrová) 180 g, Rýže basmati (suchá) 150 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Vejce s brambory a cottage** (927 kcal, B 58 g): Vejce celá (bez skořápky) 220 g, Brambory (syrové, oloupané) 500 g, Cottage sýr Pilos 150 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Bez vaření: sardinky, chléb, zelenina** (858 kcal, B 63 g): Sardinky Vilgain ve vlastní šťávě (slité) 170 g, Žitný kváskový chléb Breadway (Lidl) 250 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Řecký jogurt s banánem a medem (bez vaření)** (651 kcal, B 34 g): Řecký jogurt 0 % (Milko) 280 g, Banán (bez slupky) 150 g, Med 20 g, Datle (bez pecek) 50 g, Vlašské ořechy 20 g\n- **Tortilla s cottage a banánem (bez vaření)** (678 kcal, B 35 g): Celozrnná tortilla Santa Maria 120 g, Cottage sýr Pilos 200 g, Banán (bez slupky) 120 g, Med 10 g\n\nNa cesty: 1 snídaně + 1 svačina + 2 hlavní jídla z tohoto seznamu ≈ stejný příjem jako běžný den (verze 3 500). Na nižší verzi uber přílohu (chléb, brambory, rýže) o ~30 %. Kupuj jen to, co je v seznamu.",
    "nakup_a_priprava": "## Jak se vaří\n\n- **Ne večer:** chilli ×2 (obědy Po, Út).\n- **Po večer:** losos s bramborami ×2 na jednom plechu (večeře Po, Út; druhou porci lososa sníst do 24 h).\n- **Út večer:** krůtí s těstovinami ×3 a volné místo ×3 (St, Čt, Ne). Nedělní porce hned zamrazit.\n- **Čt:** svíčková bez smetany v pomalém hrnci ×2 (obědy Pá, So).\n- **Pá večer:** špagety se sardinkami ×2 (večeře Pá, So), 15 min.\n- **Ne:** nevaří se.\n\n## Nákupy\n\n- **N1 neděle:** Po–Út. **N2 úterý:** St–Čt + nedělní oběd a večeře. **N3 čtvrtek:** Pá–So + nedělní snídaně a svačina.\n- Trvanlivé suroviny jednou za týden nebo do zásoby (Zásoba). Maso porcovat a mrazit podle mrazeni_masa.\n- Rýži a těstoviny po uvaření do 1 h zchladit, rýži sníst do 24 h. Hotová jídla v lednici max. 3 dny, ryby 1 den.\n",
    "mikrozivy": "Výpočet z mikroživin u každé suroviny (databázový odhad ±10–20 %, u jódu a selenu ±50 %), průměr 7 dní, verze 3 500 (krok 0). Cíle EFSA pro muže 18–24 let.\n\n| Živina | Průměr (min–max den) | Cíl / limit |\n| --- | --- | --- |\n| Vitamin A (µg) | 1345 (634–1989) | 750 / 3000 |\n| Vitamin C (mg) | 457 (393–735) | 110 / – |\n| Vitamin D (µg) | 10,4 (3,8–19,4) | 15 / 100 |\n| Vitamin E (mg) | 18,9 (17,7–22) | 13 / 300 |\n| Vitamin K (µg) | 510 (270–614) | 70 / – |\n| B12 (µg) | 14,2 (6,6–23) | 4 / – |\n| Folát (µg) | 706 (641–808) | 330 / 1000 |\n| Vápník (mg) | 1675 (1429–1977) | 1000 / 2500 |\n| Hořčík (mg) | 713 (681–734) | 350 / 250 |\n| Železo (mg) | 24 (23–26) | 11 / 40 |\n| Zinek (mg) | 21 (19,7–24) | 14 / 25 |\n| Draslík (mg) | 7459 (6797–8718) | 3500 / – |\n| Selen (µg) | 240 (204–289) | 70 / 255 |\n| Jód (µg) | 227 (184–263) | 150 / 600 |\n| Sodík (mg) | 2641 (2380–3031) | 2000 / – |\n| EPA+DHA (g) | 1,6 (0,1–4,0) | 0.25 / 5 |\n\nVitamin D: strava ~10 µg, s D3+K2 2 000 IU ~60 µg (UL 100). Selen a zinek pod limitem: nebrat je v doplňcích. Sodík bez přisolení ~2,6 g."
   },
@@ -3924,6 +3925,48 @@
      "pomer": 1.0
     }
    ]
+  },
+  "kukuricna_kase": {
+   "nazev": "Kukuřičná kaše (instantní, suchá)",
+   "na_100g": {
+    "kcal": 346.2,
+    "bilkoviny_g": 7.5,
+    "sacharidy_g": 75.0,
+    "tuky_g": 1.0,
+    "vlaknina_g": 3.6,
+    "nasycene_g": 0.3,
+    "vit_a_ug": 11,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0.12,
+    "vit_k_ug": 0,
+    "b12_ug": 0,
+    "folat_ug": 30,
+    "vapnik_mg": 3,
+    "horcik_mg": 32,
+    "zelezo_mg": 1.1,
+    "zinek_mg": 0.66,
+    "draslik_mg": 142,
+    "selen_ug": 10.5,
+    "jod_ug": 0,
+    "sodik_mg": 7,
+    "epa_dha_g": 0
+   },
+   "poznamka": "makra podle etikety kukuřičné krupice z Lidlu (Open Food Facts), minerály databázový odhad; místo instantní jde i jemná kukuřičná krupice (polenta), tu povař",
+   "kategorie_nakupu": "Zásoba",
+   "baleni": "200 g",
+   "zdroj_kategorie": 3,
+   "proc": "sacharidy na kaši s mnohem méně arsenu než v rýži",
+   "nahrady": [
+    {
+     "surovina": "ryzova_kase",
+     "pomer": 1.0
+    },
+    {
+     "surovina": "krupice",
+     "pomer": 1.0
+    }
+   ]
   }
  },
  "recepty": [
@@ -4202,7 +4245,7 @@
     "vlaknina_g": 9.0,
     "nasycene_g": 5.4
    },
-   "priprava": "Kaši zalij horkým mlékem, vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+   "priprava": "Kaši zalij horkým mlékem. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
    "skladovani": "Čerstvě (5 min), nebo do termosky.",
    "poznamka": null,
    "modul_prilohy": {
@@ -4213,6 +4256,96 @@
    "lednice_dni": 0,
    "mrazak_dni": 0,
    "karta": "rýžová kaše 90 g · mléko 300 ml · kakao 10 g · protein 10 g · banán 130 g · med 15 g · ořechy 15 g"
+  },
+  {
+   "kod": "P1-K",
+   "slot": "Svačina",
+   "nazev": "Kukuřičná kaše s kakaem, banánem a ořechy",
+   "suroviny": [
+    {
+     "surovina": "kukuricna_kase",
+     "nazev": "Kukuřičná kaše (instantní, suchá)",
+     "g": 90,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "mleko",
+     "nazev": "Mléko polotučné 1,5 %",
+     "g": 300,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true,
+     "jednotka": "ml"
+    },
+    {
+     "surovina": "kakao",
+     "nazev": "Kakao nealkalizované, neslazené",
+     "g": 10,
+     "poznamka": "nealkalizované",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "whey",
+     "nazev": "Syrovátkový protein Veiny Galaxy (vanilka)",
+     "g": 10,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "banan",
+     "nazev": "Banán (bez slupky)",
+     "g": 130,
+     "poznamka": "⇄ jiné ovoce podle tabulky",
+     "skupina": "ovoce",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "med",
+     "nazev": "Med",
+     "g": 15,
+     "poznamka": null,
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    },
+    {
+     "surovina": "vlasske",
+     "nazev": "Vlašské ořechy",
+     "g": 15,
+     "poznamka": "střídat s mandlemi nebo dýňovými semínky",
+     "skupina": "hlavni",
+     "povinne": false,
+     "nutne": true
+    }
+   ],
+   "hodnoty_porce": {
+    "kcal": 800,
+    "bilkoviny_g": 30.4,
+    "sacharidy_g": 124.5,
+    "tuky_g": 17.6,
+    "vlaknina_g": 11.4,
+    "nasycene_g": 5.5
+   },
+   "priprava": "Instantní kaši zalij horkým mlékem a nech 2–3 min nabobtnat, podle potřeby přidej horkou vodu. Jemnou kukuřičnou krupici (polentu) vař v mléce s vodou podle obalu. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+   "skladovani": "Čerstvě (5 min), nebo do termosky.",
+   "poznamka": null,
+   "modul_prilohy": {
+    "surovina": "kukuricna_kase",
+    "g": 30
+   },
+   "zelenina_volna_g": 0,
+   "lednice_dni": 0,
+   "mrazak_dni": 0,
+   "karta": "kukuřičná kaše 90 g · mléko 300 ml · kakao 10 g · protein 10 g · banán 130 g · med 15 g · ořechy 15 g"
   },
   {
    "kod": "H1",
@@ -6952,7 +7085,7 @@
      "blok": "Po–Út",
      "jidla": {
       "snidane": "S1",
-      "svacina": "P1",
+      "svacina": "P1-K",
       "obed": "H1",
       "vecere": "H8"
      },
@@ -6969,12 +7102,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3504,
-      "bilkoviny_g": 203.6,
-      "sacharidy_g": 417.4,
-      "tuky_g": 101.8,
-      "vlaknina_g": 62.7,
-      "nasycene_g": 29.9
+      "kcal": 3501,
+      "bilkoviny_g": 202.7,
+      "sacharidy_g": 416.8,
+      "tuky_g": 101.6,
+      "vlaknina_g": 65.0,
+      "nasycene_g": 30.0
      }
     },
     {
@@ -7014,7 +7147,7 @@
      "blok": "St–Čt",
      "jidla": {
       "snidane": "S1",
-      "svacina": "P1",
+      "svacina": "P1-K",
       "obed": "H6",
       "vecere": "H5"
      },
@@ -7031,12 +7164,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3471,
-      "bilkoviny_g": 198.9,
-      "sacharidy_g": 412.9,
-      "tuky_g": 101.0,
-      "vlaknina_g": 56.8,
-      "nasycene_g": 29.6
+      "kcal": 3468,
+      "bilkoviny_g": 198.0,
+      "sacharidy_g": 412.3,
+      "tuky_g": 100.8,
+      "vlaknina_g": 59.1,
+      "nasycene_g": 29.7
      }
     },
     {
@@ -7076,7 +7209,7 @@
      "blok": "Pá–So",
      "jidla": {
       "snidane": "S1",
-      "svacina": "P1",
+      "svacina": "P1-K",
       "obed": "H3",
       "vecere": "H14"
      },
@@ -7093,12 +7226,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3500,
-      "bilkoviny_g": 211.2,
-      "sacharidy_g": 413.8,
-      "tuky_g": 102.4,
-      "vlaknina_g": 49.6,
-      "nasycene_g": 31.8
+      "kcal": 3497,
+      "bilkoviny_g": 210.3,
+      "sacharidy_g": 413.2,
+      "tuky_g": 102.2,
+      "vlaknina_g": 51.9,
+      "nasycene_g": 31.9
      }
     },
     {
@@ -7138,7 +7271,7 @@
      "blok": "Ne",
      "jidla": {
       "snidane": "S1",
-      "svacina": "P1",
+      "svacina": "P1-K",
       "obed": "H6",
       "vecere": "H5"
      },
@@ -7155,12 +7288,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3471,
-      "bilkoviny_g": 198.9,
-      "sacharidy_g": 412.9,
-      "tuky_g": 101.0,
-      "vlaknina_g": 56.8,
-      "nasycene_g": 29.6
+      "kcal": 3468,
+      "bilkoviny_g": 198.0,
+      "sacharidy_g": 412.3,
+      "tuky_g": 100.8,
+      "vlaknina_g": 59.1,
+      "nasycene_g": 29.7
      }
     }
    ],
@@ -7344,8 +7477,15 @@
      {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
-      "mnozstvi": "180 g",
-      "g": 180,
+      "mnozstvi": "90 g",
+      "g": 90,
+      "kategorie": "Zásoba"
+     },
+     {
+      "surovina": "kukuricna_kase",
+      "nazev": "Kukuřičná kaše (instantní, suchá)",
+      "mnozstvi": "90 g",
+      "g": 90,
       "kategorie": "Zásoba"
      },
      {
@@ -7553,8 +7693,15 @@
      {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
-      "mnozstvi": "180 g",
-      "g": 180,
+      "mnozstvi": "90 g",
+      "g": 90,
+      "kategorie": "Zásoba"
+     },
+     {
+      "surovina": "kukuricna_kase",
+      "nazev": "Kukuřičná kaše (instantní, suchá)",
+      "mnozstvi": "90 g",
+      "g": 90,
       "kategorie": "Zásoba"
      },
      {
@@ -7760,8 +7907,15 @@
      {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
-      "mnozstvi": "270 g",
-      "g": 270,
+      "mnozstvi": "90 g",
+      "g": 90,
+      "kategorie": "Zásoba"
+     },
+     {
+      "surovina": "kukuricna_kase",
+      "nazev": "Kukuřičná kaše (instantní, suchá)",
+      "mnozstvi": "180 g",
+      "g": 180,
       "kategorie": "Zásoba"
      },
      {
@@ -7979,8 +8133,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -8181,8 +8342,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -8381,8 +8549,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -8592,8 +8767,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -8794,8 +8976,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -8994,8 +9183,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -9205,8 +9401,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -9414,8 +9617,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -9621,8 +9831,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -9839,8 +10056,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -10048,8 +10272,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -10255,8 +10486,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -10473,8 +10711,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -10682,8 +10927,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "60 g",
+       "g": 60,
        "kategorie": "Zásoba"
       },
       {
@@ -10889,8 +11141,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "60 g",
+       "g": 60,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -11107,8 +11366,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -11316,8 +11582,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -11523,8 +11796,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -11741,8 +12021,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -11950,8 +12237,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -12157,8 +12451,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -12375,8 +12676,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -12584,8 +12892,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -12791,8 +13106,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -13009,8 +13331,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -13218,8 +13547,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -13425,8 +13761,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -13643,8 +13986,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -13852,8 +14202,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -14059,8 +14416,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
+       "mnozstvi": "90 g",
+       "g": 90,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -14291,8 +14655,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "280 g",
-       "g": 280,
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -14514,8 +14885,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "280 g",
-       "g": 280,
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -14735,8 +15113,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "420 g",
-       "g": 420,
+       "mnozstvi": "240 g",
+       "g": 240,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -14967,8 +15352,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "280 g",
-       "g": 280,
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -15190,8 +15582,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "280 g",
-       "g": 280,
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -15411,8 +15810,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "420 g",
-       "g": 420,
+       "mnozstvi": "240 g",
+       "g": 240,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -15643,8 +16049,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "340 g",
-       "g": 340,
+       "mnozstvi": "250 g",
+       "g": 250,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -15866,8 +16279,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "340 g",
-       "g": 340,
+       "mnozstvi": "250 g",
+       "g": 250,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -16087,8 +16507,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "510 g",
-       "g": 510,
+       "mnozstvi": "330 g",
+       "g": 330,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -16319,8 +16746,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "340 g",
-       "g": 340,
+       "mnozstvi": "250 g",
+       "g": 250,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -16542,8 +16976,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "340 g",
-       "g": 340,
+       "mnozstvi": "250 g",
+       "g": 250,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "90 g",
+       "g": 90,
        "kategorie": "Zásoba"
       },
       {
@@ -16763,8 +17204,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "510 g",
-       "g": 510,
+       "mnozstvi": "330 g",
+       "g": 330,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "180 g",
+       "g": 180,
        "kategorie": "Zásoba"
       },
       {
@@ -16995,8 +17443,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "400 g",
-       "g": 400,
+       "mnozstvi": "280 g",
+       "g": 280,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -17218,8 +17673,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "400 g",
-       "g": 400,
+       "mnozstvi": "280 g",
+       "g": 280,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -17439,8 +17901,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "600 g",
-       "g": 600,
+       "mnozstvi": "360 g",
+       "g": 360,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "240 g",
+       "g": 240,
        "kategorie": "Zásoba"
       },
       {
@@ -17671,8 +18140,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "460 g",
-       "g": 460,
+       "mnozstvi": "340 g",
+       "g": 340,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -17894,8 +18370,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "460 g",
-       "g": 460,
+       "mnozstvi": "340 g",
+       "g": 340,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -18115,8 +18598,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "690 g",
-       "g": 690,
+       "mnozstvi": "450 g",
+       "g": 450,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "240 g",
+       "g": 240,
        "kategorie": "Zásoba"
       },
       {
@@ -18347,8 +18837,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "460 g",
-       "g": 460,
+       "mnozstvi": "340 g",
+       "g": 340,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -18570,8 +19067,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "460 g",
-       "g": 460,
+       "mnozstvi": "340 g",
+       "g": 340,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -18791,8 +19295,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "690 g",
-       "g": 690,
+       "mnozstvi": "450 g",
+       "g": 450,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "240 g",
+       "g": 240,
        "kategorie": "Zásoba"
       },
       {
@@ -19023,8 +19534,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "520 g",
-       "g": 520,
+       "mnozstvi": "400 g",
+       "g": 400,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -19246,8 +19764,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "520 g",
-       "g": 520,
+       "mnozstvi": "400 g",
+       "g": 400,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "120 g",
+       "g": 120,
        "kategorie": "Zásoba"
       },
       {
@@ -19467,8 +19992,15 @@
       {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
-       "mnozstvi": "780 g",
-       "g": 780,
+       "mnozstvi": "540 g",
+       "g": 540,
+       "kategorie": "Zásoba"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "nazev": "Kukuřičná kaše (instantní, suchá)",
+       "mnozstvi": "240 g",
+       "g": 240,
        "kategorie": "Zásoba"
       },
       {
@@ -19600,9 +20132,16 @@
   {
    "surovina": "ryzova_kase",
    "nazev": "Rýžová kaše Grizly (suchá)",
-   "spotreba_cyklus_g": 630,
-   "spotreba_3_tydny_g": 1890,
+   "spotreba_cyklus_g": 270,
+   "spotreba_3_tydny_g": 810,
    "baleni": "1 kg"
+  },
+  {
+   "surovina": "kukuricna_kase",
+   "nazev": "Kukuřičná kaše (instantní, suchá)",
+   "spotreba_cyklus_g": 360,
+   "spotreba_3_tydny_g": 1080,
+   "baleni": "200 g"
   },
   {
    "surovina": "sardinky",
@@ -19761,189 +20300,189 @@
    {
     "krok": -7,
     "prumer_den": {
-     "kcal": 2763,
+     "kcal": 2762,
      "bilkoviny_g": 186,
      "sacharidy_g": 310,
      "tuky_g": 77,
-     "vlaknina_g": 45
+     "vlaknina_g": 46
     }
    },
    {
     "krok": -6,
     "prumer_den": {
-     "kcal": 2862,
+     "kcal": 2861,
      "bilkoviny_g": 186,
      "sacharidy_g": 310,
      "tuky_g": 88,
-     "vlaknina_g": 45
+     "vlaknina_g": 46
     }
    },
    {
     "krok": -5,
     "prumer_den": {
-     "kcal": 2965,
+     "kcal": 2964,
      "bilkoviny_g": 189,
      "sacharidy_g": 311,
      "tuky_g": 98,
-     "vlaknina_g": 46
+     "vlaknina_g": 47
     }
    },
    {
     "krok": -4,
     "prumer_den": {
-     "kcal": 3071,
+     "kcal": 3070,
      "bilkoviny_g": 191,
      "sacharidy_g": 333,
      "tuky_g": 98,
-     "vlaknina_g": 49
+     "vlaknina_g": 50
     }
    },
    {
     "krok": -3,
     "prumer_den": {
-     "kcal": 3176,
+     "kcal": 3175,
      "bilkoviny_g": 195,
      "sacharidy_g": 355,
      "tuky_g": 98,
-     "vlaknina_g": 51
+     "vlaknina_g": 52
     }
    },
    {
     "krok": -2,
     "prumer_den": {
-     "kcal": 3281,
-     "bilkoviny_g": 198,
+     "kcal": 3279,
+     "bilkoviny_g": 197,
      "sacharidy_g": 377,
      "tuky_g": 99,
-     "vlaknina_g": 51
+     "vlaknina_g": 52
     }
    },
    {
     "krok": -1,
     "prumer_den": {
-     "kcal": 3378,
-     "bilkoviny_g": 201,
+     "kcal": 3376,
+     "bilkoviny_g": 200,
      "sacharidy_g": 394,
      "tuky_g": 100,
-     "vlaknina_g": 53
+     "vlaknina_g": 54
     }
    },
    {
     "krok": 0,
     "prumer_den": {
-     "kcal": 3483,
-     "bilkoviny_g": 204,
+     "kcal": 3481,
+     "bilkoviny_g": 203,
      "sacharidy_g": 416,
      "tuky_g": 100,
-     "vlaknina_g": 57
+     "vlaknina_g": 58
     },
     "verze": "3 500"
    },
    {
     "krok": 1,
     "prumer_den": {
-     "kcal": 3589,
-     "bilkoviny_g": 207,
+     "kcal": 3587,
+     "bilkoviny_g": 206,
      "sacharidy_g": 439,
      "tuky_g": 101,
-     "vlaknina_g": 59
+     "vlaknina_g": 60
     }
    },
    {
     "krok": 2,
     "prumer_den": {
-     "kcal": 3693,
-     "bilkoviny_g": 210,
+     "kcal": 3691,
+     "bilkoviny_g": 209,
      "sacharidy_g": 459,
      "tuky_g": 101,
-     "vlaknina_g": 61
+     "vlaknina_g": 62
     }
    },
    {
     "krok": 3,
     "prumer_den": {
-     "kcal": 3844,
-     "bilkoviny_g": 232,
+     "kcal": 3842,
+     "bilkoviny_g": 231,
      "sacharidy_g": 456,
      "tuky_g": 110,
-     "vlaknina_g": 59
+     "vlaknina_g": 60
     }
    },
    {
     "krok": 4,
     "prumer_den": {
-     "kcal": 3949,
-     "bilkoviny_g": 235,
+     "kcal": 3947,
+     "bilkoviny_g": 234,
      "sacharidy_g": 478,
      "tuky_g": 110,
-     "vlaknina_g": 62
+     "vlaknina_g": 63
     }
    },
    {
     "krok": 5,
     "prumer_den": {
-     "kcal": 4055,
-     "bilkoviny_g": 238,
+     "kcal": 4053,
+     "bilkoviny_g": 237,
      "sacharidy_g": 498,
      "tuky_g": 111,
-     "vlaknina_g": 64
+     "vlaknina_g": 65
     }
    },
    {
     "krok": 6,
     "prumer_den": {
-     "kcal": 4158,
-     "bilkoviny_g": 240,
+     "kcal": 4156,
+     "bilkoviny_g": 239,
      "sacharidy_g": 499,
      "tuky_g": 121,
-     "vlaknina_g": 65
+     "vlaknina_g": 66
     }
    },
    {
     "krok": 7,
     "prumer_den": {
-     "kcal": 4263,
-     "bilkoviny_g": 243,
+     "kcal": 4261,
+     "bilkoviny_g": 242,
      "sacharidy_g": 521,
      "tuky_g": 121,
-     "vlaknina_g": 65
+     "vlaknina_g": 67
     }
    },
    {
     "krok": 8,
     "prumer_den": {
-     "kcal": 4368,
-     "bilkoviny_g": 246,
+     "kcal": 4366,
+     "bilkoviny_g": 245,
      "sacharidy_g": 542,
      "tuky_g": 122,
-     "vlaknina_g": 67
+     "vlaknina_g": 69
     }
    },
    {
     "krok": 9,
     "prumer_den": {
-     "kcal": 4467,
-     "bilkoviny_g": 246,
+     "kcal": 4465,
+     "bilkoviny_g": 245,
      "sacharidy_g": 542,
      "tuky_g": 133,
-     "vlaknina_g": 67
+     "vlaknina_g": 69
     }
    },
    {
     "krok": 10,
     "prumer_den": {
-     "kcal": 4573,
-     "bilkoviny_g": 249,
+     "kcal": 4571,
+     "bilkoviny_g": 248,
      "sacharidy_g": 562,
      "tuky_g": 134,
-     "vlaknina_g": 68
+     "vlaknina_g": 70
     }
    }
   ],
   "verze": {
    "3 500": 0
   },
-  "pravidlo_treninkove_svaciny": "Svačina je každý den stejná (P1), v tréninkové i volné dny i před boxem. Příjem je každý den stejný.",
+  "pravidlo_treninkove_svaciny": "Svačina je každý den kaše se stejnými přísadami: Út, Čt, So rýžová (P1), ostatní dny kukuřičná (P1-K). Platí v tréninkové i volné dny i před boxem. Příjem je každý den stejný.",
   "stropy_porci": {
    "popis": "Nad krokem 0 se porce hlavních jídel zvětšují jen do kroku +2; od kroku +3 jdou přírůstky do pátého jídla.",
    "obed_vecere": "rýže/těstoviny/bulgur/kuskus/kroupy max. ~160 g suché, gnocchi max. ~350 g, brambory a batáty max. ~700 g syrové",
@@ -20592,7 +21131,7 @@
   }
  },
  "kontrola_tydne": {
-  "stav": "verze 4.2, krok 0, průměr 7 dní (databázový odhad)",
+  "stav": "verze 4.3, krok 0, průměr 7 dní (databázový odhad)",
   "slabe": [
    {
     "zivina": "vit_d_ug",
@@ -20604,22 +21143,22 @@
   "preb": [
    {
     "zivina": "zinek_mg",
-    "hodnota": 21.75,
+    "hodnota": 21.48,
     "max_den": 24.0,
     "limit": 25,
     "reseni": "Pod UL 25 mg – nebrat zinek v doplňcích."
    },
    {
     "zivina": "selen_ug",
-    "hodnota": 228.12,
-    "max_den": 275.4,
+    "hodnota": 228.38,
+    "max_den": 275.8,
     "limit": 255,
     "reseni": "Týdenní průměr pod UL 255 µg (UL platí pro dlouhodobý průměr; špička Pá–So kvůli sardinkám a těstovinám, US hodnoty selenu jsou spíš nadsazené) – nebrat doplněk ani multivitamin se selenem, ani para ořechy."
    },
    {
     "zivina": "sodik_mg",
-    "hodnota": 2734.95,
-    "max_den": 3053.8,
+    "hodnota": 2735.98,
+    "max_den": 3055.6,
     "reseni": "Bez přisolení ~2,7 g. Nesolit jídla se sardinkami, fetou a parmazánem, luštěniny proplachovat; přisolovat málo a jodidovanou solí."
    }
   ],
@@ -20797,7 +21336,7 @@
    }
   },
   "prilohy": {
-   "pravidlo": "Přílohu u chilli, kari a svíčkové jde kdykoli přepnout. Volba platí pro všechny porce jídla v týdnu, dokud ji nezměníš. Rýži měj nejvýš jednou denně: když ji dáš k hlavnímu jídlu, vyměň ten den rýžovou kaši.",
+   "pravidlo": "Přílohu u chilli, kari a svíčkové i druh kaše jde kdykoli přepnout. Volba platí pro všechny porce jídla v týdnu, dokud ji nezměníš. Rýži měj nejvýš jednou denně: v dny s rýžovou kaší ji nedávej k hlavnímu jídlu.",
    "jidla": {
     "H1": {
      "jidlo": "chilli",
@@ -20978,6 +21517,194 @@
        "kratce": "rýže"
       }
      ]
+    },
+    "P1": {
+     "typ": "kase",
+     "jidlo": "kaše ke svačině",
+     "slot": "svacina",
+     "dny": [
+      "Út",
+      "Čt",
+      "So"
+     ],
+     "porci": 3,
+     "porci_nakup": {
+      "N1_nedele": 1,
+      "N2_utery": 1,
+      "N3_ctvrtek": 1
+     },
+     "vychozi": "ryzova_kase",
+     "moznosti": [
+      {
+       "surovina": "ryzova_kase",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Rýžová kaše s kakaem, banánem a ořechy",
+       "karta": "rýžová kaše 90 g",
+       "priprava": "Kaši zalij horkým mlékem. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (5 min), nebo do termosky.",
+       "kratce": "rýžová"
+      },
+      {
+       "surovina": "kukuricna_kase",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Kukuřičná kaše s kakaem, banánem a ořechy",
+       "karta": "kukuřičná kaše 90 g",
+       "priprava": "Instantní kaši zalij horkým mlékem a nech 2–3 min nabobtnat, podle potřeby přidej horkou vodu. Jemnou kukuřičnou krupici (polentu) vař v mléce s vodou podle obalu. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (5 min), nebo do termosky.",
+       "kratce": "kukuřičná"
+      },
+      {
+       "surovina": "krupice",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Krupicová kaše s kakaem, banánem a ořechy",
+       "karta": "pšeničná krupice 90 g",
+       "priprava": "Krupici vsyp do vroucího mléka s asi 300 ml vody a za stálého míchání vař 3–5 min. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (10 min). Když ztuhne, rozmíchej ji s horkým mlékem.",
+       "kratce": "krupicová"
+      },
+      {
+       "surovina": "jahly",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Jáhlová kaše s kakaem, banánem a ořechy",
+       "karta": "jáhly 90 g",
+       "priprava": "Jáhly spař vroucí vodou a slij, ať nejsou hořké. Pak je vař v mléce s asi 200 ml vody 20 min doměkka. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Uvařené jáhly 2 dny v lednici, před jídlem ohřej s trochou mléka.",
+       "kratce": "jáhlová"
+      }
+     ]
+    },
+    "P1-K": {
+     "typ": "kase",
+     "jidlo": "kaše ke svačině",
+     "slot": "svacina",
+     "dny": [
+      "Po",
+      "St",
+      "Pá",
+      "Ne"
+     ],
+     "porci": 4,
+     "porci_nakup": {
+      "N1_nedele": 1,
+      "N2_utery": 1,
+      "N3_ctvrtek": 2
+     },
+     "vychozi": "kukuricna_kase",
+     "moznosti": [
+      {
+       "surovina": "kukuricna_kase",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Kukuřičná kaše s kakaem, banánem a ořechy",
+       "karta": "kukuřičná kaše 90 g",
+       "priprava": "Instantní kaši zalij horkým mlékem a nech 2–3 min nabobtnat, podle potřeby přidej horkou vodu. Jemnou kukuřičnou krupici (polentu) vař v mléce s vodou podle obalu. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (5 min), nebo do termosky.",
+       "kratce": "kukuřičná"
+      },
+      {
+       "surovina": "ryzova_kase",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Rýžová kaše s kakaem, banánem a ořechy",
+       "karta": "rýžová kaše 90 g",
+       "priprava": "Kaši zalij horkým mlékem. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (5 min), nebo do termosky.",
+       "kratce": "rýžová"
+      },
+      {
+       "surovina": "krupice",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Krupicová kaše s kakaem, banánem a ořechy",
+       "karta": "pšeničná krupice 90 g",
+       "priprava": "Krupici vsyp do vroucího mléka s asi 300 ml vody a za stálého míchání vař 3–5 min. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Čerstvě (10 min). Když ztuhne, rozmíchej ji s horkým mlékem.",
+       "kratce": "krupicová"
+      },
+      {
+       "surovina": "jahly",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Jáhlová kaše s kakaem, banánem a ořechy",
+       "karta": "jáhly 90 g",
+       "priprava": "Jáhly spař vroucí vodou a slij, ať nejsou hořké. Pak je vař v mléce s asi 200 ml vody 20 min doměkka. Vmíchej kakao, po chvíli protein. Navrch banán, ořechy a med.",
+       "skladovani": "Uvařené jáhly 2 dny v lednici, před jídlem ohřej s trochou mléka.",
+       "kratce": "jáhlová"
+      }
+     ]
+    }
+   },
+   "info": {
+    "basmati": {
+     "proc": "Rychlé sacharidy, které žaludek nezatíží.",
+     "plus": "Hodí se, když jdeš brzy po jídle trénovat nebo když tě vláknina nafukuje.",
+     "minus": "Má málo vlákniny a minerálů. Obsahuje víc arsenu než jiné obiloviny, proto nejvýš jednou denně."
+    },
+    "bulgur": {
+     "proc": "Celá pšenice s vlákninou a hořčíkem. Uvařený je za čtvrt hodiny.",
+     "plus": "Mezi obilnými přílohami má nejvíc hořčíku a dobře se vaří na víc dní.",
+     "minus": "S fazolemi nebo cizrnou je to vlákniny hodně. Kdyby tě nafukoval, dej rýži nebo kuskus."
+    },
+    "bataty": {
+     "proc": "Betakaroten, ze kterého si tělo dělá vitamin A, a k tomu draslík.",
+     "plus": "Dobrá změna k obilným přílohám. V kari změknou do omáčky.",
+     "minus": "Mají málo bílkovin a porce je velká."
+    },
+    "tortilla_cz": {
+     "proc": "Celozrnné sacharidy bez vaření.",
+     "plus": "Nejrychlejší volba, hodí se na cestu.",
+     "minus": "Je slanější a zpracovanější než ostatní přílohy. Jídlo už nesol.",
+     "obcas": true
+    },
+    "kroupy": {
+     "proc": "Nejvíc vlákniny ze všech příloh. Ječné beta-glukany pomáhají udržet nižší LDL cholesterol.",
+     "plus": "Dlouho zasytí a dají se zamrazit.",
+     "minus": "Vaří se 35–40 minut. Těsně před trénink se nehodí, protože se tráví pomalu."
+    },
+    "kuskus": {
+     "proc": "Lehké sacharidy z pšenice, hotové za 5 minut.",
+     "plus": "Hodí se, když nemáš čas nebo chceš něco lehčího než bulgur.",
+     "minus": "Má méně hořčíku, draslíku i vlákniny než bulgur."
+    },
+    "brambory": {
+     "proc": "Draslík a vitamin C, část ho ale zmizí vařením.",
+     "plus": "Dobře zasytí a patří k nejméně zpracovaným přílohám.",
+     "minus": "Porce je velká a po zmrazení nejsou dobré."
+    },
+    "gnocchi": {
+     "proc": "Rychlé sacharidy z brambor a mouky, uvařené za 3 minuty.",
+     "plus": "Malá porce, kterou sníš snadno, i když nemáš hlad.",
+     "minus": "Jsou slanější a mají nejméně vitaminů a minerálů. Ber je spíš občas.",
+     "obcas": true
+    },
+    "chleb_zitny": {
+     "proc": "Žitná vláknina bez vaření.",
+     "plus": "Hodí se, když nestíháš nic uvařit.",
+     "minus": "Chléb už máš ke snídani a přidává sůl. Jídlo už nesol."
+    },
+    "ryzova_kase": {
+     "proc": "Rychlé sacharidy, po kterých se dobře trénuje.",
+     "plus": "Nejlehčí na žaludek a hotová za pár minut.",
+     "minus": "Má nejméně vlákniny a obsahuje víc arsenu než ostatní kaše. Proto není každý den."
+    },
+    "kukuricna_kase": {
+     "proc": "Stejně rychlé sacharidy jako v rýžové kaši, ale mnohem méně arsenu.",
+     "plus": "Instantní stačí zalít, před tréninkem sedne podobně jako rýžová.",
+     "minus": "Kukuřice může obsahovat plísňové toxiny. Ani ji proto není dobré jíst každý den, střídej ji."
+    },
+    "krupice": {
+     "proc": "Obyčejná pšeničná krupice. Má o něco víc bílkovin než rýžová i kukuřičná.",
+     "plus": "Levná, jemná a koupíš ji všude.",
+     "minus": "Musíš ji vařit a míchat. Pšenici už máš i v těstovinách a bulguru."
+    },
+    "jahly": {
+     "proc": "Nejvíc vlákniny, hořčíku a železa ze všech kaší.",
+     "plus": "Dobrá na volný den, zasytí nejdéle.",
+     "minus": "Vaří se 20 minut a bez spaření hořkne. Před tréninkem je těžší."
     }
    }
   }

@@ -56,7 +56,7 @@ function planDayF(w, di, k) {
   const W = JD.cyklus[w]; if (!W) return null; const base = W.dny[di]; const td = tDays();
   const dataT = W.dny.map(d => d.trenink), myT = DNY.map((d, i) => { const t = k && !F().tdays && typeof trainOn === 'function' ? trainOn(dkey(addDays(pdate(k), i - di))) : null; return t == null ? td.includes(d) : t; });
   const day = JSON.parse(JSON.stringify(base)); day.trenink = myT[di];
-  if (dataT.some((t, i) => t !== myT[i])) {
+  if (!(parseFloat(JD.meta.verze) >= 4) && dataT.some((t, i) => t !== myT[i])) { // od 4.0 je svačina daná dnem v týdnu, ne tréninkem
     // svacina_typ (v2+): pred_treninkem patří k tréninkovému dni, volny_den k volnému; jinak podle dnů v datech
     const R0 = RX(); const typed = W.dny.every(d => R0[d.jidla.svacina]?.svacina_typ);
     const pre = W.dny.filter(d => typed ? R0[d.jidla.svacina].svacina_typ === 'pred_treninkem' : d.trenink).map(d => d.jidla.svacina), rest = W.dny.filter(d => typed ? R0[d.jidla.svacina].svacina_typ !== 'pred_treninkem' : !d.trenink).map(d => d.jidla.svacina);
