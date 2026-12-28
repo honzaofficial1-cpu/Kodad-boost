@@ -2,9 +2,9 @@
  "meta": {
   "format": "nabiraci-system",
   "schema": 2,
-  "nazev": "Nabírací systém v4.1 (stavebnice 3 500 kcal + kuchařka)",
-  "verze": "4.1",
-  "datum": "2026-12-27",
+  "nazev": "Nabírací systém v4.2 (stavebnice 3 500 kcal + kuchařka)",
+  "verze": "4.2",
+  "datum": "2026-12-28",
   "vychozi_krok": 0,
   "aktualni_krok": 0,
   "jednotky": "gramy; maso syrové, přílohy suché, ovoce jedlá část, konzervy slité",
@@ -40,7 +40,8 @@
    "Ne"
   ],
   "zmeny_4_0": "Nová verze, nahrazuje 3.x. Cyklus 1 týden (jen T1). 6 hlavních jídel (H1, H8, H6, H3, H14 + volné místo H5/H4/H-V2), snídaně S1 (Út S4), svačina vždy P1 (rýžová kaše s kakaem a ořechy). Ořechy jsou v P1, k obědu se už nic neubírá ani nepřidává (žádné úpravy ořechy/ubrat_k_obedu). Ferment jako úprava dne: kefír 200 ml s náhradami. Recepty mají pole karta = jednořádkový souhrn „co a kolik na talíři“. Nový blok stavebnice: volné místo a tabulky záměn. Krok 0 = 3 500 kcal; kroky −7 až +10 se stejným pořadím jako 3.4, jen krok −6 = bez ořechů ve svačině.",
-  "zmeny_4_1": "Jen přidané recepty z Kuchařky 5.0 na výměnu (pole kucharka u receptu, blok kucharka). Cyklus, gramáže 4.0, nákup, kroky, volné místo i pravidla jsou beze změny. Nové suroviny: mozzarella, skrob, mango, kokos_mleko_light."
+  "zmeny_4_1": "Jen přidané recepty z Kuchařky 5.0 na výměnu (pole kucharka u receptu, blok kucharka). Cyklus, gramáže 4.0, nákup, kroky, volné místo i pravidla jsou beze změny. Nové suroviny: mozzarella, skrob, mango, kokos_mleko_light.",
+  "zmeny_4_2": "Příloha u chilli (H1) bulgur 95 g, u kari (H5) batáty 365 g, u svíčkové (H3) brambory 465 g místo rýže. Každý den tak vychází 1× rýže (kaše), 1× brambory nebo batáty a 1× obilná příloha. Nový blok stavebnice.prilohy s možnostmi, které jde přepínat. Nové suroviny: bataty, kuskus, kroupy. Ostatní jídla, kroky i ferment beze změny."
  },
  "plan_nabirani": {
   "verze": "3.2 (27. 11. 2026)",
@@ -322,7 +323,7 @@
   "texty": {
    "strategie_a_struktura": "Kostra je metoda z PDF: udržovací příjem, k němu +200–300 kcal a úpravy po 100–200 kcal. Doplnění přidávají kalibraci, cílové tempo a horní hranici.\n\n## Strategie\n\n| Oblast | Nastavení | Opora |\n| --- | --- | --- |\n| Metoda | Udržovací příjem → +200–300 kcal → podle vývoje ±100–200 kcal | PDF; Garthe 2013, Slater 2019 |\n| Ověření | 4 týdny kalibrace na kroku 0, porovná se průměr týdne 2 a 4 | dohodnuto |\n| Tempo | ~0,15–0,25 % hmotnosti týdně (při 90 kg ~0,27–0,45 kg za 2 týdny) | Iraki 2019 |\n| Bílkoviny | 2,0–2,2 g/kg, 4 jídla po ~0,4–0,55 g/kg | Morton 2018, Schoenfeld & Aragon 2018 |\n| Tuky | ~80–100 g, nasycené pod 10 % energie | Iraki 2019, EFSA |\n| Sacharidy | zbytek energie (~4,5 g/kg), víc před tréninkem a po něm | systematický přehled v PDF |\n| Vláknina | 40–60 g, v jídle před tréninkem méně | PDF, EFSA |\n| Tréninkové vs. volné dny | stejný příjem, mění se jen svačina | praktická volba |\n| Kofein | max. ~270 mg, co nejdřív před tréninkem | PDF |\n\n## Nutriční struktura (krok 0)\n\nPrůměr týdne (krok 0 = verze 3 500): **3488 kcal**, bílkoviny 202 g, sacharidy 422 g, tuky 100 g, vláknina 48 g.\n\n| Jídlo | kcal | Bílkoviny | Skladba |\n| --- | --- | --- | --- |\n| Snídaně | ~830 | ~47 g | vejce s cottage a chlebem (Út sardinky) + zelenina a ovoce |\n| Svačina | ~800 | ~31 g | rýžová kaše s kakaem a ořechy |\n| Ferment | ~20–120 | 1–15 g | kefír 200 ml nebo náhrada |\n| Oběd | ~840–900 | 55–67 g | hlavní jídlo podle dne |\n| Večeře | ~840–900 | 53–67 g | hlavní jídlo podle dne |\n\n## Týdenní rytmus\n\n- Cyklus 1 týden, 6 hlavních jídel; volné místo St, Čt a Ne (curry, gyros nebo slaná miska).\n- Ryby: losos 2×, sardinky 5 plechovek týdně (EPA+DHA ~1,6 g denně).\n- Červené maso 4 porce týdně (~640 g syrového ≈ 450 g hotového; WCRF max. 350–500 g).\n- Vejce ~19 týdně, luštěniny 5× týdně, ořechy 15 g a kakao 10 g denně.\n- Neděle bez vaření (porce z mrazáku).\n\n## Sledování\n\nRozhoduje trend týdenních průměrů hmotnosti spolu s pasem, fotkami a výkonem, nikdy jedno vážení. Pravidla hodnocení jsou v části Plán.\n",
    "urovne_prijmu": "1 krok = ~100 kcal = 1 modul. Jídla zůstávají stejná, mění se příloha, ořechy nebo olej. Krok 0 = verze 3 500.\n\n| Krok | kcal | B (g) | S (g) | T (g) |\n| --- | --- | --- | --- | --- |\n| -7 | 2 767 | 185 | 313 | 77 |\n| -6 | 2 866 | 185 | 313 | 88 |\n| -5 | 2 969 | 188 | 314 | 98 |\n| -4 | 3 075 | 190 | 337 | 98 |\n| -3 | 3 181 | 193 | 360 | 98 |\n| -2 | 3 286 | 196 | 382 | 99 |\n| -1 | 3 383 | 199 | 399 | 100 |\n| 0 (3 500) | 3 488 | 202 | 422 | 100 |\n| +1 | 3 594 | 205 | 445 | 101 |\n| +2 | 3 700 | 208 | 467 | 101 |\n| +3 | 3 849 | 230 | 461 | 110 |\n| +4 | 3 954 | 233 | 484 | 110 |\n| +5 | 4 060 | 236 | 504 | 111 |\n| +6 | 4 163 | 238 | 505 | 121 |\n| +7 | 4 268 | 241 | 527 | 121 |\n| +8 | 4 373 | 244 | 548 | 122 |\n| +9 | 4 472 | 244 | 548 | 133 |\n| +10 | 4 578 | 247 | 568 | 134 |\n\n1 krok ≈ 100 kcal = 1 modul. Kroky se sčítají v daném pořadí. Krok 0 = verze 3 500. Dolů: −1 příloha večeře, −2 příloha snídaně, −3 příloha svačiny, −4 příloha oběda, −5 příloha večeře, −6 bez 15 g ořechů ve svačině, −7 olivový olej k obědu o 11 g méně. Nahoru: +1 příloha večeře, +2 příloha oběda, +3 páté jídlo P5 a zároveň oběd zpět na krok 0 a večeře −1 modul oproti kroku 0, +4 večeře zpět na krok 0, +5 páté jídlo +1 modul, +6 snídaně +15 g ořechů, +7 svačina +1 modul, +8 páté jídlo +1 modul, +9 oběd +11 g oleje, +10 páté jídlo +1 modul. Typ „tuk“ u snídaně = 15 g vlašských ořechů, u oběda a večeře = 11 g olivového oleje. Typ „orechy“ u svačiny = 15 g vlašských ořechů pryč. Typ „priloha“ = modul_prilohy daného receptu.\n\nOd kroku +3 přibývá páté jídlo (P5-A až P5-E). Porce hlavních jídel nad krok +2 nerostou.\n\n**Kdy přidat:** Po kalibraci se hodnotí každé 2 týdny podle průměru ranních vážení. Cíl +0,3–0,5 % hmotnosti za 2 týdny (při 90 kg 0,27–0,45 kg). Pod +0,1 % (stojí nebo klesá) → +1 krok hned. +0,1 až +0,3 % → počkat; podruhé po sobě → +1 krok. V pásmu → beze změny. Nad +0,5 % dvakrát po sobě nebo pas roste rychleji než váha → −1 krok. Nad +1 % (od 2. měsíce) → −1 krok hned. Nikdy podle jednoho vážení; zohlednit pas, fotky, výkon, hlad a spánek. Konec objemu určuje uživatel.",
-   "zameny_a_mimoradne_dny": "## Záměny\n\n- Hlavní jídla jdou prohodit mezi dny; energie se liší do ~±60 kcal.\n- Suroviny měň podle tabulek v části stavebnice (bílkoviny ~33 g, přílohy ~315 kcal, tuky ~90 kcal). Ovoce podle tabulky ovoce.\n- Volné místo (St, Čt, Ne večeře): curry H5, gyros H4 nebo slaná miska H-V2.\n- Ferment: kefír 200 ml, jogurt s živými kulturami 150 g, kysané zelí 100 g nebo kimchi 80 g.\n\n## Jiný trénink\n\n- Příjem i svačina jsou stejné v tréninkové i volné dny. Při ranním tréninku je snídaně jídlo před tréninkem.\n\n## Cesty s kuchyňkou\n\n- Snídaně, svačina a ferment jako doma (vejce, cottage, chléb, ovoce, mléko, kefír koupíš na místě; kaši, protein, kakao a ořechy vezmi s sebou).\n- Hlavní jídla zmražená v termotašce, na místě jen rýže nebo těstoviny. Bez mrazáku chilli nebo špagety se sardinkami (1 hrnec, ~6 surovin).\n\n## Cestovní varianty (z obchodu, max. 4 suroviny)\n\n- **Vejce, chléb, cottage, zelenina** (845 kcal, B 60 g): Vejce celá (bez skořápky) 165 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Cottage sýr Pilos 200 g, zelenina 150 g\n- **Cottage, chléb, banán, med (bez vaření)** (794 kcal, B 40 g): Cottage sýr Pilos 200 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Banán (bez slupky) 120 g, Med 20 g, zelenina 150 g\n- **Hovězí mleté s brambory a zeleninou** (899 kcal, B 56 g): Hovězí mleté (do 5 % tuku), syrové 200 g, Brambory (syrové, oloupané) 600 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Kuře s rýží a zeleninou** (892 kcal, B 55 g): Kuřecí maso – prsa (syrová) 180 g, Rýže basmati (suchá) 150 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Vejce s brambory a cottage** (927 kcal, B 58 g): Vejce celá (bez skořápky) 220 g, Brambory (syrové, oloupané) 500 g, Cottage sýr Pilos 150 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Bez vaření: sardinky, chléb, zelenina** (858 kcal, B 63 g): Sardinky Vilgain ve vlastní šťávě (slité) 170 g, Žitný kváskový chléb Breadway (Lidl) 250 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Řecký jogurt s banánem a medem (bez vaření)** (651 kcal, B 34 g): Řecký jogurt 0 % (Milko) 280 g, Banán (bez slupky) 150 g, Med 20 g, Datle (bez pecek) 50 g, Vlašské ořechy 20 g\n- **Tortilla s cottage a banánem (bez vaření)** (678 kcal, B 35 g): Celozrnná tortilla Santa Maria 120 g, Cottage sýr Pilos 200 g, Banán (bez slupky) 120 g, Med 10 g\n\nNa cesty: 1 snídaně + 1 svačina + 2 hlavní jídla z tohoto seznamu ≈ stejný příjem jako běžný den (verze 3 500). Na nižší verzi uber přílohu (chléb, brambory, rýže) o ~30 %. Kupuj jen to, co je v seznamu.",
+   "zameny_a_mimoradne_dny": "## Záměny\n\n- Hlavní jídla jdou prohodit mezi dny; energie se liší do ~±60 kcal.\n- Suroviny měň podle tabulek v části stavebnice (bílkoviny ~33 g, přílohy ~315 kcal, tuky ~90 kcal). Ovoce podle tabulky ovoce.\n- Přílohu u chilli, kari a svíčkové přepneš přímo u jídla. Rýže nejvýš jednou denně (běžně v kaši).\n- Volné místo (St, Čt, Ne večeře): curry H5, gyros H4 nebo slaná miska H-V2.\n- Ferment: kefír 200 ml, jogurt s živými kulturami 150 g, kysané zelí 100 g nebo kimchi 80 g.\n\n## Jiný trénink\n\n- Příjem i svačina jsou stejné v tréninkové i volné dny. Při ranním tréninku je snídaně jídlo před tréninkem.\n\n## Cesty s kuchyňkou\n\n- Snídaně, svačina a ferment jako doma (vejce, cottage, chléb, ovoce, mléko, kefír koupíš na místě; kaši, protein, kakao a ořechy vezmi s sebou).\n- Hlavní jídla zmražená v termotašce, na místě jen rýže nebo těstoviny. Bez mrazáku chilli nebo špagety se sardinkami (1 hrnec, ~6 surovin).\n\n## Cestovní varianty (z obchodu, max. 4 suroviny)\n\n- **Vejce, chléb, cottage, zelenina** (845 kcal, B 60 g): Vejce celá (bez skořápky) 165 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Cottage sýr Pilos 200 g, zelenina 150 g\n- **Cottage, chléb, banán, med (bez vaření)** (794 kcal, B 40 g): Cottage sýr Pilos 200 g, Žitný kváskový chléb Breadway (Lidl) 200 g, Banán (bez slupky) 120 g, Med 20 g, zelenina 150 g\n- **Hovězí mleté s brambory a zeleninou** (899 kcal, B 56 g): Hovězí mleté (do 5 % tuku), syrové 200 g, Brambory (syrové, oloupané) 600 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Kuře s rýží a zeleninou** (892 kcal, B 55 g): Kuřecí maso – prsa (syrová) 180 g, Rýže basmati (suchá) 150 g, zelenina 200 g, Extra panenský olivový olej 15 g\n- **Vejce s brambory a cottage** (927 kcal, B 58 g): Vejce celá (bez skořápky) 220 g, Brambory (syrové, oloupané) 500 g, Cottage sýr Pilos 150 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Bez vaření: sardinky, chléb, zelenina** (858 kcal, B 63 g): Sardinky Vilgain ve vlastní šťávě (slité) 170 g, Žitný kváskový chléb Breadway (Lidl) 250 g, zelenina 200 g, Extra panenský olivový olej 5 g\n- **Řecký jogurt s banánem a medem (bez vaření)** (651 kcal, B 34 g): Řecký jogurt 0 % (Milko) 280 g, Banán (bez slupky) 150 g, Med 20 g, Datle (bez pecek) 50 g, Vlašské ořechy 20 g\n- **Tortilla s cottage a banánem (bez vaření)** (678 kcal, B 35 g): Celozrnná tortilla Santa Maria 120 g, Cottage sýr Pilos 200 g, Banán (bez slupky) 120 g, Med 10 g\n\nNa cesty: 1 snídaně + 1 svačina + 2 hlavní jídla z tohoto seznamu ≈ stejný příjem jako běžný den (verze 3 500). Na nižší verzi uber přílohu (chléb, brambory, rýže) o ~30 %. Kupuj jen to, co je v seznamu.",
    "nakup_a_priprava": "## Jak se vaří\n\n- **Ne večer:** chilli ×2 (obědy Po, Út).\n- **Po večer:** losos s bramborami ×2 na jednom plechu (večeře Po, Út; druhou porci lososa sníst do 24 h).\n- **Út večer:** krůtí s těstovinami ×3 a volné místo ×3 (St, Čt, Ne). Nedělní porce hned zamrazit.\n- **Čt:** svíčková bez smetany v pomalém hrnci ×2 (obědy Pá, So).\n- **Pá večer:** špagety se sardinkami ×2 (večeře Pá, So), 15 min.\n- **Ne:** nevaří se.\n\n## Nákupy\n\n- **N1 neděle:** Po–Út. **N2 úterý:** St–Čt + nedělní oběd a večeře. **N3 čtvrtek:** Pá–So + nedělní snídaně a svačina.\n- Trvanlivé suroviny jednou za týden nebo do zásoby (Zásoba). Maso porcovat a mrazit podle mrazeni_masa.\n- Rýži a těstoviny po uvaření do 1 h zchladit, rýži sníst do 24 h. Hotová jídla v lednici max. 3 dny, ryby 1 den.\n",
    "mikrozivy": "Výpočet z mikroživin u každé suroviny (databázový odhad ±10–20 %, u jódu a selenu ±50 %), průměr 7 dní, verze 3 500 (krok 0). Cíle EFSA pro muže 18–24 let.\n\n| Živina | Průměr (min–max den) | Cíl / limit |\n| --- | --- | --- |\n| Vitamin A (µg) | 1345 (634–1989) | 750 / 3000 |\n| Vitamin C (mg) | 457 (393–735) | 110 / – |\n| Vitamin D (µg) | 10,4 (3,8–19,4) | 15 / 100 |\n| Vitamin E (mg) | 18,9 (17,7–22) | 13 / 300 |\n| Vitamin K (µg) | 510 (270–614) | 70 / – |\n| B12 (µg) | 14,2 (6,6–23) | 4 / – |\n| Folát (µg) | 706 (641–808) | 330 / 1000 |\n| Vápník (mg) | 1675 (1429–1977) | 1000 / 2500 |\n| Hořčík (mg) | 713 (681–734) | 350 / 250 |\n| Železo (mg) | 24 (23–26) | 11 / 40 |\n| Zinek (mg) | 21 (19,7–24) | 14 / 25 |\n| Draslík (mg) | 7459 (6797–8718) | 3500 / – |\n| Selen (µg) | 240 (204–289) | 70 / 255 |\n| Jód (µg) | 227 (184–263) | 150 / 600 |\n| Sodík (mg) | 2641 (2380–3031) | 2000 / – |\n| EPA+DHA (g) | 1,6 (0,1–4,0) | 0.25 / 5 |\n\nVitamin D: strava ~10 µg, s D3+K2 2 000 IU ~60 µg (UL 100). Selen a zinek pod limitem: nebrat je v doplňcích. Sodík bez přisolení ~2,6 g."
   },
@@ -3797,6 +3798,132 @@
    "baleni": "400 ml",
    "zdroj_kategorie": 2,
    "proc": "chuť; hlavně nasycené tuky, proto jen 80 ml"
+  },
+  "bataty": {
+   "nazev": "Batáty (syrové, oloupané)",
+   "na_100g": {
+    "kcal": 81.7,
+    "bilkoviny_g": 1.6,
+    "sacharidy_g": 17.1,
+    "tuky_g": 0.1,
+    "vlaknina_g": 3.0,
+    "nasycene_g": 0.02,
+    "vit_a_ug": 709,
+    "vit_c_mg": 2.4,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0.26,
+    "vit_k_ug": 1.8,
+    "b12_ug": 0,
+    "folat_ug": 11,
+    "vapnik_mg": 30,
+    "horcik_mg": 25,
+    "zelezo_mg": 0.61,
+    "zinek_mg": 0.3,
+    "draslik_mg": 337,
+    "selen_ug": 0.6,
+    "jod_ug": 0,
+    "sodik_mg": 55,
+    "epa_dha_g": 0
+   },
+   "poznamka": "databázový odhad (USDA), energie přepočtená na EU faktory",
+   "kategorie_nakupu": "Ovoce a zelenina",
+   "baleni": "1 kg",
+   "zdroj_kategorie": 3,
+   "proc": "sacharidy, vláknina a betakaroten",
+   "nahrady": [
+    {
+     "surovina": "brambory",
+     "pomer": 1.15
+    },
+    {
+     "surovina": "bulgur",
+     "pomer": 0.26
+    }
+   ]
+  },
+  "kuskus": {
+   "nazev": "Kuskus (suchý)",
+   "na_100g": {
+    "kcal": 356.5,
+    "bilkoviny_g": 12.8,
+    "sacharidy_g": 72.4,
+    "tuky_g": 0.6,
+    "vlaknina_g": 5.0,
+    "nasycene_g": 0.12,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0,
+    "vit_k_ug": 0,
+    "b12_ug": 0,
+    "folat_ug": 20,
+    "vapnik_mg": 24,
+    "horcik_mg": 44,
+    "zelezo_mg": 1.08,
+    "zinek_mg": 0.83,
+    "draslik_mg": 166,
+    "selen_ug": 0,
+    "jod_ug": 0,
+    "sodik_mg": 10,
+    "epa_dha_g": 0
+   },
+   "poznamka": "databázový odhad (USDA), energie přepočtená na EU faktory",
+   "kategorie_nakupu": "Zásoba",
+   "baleni": "500 g",
+   "zdroj_kategorie": 3,
+   "proc": "rychlá příloha bez vaření",
+   "nahrady": [
+    {
+     "surovina": "bulgur",
+     "pomer": 1.12
+    },
+    {
+     "surovina": "basmati",
+     "pomer": 1.06
+    }
+   ]
+  },
+  "kroupy": {
+   "nazev": "Ječné kroupy (suché)",
+   "na_100g": {
+    "kcal": 329.6,
+    "bilkoviny_g": 9.9,
+    "sacharidy_g": 62.1,
+    "tuky_g": 1.2,
+    "vlaknina_g": 15.6,
+    "nasycene_g": 0.24,
+    "vit_a_ug": 1,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "vit_e_mg": 0.02,
+    "vit_k_ug": 2.2,
+    "b12_ug": 0,
+    "folat_ug": 23,
+    "vapnik_mg": 29,
+    "horcik_mg": 79,
+    "zelezo_mg": 2.5,
+    "zinek_mg": 2.13,
+    "draslik_mg": 280,
+    "selen_ug": 37.7,
+    "jod_ug": 0,
+    "sodik_mg": 9,
+    "epa_dha_g": 0
+   },
+   "poznamka": "databázový odhad (USDA), energie přepočtená na EU faktory",
+   "kategorie_nakupu": "Zásoba",
+   "baleni": "500 g",
+   "zdroj_kategorie": 3,
+   "proc": "beta-glukany a nejvíc vlákniny z příloh",
+   "nahrady": [
+    {
+     "surovina": "bulgur",
+     "pomer": 1.05
+    },
+    {
+     "surovina": "basmati",
+     "pomer": 1.0
+    }
+   ]
   }
  },
  "recepty": [
@@ -4090,7 +4217,7 @@
   {
    "kod": "H1",
    "slot": "Hlavní jídlo",
-   "nazev": "Chilli con carne s rýží",
+   "nazev": "Chilli con carne s bulgurem",
    "suroviny": [
     {
      "surovina": "hov_mlete5",
@@ -4166,9 +4293,9 @@
      "nutne": true
     },
     {
-     "surovina": "basmati",
-     "nazev": "Rýže basmati (suchá)",
-     "g": 90,
+     "surovina": "bulgur",
+     "nazev": "Bulgur Golden Sun (suchý)",
+     "g": 95,
      "poznamka": null,
      "skupina": "hlavni",
      "povinne": false,
@@ -4185,25 +4312,25 @@
     }
    ],
    "hodnoty_porce": {
-    "kcal": 899,
-    "bilkoviny_g": 60.1,
-    "sacharidy_g": 115.3,
-    "tuky_g": 18.4,
-    "vlaknina_g": 16.0,
-    "nasycene_g": 5.0
+    "kcal": 903,
+    "bilkoviny_g": 65.5,
+    "sacharidy_g": 105.9,
+    "tuky_g": 19.1,
+    "vlaknina_g": 22.5,
+    "nasycene_g": 5.1
    },
-   "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Rýže zvlášť, jogurt navrch.",
-   "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Rýže max. 24 h v lednici. Zbylých 100 g masa z balení zamrazit.",
+   "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Bulgur zalij dvojnásobkem vody, 12 min vař a 5 min nech dojít.",
+   "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Bulgur 3 dny v lednici, jde i zamrazit. Zbylých 100 g masa z balení zamrazit.",
    "poznamka": null,
    "modul_prilohy": {
-    "surovina": "basmati",
+    "surovina": "bulgur",
     "g": 30
    },
    "zelenina_volna_g": 100,
    "lednice_dni": 3,
    "mrazak_dni": 90,
    "varka": false,
-   "karta": "hovězí mleté 150 g · fazole 120 g · passata 200 g · zelenina 100 g (paprika) · kukuřice 50 g · cibule 50 g · olej 8 g · rýže 90 g · řecký jogurt 70 g"
+   "karta": "hovězí mleté 150 g · fazole 120 g · passata 200 g · zelenina 100 g (paprika) · kukuřice 50 g · cibule 50 g · olej 8 g · bulgur 95 g · řecký jogurt 70 g"
   },
   {
    "kod": "H8",
@@ -4399,7 +4526,7 @@
   {
    "kod": "H3",
    "slot": "Hlavní jídlo",
-   "nazev": "Svíčková bez smetany z pomalého hrnce s rýží",
+   "nazev": "Svíčková bez smetany z pomalého hrnce s bramborami",
    "suroviny": [
     {
      "surovina": "hov_zadni",
@@ -4465,9 +4592,9 @@
      "nutne": true
     },
     {
-     "surovina": "basmati",
-     "nazev": "Rýže basmati (suchá)",
-     "g": 100,
+     "surovina": "brambory",
+     "nazev": "Brambory (syrové, oloupané)",
+     "g": 465,
      "poznamka": null,
      "skupina": "hlavni",
      "povinne": false,
@@ -4495,26 +4622,26 @@
     }
    ],
    "hodnoty_porce": {
-    "kcal": 870,
-    "bilkoviny_g": 59.5,
-    "sacharidy_g": 100.9,
-    "tuky_g": 23.6,
-    "vlaknina_g": 7.8,
-    "nasycene_g": 7.6
+    "kcal": 876,
+    "bilkoviny_g": 61.3,
+    "sacharidy_g": 102.0,
+    "tuky_g": 23.3,
+    "vlaknina_g": 16.7,
+    "nasycene_g": 7.5
    },
-   "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem.",
-   "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Rýže max. 24 h.",
+   "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem. Brambory uvař doměkka, klidně z nich udělej kaši s trochou mléka.",
+   "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Vařené brambory 2 dny v lednici, nemrazit.",
    "poznamka": null,
    "modul_prilohy": {
-    "surovina": "basmati",
-    "g": 30
+    "surovina": "brambory",
+    "g": 135
    },
    "zelenina_volna_g": 0,
    "lednice_dni": 3,
    "mrazak_dni": 90,
    "varka": false,
    "povinne_duvod": "kořenová zelenina tvoří omáčku",
-   "karta": "hovězí kýta 170 g · kořenová zelenina 200 g (mrkev, celer, petržel) · cibule 50 g · cottage 100 g · olej 10 g · rýže 100 g"
+   "karta": "hovězí kýta 170 g · kořenová zelenina 200 g (mrkev, celer, petržel) · cibule 50 g · cottage 100 g · olej 10 g · brambory 465 g"
   },
   {
    "kod": "H14",
@@ -4621,7 +4748,7 @@
   {
    "kod": "H5",
    "slot": "Hlavní jídlo",
-   "nazev": "Kuřecí curry s cizrnou a špenátem",
+   "nazev": "Kuřecí curry s cizrnou, špenátem a batáty",
    "suroviny": [
     {
      "surovina": "kur_prsa",
@@ -4687,9 +4814,9 @@
      "nutne": true
     },
     {
-     "surovina": "basmati",
-     "nazev": "Rýže basmati (suchá)",
-     "g": 90,
+     "surovina": "bataty",
+     "nazev": "Batáty (syrové, oloupané)",
+     "g": 365,
      "poznamka": null,
      "skupina": "hlavni",
      "povinne": false,
@@ -4717,26 +4844,26 @@
     }
    ],
    "hodnoty_porce": {
-    "kcal": 868,
-    "bilkoviny_g": 59.1,
-    "sacharidy_g": 108.5,
-    "tuky_g": 18.8,
-    "vlaknina_g": 14.3,
-    "nasycene_g": 4.0
+    "kcal": 850,
+    "bilkoviny_g": 58.2,
+    "sacharidy_g": 100.7,
+    "tuky_g": 18.5,
+    "vlaknina_g": 24.1,
+    "nasycene_g": 3.9
    },
-   "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Rýže zvlášť.",
-   "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici, rýže max. 24 h.",
+   "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Batáty na kostky přidej zároveň s kuřetem a duste o 5–10 min déle, dokud nezměknou.",
+   "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Batáty se mrazí rovnou v omáčce, po rozmrazení jsou měkčí.",
    "poznamka": null,
    "modul_prilohy": {
-    "surovina": "basmati",
-    "g": 30
+    "surovina": "bataty",
+    "g": 130
    },
    "zelenina_volna_g": 0,
    "lednice_dni": 3,
    "mrazak_dni": 60,
    "varka": true,
    "povinne_duvod": "špenát je základ omáčky",
-   "karta": "kuřecí prsa 150 g · cizrna 120 g · špenát 100 g · krájená rajčata 200 g · cibule 60 g · bílý jogurt 75 g · olej 10 g · rýže 90 g"
+   "karta": "kuřecí prsa 150 g · cizrna 120 g · špenát 100 g · krájená rajčata 200 g · cibule 60 g · bílý jogurt 75 g · olej 10 g · batáty 365 g"
   },
   {
    "kod": "H4",
@@ -6842,12 +6969,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3501,
-      "bilkoviny_g": 198.2,
-      "sacharidy_g": 426.8,
-      "tuky_g": 101.1,
-      "vlaknina_g": 56.3,
-      "nasycene_g": 29.8
+      "kcal": 3504,
+      "bilkoviny_g": 203.6,
+      "sacharidy_g": 417.4,
+      "tuky_g": 101.8,
+      "vlaknina_g": 62.7,
+      "nasycene_g": 29.9
      }
     },
     {
@@ -6873,12 +7000,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3462,
-      "bilkoviny_g": 198.3,
-      "sacharidy_g": 440.0,
-      "tuky_g": 91.0,
-      "vlaknina_g": 55.5,
-      "nasycene_g": 26.6
+      "kcal": 3465,
+      "bilkoviny_g": 203.7,
+      "sacharidy_g": 430.6,
+      "tuky_g": 91.7,
+      "vlaknina_g": 61.9,
+      "nasycene_g": 26.7
      }
     },
     {
@@ -6904,12 +7031,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3489,
-      "bilkoviny_g": 199.8,
-      "sacharidy_g": 420.7,
-      "tuky_g": 101.4,
-      "vlaknina_g": 47.0,
-      "nasycene_g": 29.7
+      "kcal": 3471,
+      "bilkoviny_g": 198.9,
+      "sacharidy_g": 412.9,
+      "tuky_g": 101.0,
+      "vlaknina_g": 56.8,
+      "nasycene_g": 29.6
      }
     },
     {
@@ -6935,12 +7062,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3489,
-      "bilkoviny_g": 199.8,
-      "sacharidy_g": 420.7,
-      "tuky_g": 101.4,
-      "vlaknina_g": 47.0,
-      "nasycene_g": 29.7
+      "kcal": 3471,
+      "bilkoviny_g": 198.9,
+      "sacharidy_g": 412.9,
+      "tuky_g": 101.0,
+      "vlaknina_g": 56.8,
+      "nasycene_g": 29.6
      }
     },
     {
@@ -6966,12 +7093,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3494,
-      "bilkoviny_g": 209.4,
-      "sacharidy_g": 412.7,
-      "tuky_g": 102.7,
-      "vlaknina_g": 40.7,
-      "nasycene_g": 31.9
+      "kcal": 3500,
+      "bilkoviny_g": 211.2,
+      "sacharidy_g": 413.8,
+      "tuky_g": 102.4,
+      "vlaknina_g": 49.6,
+      "nasycene_g": 31.8
      }
     },
     {
@@ -6997,12 +7124,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3494,
-      "bilkoviny_g": 209.4,
-      "sacharidy_g": 412.7,
-      "tuky_g": 102.7,
-      "vlaknina_g": 40.7,
-      "nasycene_g": 31.9
+      "kcal": 3500,
+      "bilkoviny_g": 211.2,
+      "sacharidy_g": 413.8,
+      "tuky_g": 102.4,
+      "vlaknina_g": 49.6,
+      "nasycene_g": 31.8
      }
     },
     {
@@ -7028,12 +7155,12 @@
       }
      ],
      "soucet_dne": {
-      "kcal": 3489,
-      "bilkoviny_g": 199.8,
-      "sacharidy_g": 420.7,
-      "tuky_g": 101.4,
-      "vlaknina_g": 47.0,
-      "nasycene_g": 29.7
+      "kcal": 3471,
+      "bilkoviny_g": 198.9,
+      "sacharidy_g": 412.9,
+      "tuky_g": 101.0,
+      "vlaknina_g": 56.8,
+      "nasycene_g": 29.6
      }
     }
    ],
@@ -7215,13 +7342,6 @@
       "kategorie": "Ovoce a zelenina"
      },
      {
-      "surovina": "basmati",
-      "nazev": "Rýže basmati (suchá)",
-      "mnozstvi": "180 g",
-      "g": 180,
-      "kategorie": "Zásoba"
-     },
-     {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
       "mnozstvi": "180 g",
@@ -7284,6 +7404,13 @@
       "mnozstvi": "320 g",
       "g": 320,
       "kategorie": "Lednice"
+     },
+     {
+      "surovina": "bulgur",
+      "nazev": "Bulgur Golden Sun (suchý)",
+      "mnozstvi": "190 g",
+      "g": 190,
+      "kategorie": "Zásoba"
      }
     ],
     "N2_utery": [
@@ -7424,13 +7551,6 @@
       "kategorie": "Zásoba"
      },
      {
-      "surovina": "basmati",
-      "nazev": "Rýže basmati (suchá)",
-      "mnozstvi": "270 g",
-      "g": 270,
-      "kategorie": "Zásoba"
-     },
-     {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
       "mnozstvi": "180 g",
@@ -7499,6 +7619,13 @@
       "mnozstvi": "320 g",
       "g": 320,
       "kategorie": "Lednice"
+     },
+     {
+      "surovina": "bataty",
+      "nazev": "Batáty (syrové, oloupané)",
+      "mnozstvi": "1095 g",
+      "g": 1095,
+      "kategorie": "Ovoce a zelenina"
      }
     ],
     "N3_ctvrtek": [
@@ -7631,13 +7758,6 @@
       "kategorie": "Ovoce a zelenina"
      },
      {
-      "surovina": "basmati",
-      "nazev": "Rýže basmati (suchá)",
-      "mnozstvi": "200 g",
-      "g": 200,
-      "kategorie": "Zásoba"
-     },
-     {
       "surovina": "ryzova_kase",
       "nazev": "Rýžová kaše Grizly (suchá)",
       "mnozstvi": "270 g",
@@ -7700,6 +7820,13 @@
       "mnozstvi": "480 g",
       "g": 480,
       "kategorie": "Lednice"
+     },
+     {
+      "surovina": "brambory",
+      "nazev": "Brambory (syrové, oloupané)",
+      "mnozstvi": "930 g",
+      "g": 930,
+      "kategorie": "Ovoce a zelenina"
      }
     ]
    },
@@ -7850,13 +7977,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -7912,6 +8032,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "130 g",
+       "g": 130,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -8052,13 +8179,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "90 g",
-       "g": 90,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -8120,6 +8240,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "315 g",
+       "g": 315,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -8252,13 +8379,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "140 g",
-       "g": 140,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -8314,6 +8434,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "660 g",
+       "g": 660,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -8463,13 +8590,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -8525,6 +8645,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "130 g",
+       "g": 130,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -8665,13 +8792,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "90 g",
-       "g": 90,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -8733,6 +8853,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "315 g",
+       "g": 315,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -8865,13 +8992,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "140 g",
-       "g": 140,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -8927,6 +9047,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "660 g",
+       "g": 660,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -9076,13 +9203,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -9145,6 +9265,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "130 g",
+       "g": 130,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -9285,13 +9412,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "90 g",
-       "g": 90,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -9360,6 +9480,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "315 g",
+       "g": 315,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -9492,13 +9619,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "140 g",
-       "g": 140,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -9561,6 +9681,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "660 g",
+       "g": 660,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -9710,13 +9837,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "120 g",
-       "g": 120,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -9779,6 +9899,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "130 g",
+       "g": 130,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -9919,13 +10046,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -9994,6 +10114,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "705 g",
+       "g": 705,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -10126,13 +10253,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "140 g",
-       "g": 140,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -10195,6 +10315,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "660 g",
+       "g": 660,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -10344,13 +10471,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -10413,6 +10533,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -10553,13 +10680,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "120 g",
@@ -10628,6 +10748,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "705 g",
+       "g": 705,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -10760,13 +10887,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -10829,6 +10949,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -10978,13 +11105,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -11047,6 +11167,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -11187,13 +11314,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -11262,6 +11382,13 @@
        "mnozstvi": "220 g",
        "g": 220,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "705 g",
+       "g": 705,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -11394,13 +11521,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "270 g",
@@ -11463,6 +11583,13 @@
        "mnozstvi": "330 g",
        "g": 330,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -11612,13 +11739,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -11681,6 +11801,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -11821,13 +11948,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -11896,6 +12016,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "705 g",
+       "g": 705,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -12028,13 +12155,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "270 g",
@@ -12097,6 +12217,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -12246,13 +12373,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -12315,6 +12435,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -12455,13 +12582,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -12530,6 +12650,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -12662,13 +12789,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "270 g",
@@ -12731,6 +12851,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -12880,13 +13007,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -12949,6 +13069,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -13089,13 +13216,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "360 g",
-       "g": 360,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -13164,6 +13284,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1485 g",
+       "g": 1485,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -13296,13 +13423,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "270 g",
@@ -13365,6 +13485,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -13514,13 +13641,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "240 g",
-       "g": 240,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -13583,6 +13703,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "250 g",
+       "g": 250,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -13723,13 +13850,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "360 g",
-       "g": 360,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "180 g",
@@ -13798,6 +13918,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1485 g",
+       "g": 1485,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -13930,13 +14057,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "260 g",
-       "g": 260,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "270 g",
@@ -13999,6 +14119,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "1200 g",
+       "g": 1200,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -14162,13 +14289,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "280 g",
@@ -14231,6 +14351,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -14385,13 +14512,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "280 g",
@@ -14460,6 +14580,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "705 g",
+       "g": 705,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -14606,13 +14733,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "420 g",
@@ -14675,6 +14795,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -14838,13 +14965,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "280 g",
@@ -14907,6 +15027,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -15061,13 +15188,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "280 g",
@@ -15136,6 +15256,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -15282,13 +15409,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "420 g",
@@ -15351,6 +15471,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -15514,13 +15641,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "340 g",
@@ -15583,6 +15703,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -15737,13 +15864,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "340 g",
@@ -15812,6 +15932,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -15958,13 +16085,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "510 g",
@@ -16027,6 +16147,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -16190,13 +16317,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "340 g",
@@ -16259,6 +16379,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -16413,13 +16540,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "340 g",
@@ -16488,6 +16608,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -16634,13 +16761,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "510 g",
@@ -16703,6 +16823,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -16866,13 +16993,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "400 g",
@@ -16935,6 +17055,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -17089,13 +17216,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "400 g",
@@ -17164,6 +17284,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -17310,13 +17437,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "600 g",
@@ -17379,6 +17499,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -17542,13 +17669,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "460 g",
@@ -17611,6 +17731,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -17765,13 +17892,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "460 g",
@@ -17840,6 +17960,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -17986,13 +18113,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "690 g",
@@ -18055,6 +18175,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -18218,13 +18345,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "460 g",
@@ -18287,6 +18407,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -18441,13 +18568,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "460 g",
@@ -18516,6 +18636,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -18662,13 +18789,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "690 g",
@@ -18731,6 +18851,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     },
@@ -18894,13 +19021,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "180 g",
-       "g": 180,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "520 g",
@@ -18963,6 +19083,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bulgur",
+       "nazev": "Bulgur Golden Sun (suchý)",
+       "mnozstvi": "190 g",
+       "g": 190,
+       "kategorie": "Zásoba"
       }
      ],
      "N2_utery": [
@@ -19117,13 +19244,6 @@
        "kategorie": "Zásoba"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "270 g",
-       "g": 270,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "520 g",
@@ -19192,6 +19312,13 @@
        "mnozstvi": "320 g",
        "g": 320,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "bataty",
+       "nazev": "Batáty (syrové, oloupané)",
+       "mnozstvi": "1095 g",
+       "g": 1095,
+       "kategorie": "Ovoce a zelenina"
       }
      ],
      "N3_ctvrtek": [
@@ -19338,13 +19465,6 @@
        "kategorie": "Ovoce a zelenina"
       },
       {
-       "surovina": "basmati",
-       "nazev": "Rýže basmati (suchá)",
-       "mnozstvi": "200 g",
-       "g": 200,
-       "kategorie": "Zásoba"
-      },
-      {
        "surovina": "ryzova_kase",
        "nazev": "Rýžová kaše Grizly (suchá)",
        "mnozstvi": "780 g",
@@ -19407,6 +19527,13 @@
        "mnozstvi": "480 g",
        "g": 480,
        "kategorie": "Lednice"
+      },
+      {
+       "surovina": "brambory",
+       "nazev": "Brambory (syrové, oloupané)",
+       "mnozstvi": "930 g",
+       "g": 930,
+       "kategorie": "Ovoce a zelenina"
       }
      ]
     }
@@ -19471,13 +19598,6 @@
    "baleni": "konzerva 400 g"
   },
   {
-   "surovina": "basmati",
-   "nazev": "Rýže basmati (suchá)",
-   "spotreba_cyklus_g": 650,
-   "spotreba_3_tydny_g": 1950,
-   "baleni": "1 kg"
-  },
-  {
    "surovina": "ryzova_kase",
    "nazev": "Rýžová kaše Grizly (suchá)",
    "spotreba_cyklus_g": 630,
@@ -19518,6 +19638,13 @@
    "spotreba_cyklus_g": 240,
    "spotreba_3_tydny_g": 720,
    "baleni": "konzerva 400 g (240 g slitá)"
+  },
+  {
+   "surovina": "bulgur",
+   "nazev": "Bulgur Golden Sun (suchý)",
+   "spotreba_cyklus_g": 190,
+   "spotreba_3_tydny_g": 570,
+   "baleni": "500 g"
   }
  ],
  "urovne_prijmu": {
@@ -19634,182 +19761,182 @@
    {
     "krok": -7,
     "prumer_den": {
-     "kcal": 2767,
-     "bilkoviny_g": 185,
-     "sacharidy_g": 313,
+     "kcal": 2763,
+     "bilkoviny_g": 186,
+     "sacharidy_g": 310,
      "tuky_g": 77,
-     "vlaknina_g": 41
+     "vlaknina_g": 45
     }
    },
    {
     "krok": -6,
     "prumer_den": {
-     "kcal": 2866,
-     "bilkoviny_g": 185,
-     "sacharidy_g": 313,
+     "kcal": 2862,
+     "bilkoviny_g": 186,
+     "sacharidy_g": 310,
      "tuky_g": 88,
-     "vlaknina_g": 41
+     "vlaknina_g": 45
     }
    },
    {
     "krok": -5,
     "prumer_den": {
-     "kcal": 2969,
-     "bilkoviny_g": 188,
-     "sacharidy_g": 314,
+     "kcal": 2965,
+     "bilkoviny_g": 189,
+     "sacharidy_g": 311,
      "tuky_g": 98,
-     "vlaknina_g": 42
+     "vlaknina_g": 46
     }
    },
    {
     "krok": -4,
     "prumer_den": {
-     "kcal": 3075,
-     "bilkoviny_g": 190,
-     "sacharidy_g": 337,
+     "kcal": 3071,
+     "bilkoviny_g": 191,
+     "sacharidy_g": 333,
      "tuky_g": 98,
-     "vlaknina_g": 43
+     "vlaknina_g": 49
     }
    },
    {
     "krok": -3,
     "prumer_den": {
-     "kcal": 3181,
-     "bilkoviny_g": 193,
-     "sacharidy_g": 360,
+     "kcal": 3176,
+     "bilkoviny_g": 195,
+     "sacharidy_g": 355,
      "tuky_g": 98,
-     "vlaknina_g": 44
+     "vlaknina_g": 51
     }
    },
    {
     "krok": -2,
     "prumer_den": {
-     "kcal": 3286,
-     "bilkoviny_g": 196,
-     "sacharidy_g": 382,
+     "kcal": 3281,
+     "bilkoviny_g": 198,
+     "sacharidy_g": 377,
      "tuky_g": 99,
-     "vlaknina_g": 44
+     "vlaknina_g": 51
     }
    },
    {
     "krok": -1,
     "prumer_den": {
-     "kcal": 3383,
-     "bilkoviny_g": 199,
-     "sacharidy_g": 399,
+     "kcal": 3378,
+     "bilkoviny_g": 201,
+     "sacharidy_g": 394,
      "tuky_g": 100,
-     "vlaknina_g": 46
+     "vlaknina_g": 53
     }
    },
    {
     "krok": 0,
     "prumer_den": {
-     "kcal": 3488,
-     "bilkoviny_g": 202,
-     "sacharidy_g": 422,
+     "kcal": 3483,
+     "bilkoviny_g": 204,
+     "sacharidy_g": 416,
      "tuky_g": 100,
-     "vlaknina_g": 48
+     "vlaknina_g": 57
     },
     "verze": "3 500"
    },
    {
     "krok": 1,
     "prumer_den": {
-     "kcal": 3594,
-     "bilkoviny_g": 205,
-     "sacharidy_g": 445,
+     "kcal": 3589,
+     "bilkoviny_g": 207,
+     "sacharidy_g": 439,
      "tuky_g": 101,
-     "vlaknina_g": 49
+     "vlaknina_g": 59
     }
    },
    {
     "krok": 2,
     "prumer_den": {
-     "kcal": 3700,
-     "bilkoviny_g": 208,
-     "sacharidy_g": 467,
+     "kcal": 3693,
+     "bilkoviny_g": 210,
+     "sacharidy_g": 459,
      "tuky_g": 101,
-     "vlaknina_g": 50
+     "vlaknina_g": 61
     }
    },
    {
     "krok": 3,
     "prumer_den": {
-     "kcal": 3849,
-     "bilkoviny_g": 230,
-     "sacharidy_g": 461,
+     "kcal": 3844,
+     "bilkoviny_g": 232,
+     "sacharidy_g": 456,
      "tuky_g": 110,
-     "vlaknina_g": 52
+     "vlaknina_g": 59
     }
    },
    {
     "krok": 4,
     "prumer_den": {
-     "kcal": 3954,
-     "bilkoviny_g": 233,
-     "sacharidy_g": 484,
+     "kcal": 3949,
+     "bilkoviny_g": 235,
+     "sacharidy_g": 478,
      "tuky_g": 110,
-     "vlaknina_g": 53
+     "vlaknina_g": 62
     }
    },
    {
     "krok": 5,
     "prumer_den": {
-     "kcal": 4060,
-     "bilkoviny_g": 236,
-     "sacharidy_g": 504,
+     "kcal": 4055,
+     "bilkoviny_g": 238,
+     "sacharidy_g": 498,
      "tuky_g": 111,
-     "vlaknina_g": 55
+     "vlaknina_g": 64
     }
    },
    {
     "krok": 6,
     "prumer_den": {
-     "kcal": 4163,
-     "bilkoviny_g": 238,
-     "sacharidy_g": 505,
+     "kcal": 4158,
+     "bilkoviny_g": 240,
+     "sacharidy_g": 499,
      "tuky_g": 121,
-     "vlaknina_g": 56
+     "vlaknina_g": 65
     }
    },
    {
     "krok": 7,
     "prumer_den": {
-     "kcal": 4268,
-     "bilkoviny_g": 241,
-     "sacharidy_g": 527,
+     "kcal": 4263,
+     "bilkoviny_g": 243,
+     "sacharidy_g": 521,
      "tuky_g": 121,
-     "vlaknina_g": 56
+     "vlaknina_g": 65
     }
    },
    {
     "krok": 8,
     "prumer_den": {
-     "kcal": 4373,
-     "bilkoviny_g": 244,
-     "sacharidy_g": 548,
+     "kcal": 4368,
+     "bilkoviny_g": 246,
+     "sacharidy_g": 542,
      "tuky_g": 122,
-     "vlaknina_g": 58
+     "vlaknina_g": 67
     }
    },
    {
     "krok": 9,
     "prumer_den": {
-     "kcal": 4472,
-     "bilkoviny_g": 244,
-     "sacharidy_g": 548,
+     "kcal": 4467,
+     "bilkoviny_g": 246,
+     "sacharidy_g": 542,
      "tuky_g": 133,
-     "vlaknina_g": 58
+     "vlaknina_g": 67
     }
    },
    {
     "krok": 10,
     "prumer_den": {
-     "kcal": 4578,
-     "bilkoviny_g": 247,
-     "sacharidy_g": 568,
+     "kcal": 4573,
+     "bilkoviny_g": 249,
+     "sacharidy_g": 562,
      "tuky_g": 134,
-     "vlaknina_g": 59
+     "vlaknina_g": 68
     }
    }
   ],
@@ -19819,7 +19946,7 @@
   "pravidlo_treninkove_svaciny": "Svačina je každý den stejná (P1), v tréninkové i volné dny i před boxem. Příjem je každý den stejný.",
   "stropy_porci": {
    "popis": "Nad krokem 0 se porce hlavních jídel zvětšují jen do kroku +2; od kroku +3 jdou přírůstky do pátého jídla.",
-   "obed_vecere": "rýže/těstoviny/bulgur/nudle max. ~160 g suché, gnocchi max. ~350 g",
+   "obed_vecere": "rýže/těstoviny/bulgur/kuskus/kroupy max. ~160 g suché, gnocchi max. ~350 g, brambory a batáty max. ~700 g syrové",
    "snidane": "chléb max. ~200 g, kaše max. ~120 g suché",
    "svacina": "kaše max. ~110 g suché"
   },
@@ -20465,7 +20592,7 @@
   }
  },
  "kontrola_tydne": {
-  "stav": "verze 4.0, krok 0, průměr 7 dní (databázový odhad)",
+  "stav": "verze 4.2, krok 0, průměr 7 dní (databázový odhad)",
   "slabe": [
    {
     "zivina": "vit_d_ug",
@@ -20477,23 +20604,23 @@
   "preb": [
    {
     "zivina": "zinek_mg",
-    "hodnota": 21.38,
-    "max_den": 23.7,
+    "hodnota": 21.75,
+    "max_den": 24.0,
     "limit": 25,
     "reseni": "Pod UL 25 mg – nebrat zinek v doplňcích."
    },
    {
     "zivina": "selen_ug",
-    "hodnota": 239.95,
-    "max_den": 288.5,
+    "hodnota": 228.12,
+    "max_den": 275.4,
     "limit": 255,
     "reseni": "Týdenní průměr pod UL 255 µg (UL platí pro dlouhodobý průměr; špička Pá–So kvůli sardinkám a těstovinám, US hodnoty selenu jsou spíš nadsazené) – nebrat doplněk ani multivitamin se selenem, ani para ořechy."
    },
    {
     "zivina": "sodik_mg",
-    "hodnota": 2641.0,
-    "max_den": 3030.9,
-    "reseni": "Bez přisolení ~2,6 g. Nesolit jídla se sardinkami, fetou a parmazánem, luštěniny proplachovat; přisolovat málo a jodidovanou solí."
+    "hodnota": 2734.95,
+    "max_den": 3053.8,
+    "reseni": "Bez přisolení ~2,7 g. Nesolit jídla se sardinkami, fetou a parmazánem, luštěniny proplachovat; přisolovat málo a jodidovanou solí."
    }
   ],
   "ok": "Jód, vápník, hořčík, železo, draslík, vitaminy A, C, E, K, B12, folát, vláknina a EPA+DHA jsou v doporučeném rozmezí."
@@ -20610,6 +20737,18 @@
       "g": 420
      },
      {
+      "surovina": "bataty",
+      "g": 365
+     },
+     {
+      "surovina": "kuskus",
+      "g": 85
+     },
+     {
+      "surovina": "kroupy",
+      "g": 90
+     },
+     {
       "surovina": "gnocchi",
       "g": 200
      },
@@ -20655,6 +20794,191 @@
       "g": 22
      }
     ]
+   }
+  },
+  "prilohy": {
+   "pravidlo": "Přílohu u chilli, kari a svíčkové jde kdykoli přepnout. Volba platí pro všechny porce jídla v týdnu, dokud ji nezměníš. Rýži měj nejvýš jednou denně: když ji dáš k hlavnímu jídlu, vyměň ten den rýžovou kaši.",
+   "jidla": {
+    "H1": {
+     "jidlo": "chilli",
+     "slot": "obed",
+     "dny": [
+      "Po",
+      "Út"
+     ],
+     "porci": 2,
+     "nakup": "N1_nedele",
+     "vychozi": "bulgur",
+     "moznosti": [
+      {
+       "surovina": "bulgur",
+       "g": 95,
+       "modul_g": 30,
+       "nazev": "Chilli con carne s bulgurem",
+       "karta": "bulgur 95 g",
+       "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Bulgur zalij dvojnásobkem vody, 12 min vař a 5 min nech dojít.",
+       "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Bulgur 3 dny v lednici, jde i zamrazit. Zbylých 100 g masa z balení zamrazit.",
+       "kratce": "bulgur"
+      },
+      {
+       "surovina": "bataty",
+       "g": 365,
+       "modul_g": 130,
+       "nazev": "Chilli con carne s batáty",
+       "karta": "batáty 365 g",
+       "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Batáty na kostky peč 25 min na 200 °C.",
+       "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Batáty 3 dny v lednici. Zbylých 100 g masa z balení zamrazit.",
+       "kratce": "batáty"
+      },
+      {
+       "surovina": "tortilla_cz",
+       "g": 100,
+       "modul_g": 40,
+       "nazev": "Chilli con carne s celozrnnou tortillou",
+       "karta": "celozrnná tortilla 100 g (2,5 ks)",
+       "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Tortilly jen krátce nahřej na suché pánvi. Jídlo už nesol.",
+       "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Otevřené tortilly spotřebuj podle obalu nebo zamraz. Zbylých 100 g masa z balení zamrazit.",
+       "kratce": "celozrnná tortilla"
+      },
+      {
+       "surovina": "kroupy",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Chilli con carne s kroupami",
+       "karta": "ječné kroupy 90 g",
+       "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Kroupy vař 35–40 min ve velké vodě a slij.",
+       "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Kroupy 3 dny v lednici, jdou i zamrazit. Zbylých 100 g masa z balení zamrazit.",
+       "kratce": "ječné kroupy"
+      },
+      {
+       "surovina": "basmati",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Chilli con carne s rýží",
+       "karta": "rýže 90 g",
+       "priprava": "Cibuli a česnek orestuj, přidej maso, papriku, kmín, sladkou a uzenou papriku a oregano (bez chilli), passatu, fazole a kukuřici a duste 30 min. Jogurt navrch. Rýži 5 min předvař ve velké vodě, slij a dovař v čisté.",
+       "skladovani": "2 porce (Po, Út), vaří se v neděli večer. Chilli 3 dny v lednici, mrazit do 3 měsíců. Rýže max. 24 h v lednici. Zbylých 100 g masa z balení zamrazit.",
+       "kratce": "rýže"
+      }
+     ]
+    },
+    "H5": {
+     "jidlo": "kari",
+     "slot": "vecere",
+     "dny": [
+      "St",
+      "Čt",
+      "Ne"
+     ],
+     "porci": 3,
+     "nakup": "N2_utery",
+     "vychozi": "bataty",
+     "moznosti": [
+      {
+       "surovina": "bataty",
+       "g": 365,
+       "modul_g": 130,
+       "nazev": "Kuřecí curry s cizrnou, špenátem a batáty",
+       "karta": "batáty 365 g",
+       "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Batáty na kostky přidej zároveň s kuřetem a duste o 5–10 min déle, dokud nezměknou.",
+       "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Batáty se mrazí rovnou v omáčce, po rozmrazení jsou měkčí.",
+       "kratce": "batáty"
+      },
+      {
+       "surovina": "bulgur",
+       "g": 95,
+       "modul_g": 30,
+       "nazev": "Kuřecí curry s cizrnou, špenátem a bulgurem",
+       "karta": "bulgur 95 g",
+       "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Bulgur zalij dvojnásobkem vody, 12 min vař a 5 min nech dojít.",
+       "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Bulgur 3 dny v lednici, jde i zamrazit.",
+       "kratce": "bulgur"
+      },
+      {
+       "surovina": "kuskus",
+       "g": 85,
+       "modul_g": 30,
+       "nazev": "Kuřecí curry s cizrnou, špenátem a kuskusem",
+       "karta": "kuskus 85 g",
+       "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Kuskus zalij stejným množstvím vroucí vody a nech 5 min přikrytý.",
+       "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Kuskus udělej čerstvý, zabere 5 min.",
+       "kratce": "kuskus"
+      },
+      {
+       "surovina": "brambory",
+       "g": 420,
+       "modul_g": 135,
+       "nazev": "Kuřecí curry s cizrnou, špenátem a bramborami",
+       "karta": "brambory 420 g",
+       "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Brambory uvař zvlášť doměkka.",
+       "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Vařené brambory 2 dny v lednici, nemrazit: na neděli uvař čerstvé.",
+       "kratce": "brambory"
+      },
+      {
+       "surovina": "basmati",
+       "g": 90,
+       "modul_g": 30,
+       "nazev": "Kuřecí curry s cizrnou, špenátem a rýží",
+       "karta": "rýže 90 g",
+       "priprava": "Cibuli, česnek a zázvor orestuj s garam masalou a kurkumou, přidej kuře, rajčata a cizrnu, duste 15 min, vmíchej špenát a mimo plotnu jogurt. Rýži 5 min předvař ve velké vodě, slij a dovař v čisté.",
+       "skladovani": "Volné místo: 3 porce (St, Čt, Ne), vaří se v úterý. Nedělní porci hned zamrazit. Curry 3 dny v lednici. Rýže max. 24 h v lednici, na čtvrtek a neděli uvař čerstvou.",
+       "kratce": "rýže"
+      }
+     ]
+    },
+    "H3": {
+     "jidlo": "svíčková",
+     "slot": "obed",
+     "dny": [
+      "Pá",
+      "So"
+     ],
+     "porci": 2,
+     "nakup": "N3_ctvrtek",
+     "vychozi": "brambory",
+     "moznosti": [
+      {
+       "surovina": "brambory",
+       "g": 465,
+       "modul_g": 135,
+       "nazev": "Svíčková bez smetany z pomalého hrnce s bramborami",
+       "karta": "brambory 465 g",
+       "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem. Brambory uvař doměkka, klidně z nich udělej kaši s trochou mléka.",
+       "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Vařené brambory 2 dny v lednici, nemrazit.",
+       "kratce": "brambory"
+      },
+      {
+       "surovina": "gnocchi",
+       "g": 220,
+       "modul_g": 70,
+       "nazev": "Svíčková bez smetany z pomalého hrnce s gnocchi",
+       "karta": "gnocchi 220 g",
+       "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem. Gnocchi vař 2–3 min, než vyplavou. Jídlo už nesol.",
+       "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Gnocchi uvař čerstvé.",
+       "kratce": "gnocchi"
+      },
+      {
+       "surovina": "chleb_zitny",
+       "g": 150,
+       "modul_g": 45,
+       "nazev": "Svíčková bez smetany z pomalého hrnce s žitným chlebem",
+       "karta": "žitný chléb 150 g",
+       "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem. Chléb podávej vedle. Jídlo už nesol.",
+       "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Chléb na pokojovou teplotu nebo do mrazáku.",
+       "kratce": "žitný chléb"
+      },
+      {
+       "surovina": "basmati",
+       "g": 100,
+       "modul_g": 30,
+       "nazev": "Svíčková bez smetany z pomalého hrnce s rýží",
+       "karta": "rýže 100 g",
+       "priprava": "Maso a zeleninu opeč, dej do pomalého hrnce, vodu jen do ⅔ výšky, bobkový list a nové koření, 6 h. Maso vyndej, zeleninu nech trochu vychladnout a rozmixuj s cottage, omáčku jen prohřej. Dochuť hořčicí a citronem. Rýži 5 min předvař ve velké vodě, slij a dovař v čisté.",
+       "skladovani": "2 porce (Pá, So), vaří se ve čtvrtek. Omáčka s masem 3 dny v lednici, dobře se mrazí. Rýže max. 24 h v lednici.",
+       "kratce": "rýže"
+      }
+     ]
+    }
    }
   }
  },

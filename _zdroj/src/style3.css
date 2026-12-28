@@ -1088,3 +1088,5 @@ input,select,textarea{font-size:16px}
 .ktag{display:inline-block;margin:3px 0 2px;padding:2px 8px;border-radius:999px;background:rgba(46,139,87,.16);color:#4CB97C;font-size:11.5px;font-weight:600}
 .li .t .ktag{display:table}
 .kinfo{margin:14px 0 4px;padding:12px 14px;border-radius:14px;background:var(--card)}.kinfo p{margin:8px 0 0;font-size:14px;line-height:1.45}.kinfo p.mut{font-size:13px}.kinfo small{display:block;margin-top:8px;font-size:12px;color:var(--mut)}
+/* v2.72 příloha v receptu */
+.p5ch.rpr{padding:10px 0;margin:0;border-bottom:0}
