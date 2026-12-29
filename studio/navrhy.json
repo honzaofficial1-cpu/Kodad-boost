@@ -1417,7 +1417,7 @@
   {
    "date": "2026-12-29",
    "title": "Kolik tréninků jsem dal v roce 2026",
-   "how": "Prolistuješ zápisník / appku, na konci číslo. Text: „2026: X tréninků. 2027: víc.“",
+   "how": "Prolistuješ zápisník / appku s tréninky, na konci velké číslo. Text: „2026: X tréninků. 2027: o 1 % víc.“",
    "format": "EZ s textem",
    "place": "Doma"
   },
