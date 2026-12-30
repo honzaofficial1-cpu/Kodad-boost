@@ -1095,3 +1095,12 @@ input,select,textarea{font-size:16px}
 .pzo{padding:0}.pzo .pzl{padding-right:18px}.pzo .pzl>button:first-child{flex:1;padding:12px 4px 12px 14px;color:var(--fg);font-weight:400}
 .pzw{color:var(--mut);font-size:13px;line-height:1.45;padding:8px 0 2px}.pzo .pzw{padding:0 14px 12px}.pzw p{margin:0 0 8px}.pzw p:last-child{margin-bottom:0}.pzw b{display:block;color:var(--fg);font-size:13px;font-weight:600}.pzw .pzlast{color:var(--fg)}
 .pzw .pzwarn,.p5o small.pzwarn{display:block;color:var(--down)}.pztip{margin:0 0 12px;font-size:14px}
+/* v2.72 plánování */
+.plan9 .plr.done{opacity:.55}.plr .round{width:38px;height:38px;flex:none}
+.plt .chip.on{background:var(--fg);color:#0A0A0A}
+.cd .ds u.dot-plan{background:transparent;border:1.5px solid #FF6A2B;width:6px;height:6px;box-sizing:border-box}
+.cd.rmod .c{outline:1.5px dashed rgba(255,255,255,.35);outline-offset:2px}
+.plnd{display:flex;gap:10px;align-items:baseline;width:100%;margin:6px 0 10px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-align:left}
+.plnd span{font-size:12px;color:var(--mut);flex:none}.plnd b{font-size:15px}
+.wkp{display:grid;grid-template-columns:92px 1fr;gap:2px 10px;width:100%;padding:10px 2px;border:0;border-top:1px solid var(--line);background:none;color:var(--fg);text-align:left}
+.wkp span{font-size:13px;color:var(--mut);grid-row:1/3}.wkp b{font-size:15px}.wkp b i{font-style:normal;color:var(--mut);font-weight:500}.wkp small{grid-column:2;font-size:12.5px;color:#FF6A2B}.wkp small:empty{display:none}

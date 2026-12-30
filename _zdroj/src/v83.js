@@ -56,6 +56,6 @@ render = function () {
   const g = navGroup(view.n); if (hd && g !== 'home' && !top.includes(view.n)) hd.querySelectorAll('button[data-a="tab"][data-v="home"]').forEach(b => { b.dataset.v = g === 'pg' ? 'mery' : g; });
   if (FOOD_MAIN.includes(view.n) && !w.querySelector('.fsub')) (hd || w.firstElementChild)?.insertAdjacentHTML(hd ? 'afterend' : 'beforebegin', foodSub());
   if (['mery', 'cal', 'acts'].includes(view.n) && !w.querySelector('.pgsub')) (hd || w.firstElementChild)?.insertAdjacentHTML(hd ? 'afterend' : 'beforebegin', pgSub());
-  if (view.n === 'mery' && !w.querySelector('.pgextra')) { const c = tplDom(_83home()); const x = ['.mvhome', '.fban'].map(q => c.querySelector(q)?.outerHTML || '').join('');
+  if (view.n === 'mery' && !w.querySelector('.pgextra')) { const c = tplDom(_83home()); const x = ['.fban'].map(q => c.querySelector(q)?.outerHTML || '').join('');
     if (x) w.insertAdjacentHTML('beforeend', `<div class="pgextra">${x}</div>`); }
 };
