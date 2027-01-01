@@ -12,8 +12,10 @@ rcpHTML = function () {
   const n = rcp.n; const r = RX()[rcp.id]; const Md = r?.mrazak_dni, Ld = r?.lednice_dni; const extra = n - big;
   const note = n === 1 ? 'jen na dnešek' : n === big ? 'podle plánu' : extra > 0 ? `${extra} navíc ${Md > 0 ? 'do mrazáku' : typeof Ld === 'number' && Ld > 0 ? `do lednice (vydrží ${Ld} ${Ld < 5 ? 'dny' : 'dní'})` : ''}` : `o ${-extra} méně než plán`;
   const ctl = `<div class="rpn"><button class="round ghost" data-a="r-np" data-v="-1" aria-label="O porci méně" ${n <= 1 ? 'disabled' : ''}>−</button><span><b>${n} ${n === 1 ? 'porce' : n < 5 ? 'porce' : 'porcí'}</b><small>${note}</small></span><button class="round ghost" data-a="r-np" data-v="1" aria-label="O porci víc" ${n >= 10 ? 'disabled' : ''}>+</button></div>`;
+  const nx = [{ dk: rcp.k, l: (SLOTS.find(x => x[0] === rcp.s) || [, ''])[1] }, ...nextSame(rcp.id, rcp.k, 13)].slice(0, 8);
+  const strip = nx.length > 1 || n > 1 ? `<div class="rdays"><p>${nx.length > 1 ? 'Stejné jídlo máš' : 'V příštích 2 týdnech už není'}</p><div>${nx.map((x, i) => `<span class="${i < n ? 'on' : ''}"><b>${i === 0 && x.dk === rcp.k ? (x.dk === today() ? 'dnes' : DOW[pdate(x.dk).getDay()]) : DOW[pdate(x.dk).getDay()]} ${pdate(x.dk).getDate()}. ${pdate(x.dk).getMonth() + 1}.</b><small>${esc((x.l || '').toLowerCase())}</small></span>`).join('')}</div>${nx.length > 1 ? `<small class="rdl">${n >= nx.length ? 'Tahle várka pokryje všechny.' : n > 1 ? `Várka na ${n} pokryje zvýrazněné dny, na zbytek uvaříš znovu.` : 'Vaříš jen na tenhle den.'}</small>` : ''}</div>` : '';
   const warn = extra > 0 && !(Md > 0) && Ld === 0 ? '<p class="rnote rpw">Tohle jídlo se nemá skladovat, porce navíc sněz hned.</p>' : '';
-  return m ? h.replace(m[0], ctl) .replace('<div class="rrs">', warn + '<div class="rrs">') : h.replace('<h3>Suroviny</h3>', '<h3>Suroviny</h3>' + ctl);
+  return m ? h.replace(m[0], ctl).replace('<div class="rrs">', strip + warn + '<div class="rrs">') : h.replace('<h3>Suroviny</h3>', '<h3>Suroviny</h3>' + ctl).replace('<div class="rrs">', strip + '<div class="rrs">');
 };
 A['r-np'] = b => { rcp.n = Math.max(1, Math.min(10, rcp.n + +b.dataset.v)); const P = PORCE(); const k = pKey();
   if (rcp.n > (rcp.big || 1)) P[k] = { n: rcp.n, big: rcp.big || 1, s: rcp.s }; else delete P[k]; save(); rcpDraw(true); };
